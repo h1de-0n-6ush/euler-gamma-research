@@ -1,0 +1,31 @@
+# 复算指南
+
+归档时测试环境为 Windows、CPython 3.14.4、SymPy 1.14.0、mpmath 1.3.0 和 python-flint 0.9.0。建议新建虚拟环境，使用有对应 python-flint 安装包的 Python 版本。安装依赖后，验证不需要网络、平台账号或 API 密钥。
+
+```sh
+python -m pip install -r requirements.txt
+python replay.py
+```
+
+脚本把研究目录复制到临时目录中运行，在第一个失败处退出。程序使用 assert，请勿启用 Python 优化选项。可只重放部分检查。
+
+| 命令 | 主要范围 | 入口数 |
+|---|---|---:|
+| `python replay.py early` | 递推、Smith 约分、局部常数、插值与幂和 | 8 |
+| `python replay.py tables` | 第十轮对数表、证书和格变换 | 6 |
+| `python replay.py bounds` | 第十一轮共同表、界和有限分母 | 4 |
+| `python replay.py signed` | 本轮差分、平移、精确分母、两路证书和固定对数 | 6 |
+
+## 如何核对结果
+
+归档前的全量重放有 24 个入口成功退出，其中 run_checks.py 又调用多项子测试。最后一组中除了独立有理复核外，五个脚本的标准输出都与对应的同名 txt 按行比较。不同库版本可能影响区间的打印，若有差异应检查数值包含关系和版本。
+
+* [correct12.py](research/correct12.py) 选取整数后再用内置常数交叉检查。gap 是未归一化的带符号误差取正值，error 除以绝对分母。
+* [translate12.py](research/translate12.py) 验证各插值阶的矩，再记录整数化后前四阶误差。目标取 1/2。
+* [support12.py](research/support12.py) 逐项分解整数，直接计算所有对数系数的最小公分母。
+* [farey12.py](research/farey12.py) 产生区间和端点。[independent12.py](research/independent12.py) 读取保存的端点，以有理运算复核。
+* [fixed12.py](research/fixed12.py) 检查局部线性同余、最简性和实端误差。
+
+单独运行原始脚本时请切换到 research 目录。第十轮程序默认重放已存的变换矩阵，请勿将 generate 当作普通复核指令，它会重建并覆盖证书。旧的演示脚本中有浮点实验，只有正文明确给出的界和区间判定才用于严格结论。
+
+通过测试表示指定有限样例通过，不能自动证明渐近陈述。早期附带的 Lean 片段未在本轮重放，不能据此将项目视为完整的形式证明。
