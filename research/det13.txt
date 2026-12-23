@@ -1,4 +1,4 @@
 start triples nonzero min_div_bits max_det_bits
-25 8 8 24 110
-48 8 8 46 193
-80 8 8 86 265
+25 8 8 43 110
+48 8 8 75 193
+80 8 8 139 265

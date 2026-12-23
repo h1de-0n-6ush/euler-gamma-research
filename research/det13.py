@@ -16,7 +16,7 @@ def row(N):
     assert gcd(Q,A,B)==1
     gap=2**N*(arb(Q)/2-A*x-B*y)
     assert 1<gap<2
-    div=prod(p**(m+e-param(N,p)[1]) for p,m,e,*_ in data)
+    div=prod(p**(m+2*e-param(N,p)[1]) for p,m,e,*_ in data)
     return (Q,A,B),div
 
 
