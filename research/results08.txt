@@ -1,0 +1,21 @@
+Newton inversion, derivative and common denominator OK through 31
+critical construction OK through 256, bits D,Q = 764 767
+n,p,precision,residue 4 2 6 46
+n,p,precision,residue 4 3 2 6
+n,p,precision,residue 5 2 6 46
+n,p,precision,residue 5 3 2 6
+n,p,precision,residue 5 5 2 0
+n,p,precision,residue 6 2 8 78
+n,p,precision,residue 6 3 4 9
+n,p,precision,residue 6 5 2 0
+n,p,precision,residue 7 2 8 78
+n,p,precision,residue 7 3 4 9
+n,p,precision,residue 7 5 2 0
+n,p,precision,residue 7 7 2 14
+n,p,precision,residue 8 2 14 14542
+n,p,precision,residue 8 3 4 9
+n,p,precision,residue 8 5 2 0
+n,p,precision,residue 8 7 2 14
+N, Q, denominator bits 2 -0.09488018925130785 24
+N, Q, denominator bits 6 0.2801944292285858 1247
+N, Q, denominator bits 24 0.49218170983071635 130218

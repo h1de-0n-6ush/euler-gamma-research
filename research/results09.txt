@@ -1,0 +1,21 @@
+power columns: N p m Z r valuation corrected_valuation (capped at 3m)
+power 4 2 2 6 14 3 5
+power 8 2 3 174 206 5 7
+power 16 2 4 78 2254 7 9
+power 24 2 3 430 206 5 7
+power 18 3 2 414 684 3 4
+power 54 3 3 7002 9432 5 6
+power 720 3 2 252 684 3 4
+power 50 5 2 12975 475 5 4
+power 294 7 2 22260 106295 5 4
+power 1210 11 2 581636 259534 5 4
+power 1014 13 2 4503174 2275416 5 4
+Fourier 5 4 6 OK
+Fourier 7 3 6 OK
+Fourier 11 5 6 OK
+Fourier 13 12 6 OK
+Fourier 17 8 6 OK
+Fourier 31 15 6 OK
+inert q=3 5 6 OK
+inert q=3 11 6 OK
+inert q=3 17 6 OK

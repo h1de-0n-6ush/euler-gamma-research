@@ -1,0 +1,3 @@
+grid10 cumulative floors 1275
+mixed10 cumulative floors 1621
+alg10 cumulative floors 2121

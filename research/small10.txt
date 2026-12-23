@@ -1,0 +1,31 @@
+n, terms, 2|A|, slope 4 27 4876 0.42078675644221336
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 3 7 3 4
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 1 5 5 3
+n, terms, 2|A|, slope 5 135 45148 0.5210825765550069
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 3 7 6 4
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 1 5 1 3
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 5 1 5 3 1
+n, terms, 2|A|, slope 6 285 537148 0.5420215871764429
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 4 8 4 5
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 2 6 2 3
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 5 1 5 1 1
+n, terms, 2|A|, slope 7 1995 7467868 0.5701842140145874
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 4 8 6 5
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 2 6 3 4
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 5 1 5 1 1
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 7 1 5 1 1
+n, terms, 2|A|, slope 8 13755 119355868 0.5766229608480199
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 7 11 7 8
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 2 6 3 3
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 5 1 5 1 1
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 7 1 5 1 1
+n, terms, 2|A|, slope 9 16275 2148661468 0.5745383901181926
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 7 11 8 8
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 4 8 4 5
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 5 1 5 1 1
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 7 1 5 1 1
+n, terms, 2|A|, slope 10 148575 42962500828 0.5768033681664956
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 2 8 12 8 9
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 3 4 8 4 5
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 5 2 6 2 2
+ p,m,precision,v(A-D*Xlim),v(2Y-2cA) 7 1 5 1 1
