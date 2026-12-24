@@ -1,0 +1,19 @@
+=== 1. Non-numerical positivity & Laguerre-Hankel-Schur zeta bounds ===
+Moments mu_0..mu_4 matched quadrature to 35 digits; Laguerre-Hankel-Schur residuals:
+  N=1: 0 < gap=0.025235546 <= 1/(2(N+1))=0.25
+  N=2: 0 < gap=0.012517388 <= 1/(2(N+1))=0.166667
+  N=3: 0 < gap=0.0074885011 <= 1/(2(N+1))=0.125
+  N=4: 0 < gap=0.0049893756 <= 1/(2(N+1))=0.1
+  N=5: 0 < gap=0.0035658161 <= 1/(2(N+1))=0.0833333
+  N=6: 0 < gap=0.0026774072 <= 1/(2(N+1))=0.0714286
+=== 2. Odd-zeta exponential period identity gamma = 1 - (1/2)log 2 - T ===
+T=0.07621074481849448, |T_series-T_int|=2.34e-44, |gamma-(1-1/2 log2-T)|<1e-45 PASS
+=== 3. Kronecker CM limit identity at tau=i: G^4 * X^4 = 4*pi^3*exp(gamma) ===
+eta(i)=G/(2pi^(3/4)) PASS; G^4*X^4=220.8976967194188, rel_err=0.0 PASS
+=== 4. Dwork first-order jet counterexample Q(a) = 1 - (a/2)Gamma(a+1) ===
+Symbolic Q(0)=1, Q'(0)=-1/2 PASS (gamma cancels!); at p=2, pi=-2 => pi*(-1/2)=1 in Z_2^x PASS
+=== 5. Barnes spectral zeta mixed-jet degeneracy ===
+Barnes J_N (coeff of -gamma, rational part): {1: (1, 0), 2: (0, 1/2), 3: (0, 7/24), 4: (0, 5/24), 5: (0, 469/2880)}; J_(x+1)=1/2-gamma=[-0.07721566490 +/- 1.54e-12] < 0 PASS
+=== 6. q-Gamma midpoint Riemann-sum expansion D(e^{-eps}) ===
+Symbolic gamma_q coeffs (eps^1..4): (-1/4, 5/144, 0, -31/86400); midpoint D(q) coeffs: (0, -5/288, 0, 217/691200) PASS
+Direct Clausen-Lambert quadrature matches D(e^{-eps}) = gamma - (5/288)eps^2 + (217/691200)eps^4 + O(eps^6) PASS

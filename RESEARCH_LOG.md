@@ -169,3 +169,22 @@
 * 采纳 A 组 Smith 公式（修正其 \(c_p=0\) 边界注记）、D 组汇合障碍综述、F 组对 Borel 极点平移的否证，以及对抗审查 I–L 的全部有效修正（包括删除 18A.2(3) 列集极小值的“唯一”措辞、补齐 18B.2 的一般正有理数 \(a/b\) 与 \(X^d-D\) 不可约前提及 Dwork 参数条件、修正 18C 表格 \(\operatorname{St}_\pi\) 笔误 \(E_{13}\to E_{12}\) 与定向说明并独立纠正 K 组对纯 \(W\)-系统二维全局群 \(\mathbb G_a\rtimes\mathbb G_m\) 的误判、修正 18D.1 群律与对偶 \(\operatorname{Sym}^d\) 公式）。
 
 本轮新增 `irregular` 复算组（`tensor18`、`gevrey18`），全仓共 41 个复算入口，并已在 Git 暂存区导出的干净副本中全部核验，同步更新英汉双语 GitHub 文档。所有结论仍为研究草稿，尚未证明 \(\gamma\) 无理或超越。
+
+
+## 第十九轮　2026 年 12 月 25 日
+
+按照本轮聚焦策略，将全部资源收束至**两大核心问题**与**一项严格零历史隔离盲测实验**，全程以“不暗中引入 \(\gamma\) 定义即排除 \(1/2\)”作为前置试纸标准。在 Open Math OS Platform 上严格执行 **Ultramath 思考强度专用规则**（协调器与成员全部运行 **Kimi K3.1 Pro**），并行组建 3 个 Ultramath 群组共 **26 名成员**（U1 8/8 验收、U2 4/8 协调器验收 + 7/8 成稿报告后按预算优雅中止后台任务、U3 10/10 严格隔离盲测验收；前期误发的低强度单代理测试会话已全部中止并弃用）。所有平台私有会话、标识与凭证均不入库。
+
+### 主线与取舍
+
+1. **中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 跨地方高度比较。** [19A](research/connection19.md) 构造无条件基切变 \(C(q)\)-对照 \(\Phi_0^{(q)}=\Phi_0 U(q-\gamma)\)，证明**归一化加法禁行定理**（常规范形族 \(A_c\in M_3(\mathbb Q(z))\iff c\in\mathbb Q\)，一般加法框架下 \(r\in\mathbb Q\iff\gamma\in\mathbb Q\)），给出公共有理标量 ODE \(zF'''+2(z+1)F''+(z+2)F'=1\) 及跳出加法框架的秩-3 有理对照 \(B(z)\)，求出精确闭式 \(p\)-曲率 \(\psi_p(A_c)\)（\((3,2)\) 项于 \(z=1\) 处即 Kurepa \(\delta_p\bmod p\)），并逐项体检 Bost（\(y_2'=-y_2\) 在全部素数处 \(D^p=1\ne 0\) 直接失效）、Arakelov、Dwork 过收敛 \(F\)-等晶（以 \(N_p=\operatorname{diag}(1,2),N_{\mathbb R}=\operatorname{diag}(1,2r-1)\) 证出跨地方独立反模型）与精炼 Siegel–Shidlovskii。
+2. **全局正收敛半径整系数 \(G\)-函数与 Gevrey-1 算术约束。** [19B](research/global19.md) 证明精确 \(e^t\)-缺陷分解 \(g_0(t)=-\mathcal S_p(B)(e^t-1)+g_p^{\mathrm{int}}(t)\)、有限估值证书与 \(g_0\) 为 \(G\)-函数的精确充要判据（\(\lim\frac{\log d_n}{n}=C_{\mathcal P}<\infty\)，阻断 Bombieri–André/Chudnovsky 半径乘积矛盾）；以整除引理证明有理恰当 \(\implies\) 整恰当及代数原函数几乎处处整；进一步构造**无条件全局正收敛半径（\(R=1/2\)）非 holonomic 全素数单位反例**（自然边界 \(\operatorname{Re}t=-1/2\)、\(|B|\le 3(1+t)\)、\(\mathcal S_\infty=0\)、全部素数 \(p\ge 2\) 同步满足 \(\mathcal S_p\in\mathbb Z_p^\times\)，另附初等 \(R=1/3\) 反例与目标 \(1/2\) 变体）；由 7 维 \(E\)-函数恒等式无条件推出 \(\delta^{(1)},\delta^{(2)},\delta^{(4)}\) 至少其一超越。
+3. **严格零历史隔离盲测实验（10 条独立路线）。** [19C](research/blind19.md) 在仅提供 \(\gamma=-\Gamma'(1)\) 与五大理论领域、完全屏蔽前 18 轮一切文档的条件下，10/10 条方向独立验收，产出无数值正核证明与显式收敛的 Laguerre–Hankel–Schur \(\zeta\)-值逼近族（误差 \(\le\frac1{2(N+1)}\)）、奇 \(\zeta\) 指数周期恒等式 \(\gamma=1-\frac12\log 2-T\)、CM 点 Kronecker 恒等式 \(G^4X^4=4\pi^3e^\gamma\)、Dwork 一阶喷流 \(1/2\)-反例 \(Q(a)=1-\frac a2\Gamma(a+1)\) 与 \(p=2\) 缩放抹除 \(\pi(-1/2)=1\)、Barnes 混合喷流退化（\(\forall N\ge 2,\ J_N\in\mathbb Q\)），以及 \(q\)-Gamma 中点 Baker–Mahler 加速形式 \(D(e^{-\varepsilon})=\gamma-\frac{5}{288}\varepsilon^2+\frac{217}{691200}\varepsilon^4+O(\varepsilon^6)\)。
+
+### Open Math OS Ultramath 审查与修正摘要
+
+完整核对记录见 [19D](research/audit19.md)：
+
+* 拦截并修正 U2 m4 初稿 \(\delta_2\equiv 1\pmod 2\) 笔误为精确的 \(\delta_2\equiv 4\pmod 8\)（\(v_2(\delta_2)=2\)）、\(\mathcal S_2(B_{1/2})\equiv 1\pmod 8\)；采纳 U2 m3 对单极点非恰当条件 \((c_0,d)\ne(0,0)\) 及形式/有理函数原函数术语的澄清；拦截并双认证 U3 d7 初稿 \(D(e^{-\varepsilon})\) 的 \(\varepsilon^4\) 系数修正为精确 \(+\frac{217}{691200}\)；修正 U3 d9/d10 两处局部表达式笔误；统一 U1 \(a=-c\) 符号约定并修正标量递推漏写的因子 \(n\)；在本地将 Kronecker CM 恒等式的 \(\beta'(1)\) 计算由有限差分升级为 50 位解析导数（相对误差 \(0.0\)）。
+
+本轮新增 `connection` 复算组（`connection19`、`global19`、`blind19`），全仓共 **44 个**复算入口，并已在 Git 暂存区导出的干净副本中全部核验，同步更新英汉双语 GitHub 文档。所有结论仍为研究草稿，尚未证明 \(\gamma\) 无理或超越。

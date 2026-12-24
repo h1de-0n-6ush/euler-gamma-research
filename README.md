@@ -8,7 +8,8 @@
 
 ## 从这里开始
 
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 18 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 19 轮的问题、方法、反例和改换方向的依据。
+* [第十九轮总览](research/gamma19.md) 聚焦中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 的跨地方高度比较、全局正收敛半径整系数 \(G\)-函数与全素数非 holonomic 反例，以及严格零历史隔离的 10 路线盲测实验。
 * [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。
 * [第十七轮总览](research/gamma17.md) 给出汇合超几何约分图谱、Sondow 精确对数分解、三维非三角化秩一重置定理与不规则奇点障碍。
 * [第十六轮总览](research/gamma16.md) 给出正 Binet 核障碍、任意维隐状态递推、势论速度极限与八次加速核。
@@ -18,6 +19,14 @@
 * [第十二轮总览](research/gamma12.md) 介绍差分修正和有限证书。
 * [复算指南](REPRODUCING.md) 说明环境、脚本、证书和检查范围。
 * [上一轮的原始模型](research/short11.md) 定义共同对数表以及全文沿用的符号。
+
+## 第十九轮的结果
+
+[中心连接矩阵跨地方比较](research/connection19.md) 构造了保方程的无条件基切变 \(C(q)\)-对照，证明**归一化加法禁行定理**（常规范形族 \(A_c\in M_3(\mathbb Q(z))\iff c\in\mathbb Q\)，从而取 \(r=q\in\mathbb Q\) 与 \(\gamma\in\mathbb Q\) 精确循环），给出公共有理标量 ODE 与跳出加法框架的秩-3 有理对照 \(B(z)\)，求出精确闭式 \(p\)-曲率 \(\psi_p(A_c)\)（\((3,2)\) 项于 \(z=1\) 处即 Kurepa \(\delta_p\bmod p\)），并逐项否证 Bost 代数叶（\(y_2'=-y_2\) 在一切素数处 \(D^p=1\ne 0\)）、纯 Arakelov 度量与解耦 Dwork 局部满秩对 \(1/2\) 的辨别能力。
+
+[全局正收敛半径整系数 \(G\)-函数](research/global19.md) 证出精确 \(e^t\)-缺陷分解 \(g_0(t)=-\mathcal S_p(B)(e^t-1)+g_p^{\mathrm{int}}(t)\) 与 \(g_0\) 为 \(G\)-函数的精确充要判据（\(\lim\frac{\log d_n}{n}=C_{\mathcal P}<\infty\)，阻断 Bombieri–André/Chudnovsky 半径乘积矛盾），以整除引理证明有理恰当自动整恰当及代数原函数几乎处处整；进一步构造**无条件全局正收敛半径（\(R=1/2\)）非 holonomic 全素数单位反例**（自然边界 \(\operatorname{Re}t=-1/2\)、\(|B|\le 3(1+t)\)、\(\mathcal S_\infty=0\)、全部素数 \(p\ge 2\) 同时满足 \(\mathcal S_p\in\mathbb Z_p^\times\)），并由 7 维 \(E\)-函数恒等式无条件推出 \(\delta^{(1)},\delta^{(2)},\delta^{(4)}\) 至少其一超越。
+
+[严格零历史隔离盲测实验](research/blind19.md) 在完全屏蔽前 18 轮上下文的条件下由 10 名 Ultramath 成员全部验收，独立产出无数值正核证明与收敛的 Laguerre–Hankel–Schur \(\zeta\)-值逼近族（误差 \(\le\frac1{2(N+1)}\)）、奇 \(\zeta\) 指数周期恒等式 \(\gamma=1-\frac12\log 2-T\)、CM 点 Kronecker 恒等式 \(G^4X^4=4\pi^3e^\gamma\)、Dwork 一阶喷流 \(1/2\)-反例 \(Q(a)=1-\frac a2\Gamma(a+1)\) 与 \(p=2\) 缩放抹除、Barnes 混合喷流退化（\(\forall N\ge 2,\ J_N\in\mathbb Q\)），以及 \(q\)-Gamma 中点 Baker–Mahler 加速形式 \(D(e^{-\varepsilon})=\gamma-\frac{5}{288}\varepsilon^2+\frac{217}{691200}\varepsilon^4+O(\varepsilon^6)\)。复核记录见 [19D](research/audit19.md)。
 
 ## 第十八轮的结果
 
