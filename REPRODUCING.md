@@ -14,8 +14,9 @@ python replay.py
 | `python replay.py early` | 递推、Smith 约分、局部常数、插值与幂和 | 8 |
 | `python replay.py tables` | 第十轮对数表、证书和格变换 | 6 |
 | `python replay.py bounds` | 第十一轮共同表、界和有限分母 | 4 |
-| `python replay.py signed` | 本轮差分、平移、精确分母、两路证书和固定对数 | 6 |
+| `python replay.py signed` | 第十二轮差分、平移、精确分母、两路证书和固定对数 | 6 |
 | `python replay.py jets` | 第十三轮局部反演、两种同时逼近、二进最优性与行列式 | 5 |
+| `python replay.py rigidity` | 第十四轮最小分母、层间进位、固定核和整数形式 | 4 |
 
 ## 如何核对结果
 
@@ -32,3 +33,10 @@ python replay.py
 通过测试表示指定有限样例通过，不能自动证明渐近陈述。早期附带的 Lean 片段未在本轮重放，不能据此将项目视为完整的形式证明。
 
 第十三轮 jets 组逐行对照五份同名输出。joint13 与 raw13 先从未取整的有限对数表构造，再以去极点 zeta 级数验证。det13 只计算有理目标的一阶，不依赖其余阶的浮点近似。
+
+第十四轮的四份标准输出也逐行比较。若只复核第十三、十四轮，可用 python replay.py jets rigidity。原 raw13 的默认起点保持不变，新增的可选参数允许用最小分母起点重放同一个实端算法。
+
+* [minimal14.py](research/minimal14.py) 检验 1088 个二进阶数和精度组合、八个共同分母样本及两种目标的原始导数区间。
+* [layers14.py](research/layers14.py) 从圆柱集求六组 Iwasawa 系数，复核前五阶进位、局部斜率与 120 个三行组合。
+* [kernel14.py](research/kernel14.py) 验证多项式整除、有限处第 0 至 6 阶同余及等行数的实误差区间。旧表截断参数比新表少 1。
+* [integer14.py](research/integer14.py) 先用精确分数检查插值与大素数分母，再用 Arb 检查有限误差符号。这里没有测试任意素数的无穷极限、回返引理或动机比较猜想。

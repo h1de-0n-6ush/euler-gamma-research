@@ -1,0 +1,8 @@
+p q layers precision mass numerator
+2 3 8 10 902 468
+3 2 6 7 1523 720
+5 2 4 5 857 825
+5 3 4 5 824 775
+7 2 3 4 544 1197
+7 3 3 4 1296 945
+nonconsecutive and consecutive triples checked 120

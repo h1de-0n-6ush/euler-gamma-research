@@ -14,8 +14,8 @@ def small_unit(N,x,y):
     raise ArithmeticError("increase precision")
 
 
-def raw(N,half):
-    Q,W,abc,data=seed(N)
+def raw(N,half,make_seed=seed):
+    Q,W,abc,data=make_seed(N)
     seed_out=expand(Q,abc)
     scale=2**N
     K=2*(N+(Q*scale*factorial(N)).bit_length()+40)
