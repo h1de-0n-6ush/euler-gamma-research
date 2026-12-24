@@ -1,3 +1,5 @@
+> 中文 | [English](REPRODUCING_EN.md)
+
 # 复算指南
 
 归档时测试环境为 Windows、CPython 3.14.4、SymPy 1.14.0、mpmath 1.3.0 和 python-flint 0.9.0。建议新建虚拟环境，使用有对应 python-flint 安装包的 Python 版本。安装依赖后，验证不需要网络、平台账号或 API 密钥。
@@ -18,6 +20,7 @@ python replay.py
 | `python replay.py jets` | 第十三轮局部反演、两种同时逼近、二进最优性与行列式 | 5 |
 | `python replay.py rigidity` | 第十四轮最小分母、层间进位、固定核和整数形式 | 4 |
 | `python replay.py grid` | 第十五轮连续平方节点微扰与预制二进字典降分母 | 2 |
+| `python replay.py barriers` | 第十六轮正 Binet 核、循环移位漂移、势论极限与八次加速核 | 2 |
 
 ## 如何核对结果
 
@@ -46,3 +49,8 @@ python replay.py
 
 * [grid15.py](research/grid15.py) 精确复算 $n\in\{6,9,12,16,21\}$ 的微扰最简分母与有限域尾和，对 $n\le96$ 的 18268 对上半区 $(n,p)$ 扫描原始点 $u=0$ 的实际抵消，并用 Arb 核对鞍点标准化误差。
 * [dict15.py](research/dict15.py) 先独立构建二进对数差分字典，再纯有理转换 14F 的固定核，验证线性版本（至 $N=576$）与较长输入版本（至 $N=144$）的联合最简性、有限处第 0 至 5 阶同余及带符号误差。这里没有形式化验证 15B、15C 的渐近定理。
+
+第十六轮 `barriers` 组的两份标准输出同样逐行比较，可用 `python replay.py barriers` 单独复核。
+
+* [binet16.py](research/binet16.py) 验证无对数调和格秩、A 组 $P_M(z)=(1-Mz)^2$ 反例的 $\Theta(M^2)$ 增长、$j_0=N/2$ 单点 Christoffel 下界、15A 单点 $T_k(n)$ 峰前非零性、三次节点最简分母以及 $d=3,4$ 循环移位矩阵的精确 $1/(k(p-1))$ 漂移。
+* [kernel16.py](research/kernel16.py) 以高精度 Arb 核对 Saff–Varga 极限 $r_*(1/2;\zeta_3)$ 与 $r_*(1/2;-1)$，以闭式 62 次 Jacobi 多项式否证 $0.2495$ 下界，并验证八次核对 $(V_2,V_3)$ 在 $N=72,144$ 的第 0 至 5 阶局部同余与 $N\le432$ 的等行数实端加速。这里没有形式化验证 16A、16B 的一般渐近定理。

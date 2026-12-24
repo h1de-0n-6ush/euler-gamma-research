@@ -1,3 +1,5 @@
+> 中文 | [English](README_EN.md)
+
 # euler-gamma-research
 
 欧拉–马歇罗尼常数 $\gamma$ 的无理性研究笔记、代码和有限计算证书。
@@ -6,13 +8,22 @@
 
 ## 从这里开始
 
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 15 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 16 轮的问题、方法、反例和改换方向的依据。
+* [第十六轮总览](research/gamma16.md) 给出正 Binet 核障碍、任意维隐状态递推、势论速度极限与八次加速核。
 * [第十五轮总览](research/gamma15.md) 给出连续平方节点微扰、奇异低维递推障碍和预制二进字典降分母。
 * [第十四轮总览](research/gamma14.md) 给出可逆递推的限制、最小分母、连续高层和固定核加速。
 * [第十三轮总览](research/gamma13.md) 给出固定素数支撑下的全部导数构造、二进精确分母和高度下界。
 * [第十二轮总览](research/gamma12.md) 介绍差分修正和有限证书。
 * [复算指南](REPRODUCING.md) 说明环境、脚本、证书和检查范围。
 * [上一轮的原始模型](research/short11.md) 定义共同对数表以及全文沿用的符号。
+
+## 第十六轮的结果
+
+[正 Binet 核障碍](research/binet16.md) 刻画了无对数调和格 $\Lambda_N$ 的精确秩与抽屉非零缺口，并用 Lukács–Chebyshev 证明凡在 $j\le0.008N$ 处非零的正核整向量必有 $L_N I(c)\to+\infty$，同时界定了 15A 单点 $T_k(n)$ 峰前非零性与高次幂节点的劣势。
+
+[任意维隐状态与高维奇异递推](research/hidden16.md) 利用连续高层段和 $\log2/\log3$ 的超越性，排除了任意维常系数隐状态递推（允许奇异与任意射影缩放）；并在高维 $M_d(\mathbb Q(X))$ 中建立 Frobenius–Smith 障碍 $r_p(\det\overline T)>r_p(a)$，以循环移位矩阵证明 $d\ge3$ 时普遍 $1/(p-1)$ 漂移下界失效。
+
+[势论速度极限与八次加速核](research/kernel16.md) 用初等次调和极大值原理求得 $\theta=1/2$ 处精确 Saff–Varga 下确界 $r_*(1/2;\zeta_3)\approx0.230311$ 及其在 $\mathbb Z[1/q][t]$ 中的可达性，并给出严格突破 $1/(1+\sqrt3)$ 的显式八次加速核对 $(V_2,V_3)$。[对数表边界](research/bridge16.md) 则量化了单指数对双指数的超越数缺口，并证明纯对数共同表的跨层小误差消去必无条件坍缩为 $Q=0$。复核记录见 [16E](research/audit16.md)。
 
 ## 第十五轮的结果
 
