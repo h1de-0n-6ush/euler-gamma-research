@@ -1,0 +1,3 @@
+Sondow exact checks: n=1 log coeff = -2 | basis primes = 8 | diag identities = 12
+Rigorous Arb sup on [0.008, 0.015] <= [0.998019 +/- 1.18e-7] | F(0.015)= [0.996762 +/- 2.61e-7] | F(0.016)= [1.02773 +/- 3.74e-6]
+Smooth-support removed in [uN,N] at N=10000 (u, len, removed, frac): [('1/2', 5000, 560, 0.112), ('7/10', 3000, 549, 0.183)]

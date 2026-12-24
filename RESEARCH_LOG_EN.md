@@ -2,7 +2,7 @@
 
 # Research Log & Pivots
 
-This log records the mathematical trajectory of Rounds 1 through 16 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
+This log records the mathematical trajectory of Rounds 1 through 17 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
 
 | Round | Core Problems & Results | Reason for Pivot |
 |---|---|---|
@@ -21,6 +21,7 @@ This log records the mathematical trajectory of Rounds 1 through 16 so every piv
 | [14](research/gamma14.md) | Proved linear-length high segments, exact minimal local denominators, finite-source ID, fixed-kernel acceleration, and square-node integer forms | Minimal denominators still admit $1/2$; fixed kernel keeps logs; log-free square nodes diverge quadratically |
 | [15](research/gamma15.md) | Analyzed continuous square-node perturbations, singular low-dimensional recurrence obstructions, and precomputed binary-dictionary denominator reduction | Perturbed family still diverges quadratically; $u=0$ has finite cancellations; dictionary tables retain ordinary logs |
 | [16](research/en/gamma16.md) | Established Lukács–Chebyshev barrier for positive Binet kernels, arbitrary-dim hidden-state & singular $M_d(\mathbb Q(X))$ obstructions, exact Saff–Varga speed limit, explicit degree-8 acceleration kernel, and pure-log-table collapse | High-index ($j_0\asymp N$) positive integer kernels and non-triangularizable $d\ge3$ height bounds remain open; pure log tables lack independent constant terms |
+| [17](research/en/gamma17.md) | Built unified log-free benchmark & coprimality bounds for confluent families, corrected Sondow log decomposition, tightened 16A window to $\delta_0=0.015$ via Arb certificate, proved non-triangularizable 3D rank-1 reset theorem, and localized Gevrey gap | Single-parameter confluent families lack systematic prime cancellation; high-index positive cones, log-free integer Sondow cones, and $d\ge4$ non-triangularizable drift remain open |
 
 ## Summary of Rounds 12–15
 
@@ -50,3 +51,24 @@ Full verification details are recorded in [16E](research/en/audit16.md):
 * Incorporated all valid refinements from Groups F, G, H and the four independent adversarial audits (I, J, K, L), including the characteristic-polynomial fixed number-field closure in 16B, odd-$b$ density and explicit $\mu$ convention in 16C, and quantifier/upper-bound tightening in 16D.
 
 Added the `barriers` replay group (`binet16`, `kernel16`), bringing the repository to 37 reproducible entries, verified on a clean export from the Git index together with bilingual English/Chinese documentation. All results remain research drafts; irrationality of $\gamma$ remains unproved.
+
+## Round 17 — 2026-12-24
+
+Executing the strategic pivot after Round 16, we froze pure-log-table refinements and focused on log-free prime-cancellation benchmarks, exact Sondow logarithmic decomposition and positive-kernel tightening, non-triangularizable 3D projective recurrences, and irregular-singularity Gevrey obstructions. We ran **12 direct parallel Open Math OS Platform sessions** using **Kimi K3.1 Pro** (8 research groups A–H and 4 independent adversarial audits I–L); all **12/12** returned model-call records, complete reports, and `turn_complete` events. No private sessions, identifiers, or credentials are stored in this repository.
+
+### Main Thread & Mathematical Choices
+
+1. **Confluent Hypergeometric Benchmark & Prime-Cancellation Spectra ([17A](research/en/confluent17.md)).** Compiled a unified scoreboard of major log-free $\gamma$ families and proved for the generalized Aptekarev–Hessami Pilehrood family $F_n^{(b)}$ ($\forall b\ge1$): exact integrality $B_n^{(b)}-(b+1)H_nA_n^{(b)}\in\mathbb Z$, exact Lucas periodicity $A_n^{(b)}\equiv A_{n\bmod\ell}^{(b)}\pmod\ell$, and coprimality $\gcd(A_n^{(b)},n)=\gcd(g_A^{(b)}(n),n)=1$. Exact computations for $b=2,3,4$ through $n=80$ show that while errors accelerate toward $e^{-c_b n^{(b-1)/b}}$, $A_n$-cancellation $g_A$ remains virtually trivial ($g_A=1$ or $7$).
+2. **Exact Sondow Decomposition & Tightened 16A Window ([17B](research/en/sondow17.md)).** Derived and verified to 40 digits the exact logarithmic decomposition of general polynomial-weighted Sondow integrals, explicitly correcting 16D's loose wording (the classical kernel $x(1-x)y(1-y)$ equals $2\gamma-\frac52+2\log2$ and is not log-free); proved exact log-free subspace dimension $N^2+2N-\pi(N)$, $\sum\lambda_m=-A$, and a Cauchy–Schwarz lower bound. Tightened 16A's unconditional positive-Binet-kernel divergence threshold to $\delta_0=0.015$ via a 70-subinterval Arb ball-arithmetic certificate on $[0.008,0.015]$, and proved smooth-support zero constraints remove only $O_u(N/\log N)=o(N)$ indices.
+3. **Non-Triangularizable 3D Rank-1 Reset Theorem ([17C](research/en/rank17.md)).** Working over the unramified completion $K_{\mathfrak p}/\mathbb Q_p$ and $\mathbb P^1(\mathbb F_q)$, proved without any triangularizability hypothesis that for $T(X)\in M_3(\mathbb Q(X))$ with $D=\det\overline T\not\equiv0$ and $r_p(a)=0$, every block of length $2p$ gains at least $+1$ valuation, yielding $\liminf v_p(z_n)/n\ge\frac{1}{2p}$ (asymptotically sharp against 16B's cyclic-shift constant $1/2$), $\log H_n/n\to+\infty$, and $\liminf\log H_n/(n\log n)\ge\frac{1}{2D_F(2+\beta)}$ under uniform precision.
+4. **Irregular Singularity & Arithmetic Gevrey Boundary ([17D](research/en/stokes17.md)).** Verified Rivoal's theorem (at least one of $\gamma,\delta=eE_1(1)$ is transcendental) via a self-contained $\mathbb C(z)$-linear-independence proof, and localized the missing relation-lifting / irregular Frobenius comparison gap for $e^zE_1(z)$ ($|w|_p<1$).
+
+### Open Math OS Audit Summary
+
+Full verification details are recorded in [17E](research/en/audit17.md):
+
+* Refuted Group A's derivative sign error ($p_n+3\gamma q_n$ vs. exact $p_n-\gamma q_n$), corrected Group D's $\log q_n$ typo ($2n\log n$), and caught via local `assert` Group F's conflation of total cancellation $\phi_n=\gcd(D_nA_n,C_n)$ with $g_A=\gcd(A_n,C_n)$ (at $n=20,\ell=5$, $5\mid\phi_{20}$ whereas $5\nmid g_A$).
+* Adopted Group B's exact dimension/diagonal analysis, Group C's $o(N)$ smooth-support count, and Group E's linear-independence proof; excluded Group H's trivial rounding; closed Group G's open drift gap in $d=3$ via 17C.
+* Incorporated all valid refinements from Audits I–L: the 70-subinterval Arb certificate in 17B, unramified completion $\mathcal O_{\mathfrak p}/\mathbb F_q$ and uniform unimodular basis statements in 17C, and the convergence disc and relation-lifting restatement in 17D (retaining 15A's verified $s_0$ factor).
+
+Added the `confluent` replay group (`confluent17`, `sondow17`), bringing the repository to 39 reproducible entries, verified on a clean export from the Git index with synchronized English/Chinese GitHub documentation. All results remain research drafts; irrationality of $\gamma$ remains unproved.

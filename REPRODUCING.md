@@ -21,6 +21,7 @@ python replay.py
 | `python replay.py rigidity` | 第十四轮最小分母、层间进位、固定核和整数形式 | 4 |
 | `python replay.py grid` | 第十五轮连续平方节点微扰与预制二进字典降分母 | 2 |
 | `python replay.py barriers` | 第十六轮正 Binet 核、循环移位漂移、势论极限与八次加速核 | 2 |
+| `python replay.py confluent` | 第十七轮汇合超几何约分图谱、Sondow 精确对数分解、Arb 窗口证书与三维重置 | 2 |
 
 ## 如何核对结果
 
@@ -54,3 +55,8 @@ python replay.py
 
 * [binet16.py](research/binet16.py) 验证无对数调和格秩、A 组 $P_M(z)=(1-Mz)^2$ 反例的 $\Theta(M^2)$ 增长、$j_0=N/2$ 单点 Christoffel 下界、15A 单点 $T_k(n)$ 峰前非零性、三次节点最简分母以及 $d=3,4$ 循环移位矩阵的精确 $1/(k(p-1))$ 漂移。
 * [kernel16.py](research/kernel16.py) 以高精度 Arb 核对 Saff–Varga 极限 $r_*(1/2;\zeta_3)$ 与 $r_*(1/2;-1)$，以闭式 62 次 Jacobi 多项式否证 $0.2495$ 下界，并验证八次核对 $(V_2,V_3)$ 在 $N=72,144$ 的第 0 至 5 阶局部同余与 $N\le432$ 的等行数实端加速。这里没有形式化验证 16A、16B 的一般渐近定理。
+
+第十七轮 `confluent` 组的两份标准输出同样逐行比较，可用 `python replay.py confluent` 单独复核。
+
+* [confluent17.py](research/confluent17.py) 精确复算广义汇合超几何族 \(b=2,3,4\) 至 \(n=80\) 的整性、互素性、总约分因子 \(\phi_n\) 与 \(A_n\) 约分因子 \(g_A\)，检验 1,047 组 Lucas 同余，并核验三维非三角化矩阵在 \(p\in\{5,7,11,13\}\) 处每长 \(2p\) 区间至少增 1。
+* [sondow17.py](research/sondow17.py) 以 40 位二重数值积分核对 Sondow 精确对数公式与 \(n=1\) 经典核的 \(+2\log2\) 项、8 个素数独立基与 12 个对角恒等式，并以 70 个子区间的 Arb 严格区间算术认证 \([0.008,0.015]\) 上一致满足 \(F_{\mathrm{red}}<0.999\)。这里没有形式化验证 17C、17D 的一般渐近与超越数定理。

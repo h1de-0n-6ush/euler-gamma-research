@@ -21,10 +21,11 @@ python replay.py
 | `python replay.py rigidity` | Round 14 minimal denominators, Iwasawa carries, fixed kernels, and square-node integer forms | 4 |
 | `python replay.py grid` | Round 15 continuous square-node perturbations and precomputed binary-dictionary tables | 2 |
 | `python replay.py barriers` | Round 16 positive Binet kernels, cyclic-shift drift, Saff–Varga limit, and degree-8 kernel | 2 |
+| `python replay.py confluent` | Round 17 confluent prime spectra, exact Sondow decomposition, Arb threshold certificate, and 3D reset | 2 |
 
 ## Verification Details
 
-All 37 replay entries across Rounds 1 through 16 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, and `barriers` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
+All 39 replay entries across Rounds 1 through 17 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, and `confluent` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
 
 * **Round 12 (`signed`)**: [correct12.py](research/correct12.py) chooses integer rows before cross-checking against built-in $\gamma$; [translate12.py](research/translate12.py) checks target $1/2$; [support12.py](research/support12.py) verifies exact minimal common denominators by prime factorization; [farey12.py](research/farey12.py) and [independent12.py](research/independent12.py) generate and independently audit Farey rational bounds; [fixed12.py](research/fixed12.py) verifies two-log controls.
 * **Round 13 (`jets`)**: Five scripts compared line-by-line against saved `.txt` outputs, verifying finite-place inversion, simultaneous approximations for $\gamma$ and $1/2$, exact 2-adic optimality, and three-layer determinant arithmetic.
@@ -33,5 +34,8 @@ All 37 replay entries across Rounds 1 through 16 pass (`run_checks.py` internall
 * **Round 16 (`barriers`)**:
   * [binet16.py](research/binet16.py) verifies exact log-free lattice ranks, refutes Group A's $P_M(z)=(1-Mz)^2$ counterexample (confirming $\Theta(M^2)$ growth), computes exact single-point Christoffel lower bounds at $j_0=N/2$, checks pre-peak nonvanishing of $T_k(n)$, verifies cubic-node denominators and errors, and confirms exact $1/(k(p-1))$ $p$-adic drift for $d=3,4$ cyclic-shift matrices.
   * [kernel16.py](research/kernel16.py) evaluates the exact Saff–Varga limits $r_*(1/2;\zeta_3)$ and $r_*(1/2;-1)$ via Arb, refutes the invalid $0.2495$ bound with a closed-form degree-62 Jacobi polynomial ($0.245472$), verifies exact order 0–5 local $p$-adic congruences of the degree-8 pair $(V_2,V_3)$ at $N=72,144$, and benchmarks archimedean acceleration against 14F up to $N=432$ (864 rows) at 1400-bit precision.
+* **Round 17 (`confluent`)**:
+  * [confluent17.py](research/confluent17.py) verifies exact integrality, coprimality $\gcd(A_n^{(b)},n)=\gcd(g_A^{(b)}(n),n)=1$, total cancellation $\phi_n$, and $A_n$-cancellation $g_A$ for $b=2,3,4$ through $n=80$, checks 1,047 Lucas congruences, and verifies the 3D non-triangularizable $2p$-block valuation gain at $p\in\{5,7,11,13\}$.
+  * [sondow17.py](research/sondow17.py) verifies the exact Sondow logarithmic formula and the $+2\log2$ term at $n=1$ to 40 digits, checks 8 prime-independence basis polynomials and 12 diagonal identities, and certifies $\sup_{u\in[0.008,0.015]}\inf_{b>0}F_{\mathrm{red}}(u,b)\le0.99802<1$ via 70 Arb ball-arithmetic subintervals.
 
 Passing finite tests certifies only the checked finite instances and does not constitute an asymptotic or formal proof. Early Lean snippets in the repository were not replayed in Rounds 12–16 and do not constitute a formal proof of irrationality. When running individual scripts directly, change into `research/` first, and avoid running Round 10's `generate` mode during routine checks (it overwrites saved certificates).

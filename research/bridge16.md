@@ -43,4 +43,4 @@ $$
 * $\zeta(1+s)$ 与 $\Gamma(1+s)$ 的反射公式、Borel–Laplace 变换的支集平移（整体平移 $\delta$）及精确分布/范数相容性（如 [14D](source14.md) 的固定频率 Vandermonde 识别）确实可以通过固定一阶矩或支集原点排斥一切 $\delta\ne0$。
 * **然而排斥一切 $\delta\ne0$ 对 $\gamma$ 是否无理不施加任何约束：** 若 $\gamma=r\in\mathbb Q$，真芽自身仍以 $\delta=0$ 满足全部归一化与识别条件。只有独立证明“若 $\gamma\in\mathbb Q$ 则某套固定归一化构造被迫落到 $\delta\ne0$”，平移障碍才会转化为无理性证明。
 
-另一方面，在含常数项的纯整数形式路线（如 Sondow 二重积分 $\iint_{[0,1]^2}\frac{P_n(x,y)}{(1-xy)(-\log(xy))}\,dx\,dy=A_n\gamma-B_n$ 及其加权推广）中，配合非零性，误差衰减率 $\kappa$ 与调和公分母 $\operatorname{lcm}(1,\ldots,cn)$ 算术代价 $C$ 满足 $\mathcal R=\kappa/C>1$ 是清分母方法导出无理性的**充分条件**（而非一般必要条件）。本轮及前十五轮考察的显式无对数积分与插值族均未跨越 $\mathcal R=1$；将 [16A](binet16.md) 的光滑数无对数格与正核/Padé 非零性结合仍面临同样的算术高度障碍。
+另一方面，在含常数项的纯整数形式路线（如带无对数约束的 Sondow 二重积分 $\iint_{[0,1]^2}\frac{P_n(x,y)}{(1-xy)(-\log(xy))}\,dx\,dy$；注意经典核 $x^n(1-x)^ny^n(1-y)^n$ 实际含素数对数，详见 [17B 更正](sondow17.md)）中，配合非零性，误差衰减率 $\kappa$ 与调和公分母 $\operatorname{lcm}(1,\ldots,cn)$ 算术代价 $C$ 满足 $\mathcal R=\kappa/C>1$ 是清分母方法导出无理性的**充分条件**（而非一般必要条件）。本轮及前十五轮考察的显式无对数积分与插值族均未跨越 $\mathcal R=1$；将 [16A](binet16.md) 的光滑数无对数格与正核/Padé 非零性结合仍面临同样的算术高度障碍。

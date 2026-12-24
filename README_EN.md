@@ -6,11 +6,12 @@ Research notes, verification scripts, and finite computational certificates towa
 
 **This project has NOT proved that $\gamma$ is irrational.** The central focus is identifying which arithmetic compatibility conditions genuinely constrain the archimedean constant and which still admit rational controls (such as $1/2$). All notes are research drafts and have not undergone peer review or complete formal verification.
 
-> **Bilingual note:** The top-level repository documentation ([README_EN.md](README_EN.md), [RESEARCH_LOG_EN.md](RESEARCH_LOG_EN.md), [REPRODUCING_EN.md](REPRODUCING_EN.md)) and all Round 16 research papers ([research/en/gamma16.md](research/en/gamma16.md) and 16A–16E) are provided in both English and Chinese. Historical working notes from Rounds 01–15 remain in Chinese (with English Open Math OS audit notes where applicable).
+> **Bilingual note:** The top-level repository documentation ([README_EN.md](README_EN.md), [RESEARCH_LOG_EN.md](RESEARCH_LOG_EN.md), [REPRODUCING_EN.md](REPRODUCING_EN.md)) and all Round 16–17 research papers ([research/en/gamma17.md](research/en/gamma17.md), [research/en/gamma16.md](research/en/gamma16.md), and 16A–17E) are provided in both English and Chinese. Historical working notes from Rounds 01–15 remain in Chinese (with English Open Math OS audit notes where applicable).
 
 ## Start Here
 
-* [Research Log (English)](RESEARCH_LOG_EN.md) ([中文](RESEARCH_LOG.md)) records the problems, methods, counterexamples, and pivots across Rounds 1 through 16.
+* [Research Log (English)](RESEARCH_LOG_EN.md) ([中文](RESEARCH_LOG.md)) records the problems, methods, counterexamples, and pivots across Rounds 1 through 17.
+* [Round 17 Overview (English)](research/en/gamma17.md) ([中文](research/gamma17.md)) presents the confluent hypergeometric prime-cancellation benchmark, exact Sondow logarithmic decomposition, the non-triangularizable 3D rank-1 reset theorem, and the irregular-singularity Gevrey obstruction.
 * [Round 16 Overview (English)](research/en/gamma16.md) ([中文](research/gamma16.md)) presents the positive-Binet-kernel barrier, arbitrary-dimensional hidden-state and singular projective recurrence obstructions, the Saff–Varga potential-theoretic speed limit, and an explicit degree-8 acceleration kernel.
 * [Round 15 Overview](research/gamma15.md) covers continuous square-node perturbations, singular low-dimensional recurrence obstructions, and denominator reduction via a precomputed binary dictionary.
 * [Round 14 Overview](research/gamma14.md) covers invertible recurrence limitations, exact local minimal denominators, linear-length consecutive high-coefficient segments, and fixed-kernel acceleration.
@@ -18,6 +19,13 @@ Research notes, verification scripts, and finite computational certificates towa
 * [Round 12 Overview](research/gamma12.md) introduces signed logarithmic differences and finite rational-exclusion certificates.
 * [Reproducing Guide (English)](REPRODUCING_EN.md) ([中文](REPRODUCING.md)) explains the Python environment, replay scripts, certificates, and verification scope.
 * [Baseline Model from Round 11](research/short11.md) defines the common logarithmic table and notation used throughout.
+
+## Round 17 Results
+
+* **[Confluent Hypergeometric Benchmark & Prime-Cancellation Spectrum (17A)](research/en/confluent17.md)** ([中文](research/confluent17.md)) compiles a unified scoreboard of major log-free $\gamma$ approximation families and proves exact integrality $B_n^{(b)}-(b+1)H_nA_n^{(b)}\in\mathbb Z$, Lucas periodicity $A_n^{(b)}\equiv A_{n\bmod\ell}^{(b)}\pmod\ell$, and coprimality $\gcd(A_n^{(b)},n)=\gcd(g_A^{(b)}(n),n)=1$ for all $b\ge1$ in the generalized Aptekarev–Hessami Pilehrood family $F_n^{(b)}$; exact arithmetic through $n=80$ confirms virtually zero prime cancellation dividing $A_n^{(b)}$.
+* **[Exact Sondow Log Decomposition & Tightened Positive-Kernel Window (17B)](research/en/sondow17.md)** ([中文](research/sondow17.md)) establishes the exact logarithmic formula for polynomial-weighted Sondow double integrals and corrects 16D's loose wording (the classical kernel $x(1-x)y(1-y)$ equals $2\gamma-\frac52+2\log2$ and is **not** log-free), determines the exact log-free subspace dimension $N^2+2N-\pi(N)$ and a Cauchy–Schwarz lower bound, rigorously tightens 16A's unconditional positive-Binet-kernel divergence threshold to $\delta_0=0.015$ via a 70-subinterval Arb ball-arithmetic certificate, and proves smooth-support prime constraints force only $O_u(N/\log N)=o(N)$ zero entries.
+* **[Non-Triangularizable 3D Rank-1 Reset Theorem (17C)](research/en/rank17.md)** ([中文](research/rank17.md)) removes the triangularizability hypothesis of 16B in dimension $d=3$: working over the unramified completion $K_{\mathfrak p}/\mathbb Q_p$ and $\mathbb P^1(\mathbb F_q)$, whenever $D=\det\overline T\not\equiv0$ and $r_p(a)=0$, every block of length $2p$ gains at least $+1$ valuation, yielding the universal drift $\liminf v_p(z_n)/n\ge\frac{1}{2p}$ (matching 16B's cyclic-shift constant $1/2$ asymptotically), $\log H_n/n\to+\infty$, and $\liminf\log H_n/(n\log n)\ge\frac{1}{2D_F(2+\beta)}$ under uniform local precision.
+* **[Irregular Singularity & Arithmetic Gevrey Boundary (17D)](research/en/stokes17.md)** ([中文](research/stokes17.md)) verifies Rivoal's theorem (at least one of $\gamma,\delta=eE_1(1)$ is transcendental) via a self-contained linear-independence proof and localizes the arithmetic Gevrey-1 / relation-lifting gap for the Euler exponential motive. See [Audit 17E](research/en/audit17.md) for the full review record.
 
 ## Round 16 Results
 

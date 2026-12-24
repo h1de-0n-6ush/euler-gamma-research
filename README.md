@@ -8,7 +8,8 @@
 
 ## 从这里开始
 
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 16 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 17 轮的问题、方法、反例和改换方向的依据。
+* [第十七轮总览](research/gamma17.md) 给出汇合超几何约分图谱、Sondow 精确对数分解、三维非三角化秩一重置定理与不规则奇点障碍。
 * [第十六轮总览](research/gamma16.md) 给出正 Binet 核障碍、任意维隐状态递推、势论速度极限与八次加速核。
 * [第十五轮总览](research/gamma15.md) 给出连续平方节点微扰、奇异低维递推障碍和预制二进字典降分母。
 * [第十四轮总览](research/gamma14.md) 给出可逆递推的限制、最小分母、连续高层和固定核加速。
@@ -16,6 +17,14 @@
 * [第十二轮总览](research/gamma12.md) 介绍差分修正和有限证书。
 * [复算指南](REPRODUCING.md) 说明环境、脚本、证书和检查范围。
 * [上一轮的原始模型](research/short11.md) 定义共同对数表以及全文沿用的符号。
+
+## 第十七轮的结果
+
+[汇合超几何约分图谱](research/confluent17.md) 汇总了主要无对数 \(\gamma\) 逼近族的统一基准，对广义 Aptekarev–Hessami Pilehrood 族 \(F_n^{(b)}\)（\(\forall b\ge1\)）证明精确整性 \(B_n^{(b)}-(b+1)H_nA_n^{(b)}\in\mathbb Z\)、Lucas 周期性与互素限制 \(\gcd(A_n^{(b)},n)=\gcd(g_A^{(b)}(n),n)=1\)，实测 \(n\le80\) 几乎无额外素数约分。
+
+[Sondow 对数结构与正 Binet 核](research/sondow17.md) 给出一般 Sondow 二重积分的精确对数分解并更正 16D 表述（经典核 \(x(1-x)y(1-y)\) 含 \(+2\log2\)），确定无对数子空间维数 \(N^2+2N-\pi(N)\)；并以 Arb 严格区间证书将 16A 正核发散窗口收紧至 \(\delta_0=0.015\)，证明光滑数零约束仅删 \(o(N)\) 下标。
+
+[三维秩一重置定理](research/rank17.md) 在不要求可三角化的前提下证明 \(d=3\) 且 \(r_p(a)=0\) 时非捕获轨道必有普遍漂移 \(\liminf v_p(z_n)/n\ge\frac{1}{2p}\)，推出超指数与 \(\frac{1}{2D_F(2+\beta)}n\log n\) 高度下界。[不规则奇点边界](research/stokes17.md) 核验 \(\gamma,\delta\) 至少其一超越并定位算术 Gevrey 比较缺口。复核记录见 [17E](research/audit17.md)。
 
 ## 第十六轮的结果
 

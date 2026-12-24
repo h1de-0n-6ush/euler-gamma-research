@@ -1,0 +1,28 @@
+> [中文](../gamma17.md) | English
+
+# Round 17: Confluent Prime-Cancellation Spectra, Exact Sondow Log Decomposition, and the 3D Rank-1 Reset Theorem
+
+**This round did NOT prove that the Euler–Mascheroni constant $\gamma$ is irrational.** Throughout, "proof" refers to a mathematical derivation under the stated hypotheses, not yet peer-reviewed or formally verified in Lean. Following the post-Round-16 strategic pivot, we froze pure-log-table refinements and focused on log-free prime-cancellation benchmarks, exact Sondow logarithmic decomposition and positive-Binet-kernel tightening, non-triangularizable 3D projective recurrences, and irregular-singularity Gevrey obstructions.
+
+## 1. Comparison with Round 16
+
+| Topic | Round 17 Result | Boundaries & Open Gaps |
+|---|---|---|
+| [17A: Confluent Benchmark & Prime Spectra](confluent17.md) | Compiles a unified scoreboard of major log-free $\gamma$ families; proves exact integrality $B_n^{(b)}-(b+1)H_nA_n^{(b)}\in\mathbb Z$, Lucas periodicity $A_n^{(b)}\equiv A_{n\bmod\ell}^{(b)}\pmod\ell$, and coprimality $\gcd(A_n^{(b)},n)=\gcd(g_A^{(b)}(n),n)=1$ for all $b\ge1$ in the generalized Aptekarev–Hessami Pilehrood family $F_n^{(b)}$; exact arithmetic through $n=80$ finds virtually zero $A_n$-cancellation | Harmonic poles from parameter differentiation break standard Zudilin floor cancellation; factorial-scale $A_n^{(b)}\ge n!\binom{2n}n$ remains far too large |
+| [17B: Sondow Log Structure & Positive Binet Kernel](sondow17.md) | Derives the exact logarithmic formula for general Sondow double integrals and **corrects 16D** (classical $x(1-x)y(1-y)$ equals $2\gamma-\frac52+2\log2$ and is not log-free); proves log-free subspace dimension $N^2+2N-\pi(N)$, $\sum\lambda_m=-A$, and Cauchy–Schwarz lower bound; tightens 16A's divergence threshold to $\delta_0=0.015$ via a 70-subinterval Arb certificate, and proves smooth-support constraints remove only $O_u(N/\log N)=o(N)$ indices | Asymptotic lower bound on $D_N J(P)$ over the integer nonnegative log-free Sondow cone and high-index ($j_0\in(0.015N,N)$) full-integer positive Binet kernels remain open |
+| [17C: Non-Triangularizable 3D Rank-1 Reset](rank17.md) | Proves via the **rank-1 reset principle** on $\mathbb P^1(\mathbb F_q)$ (without triangularizability) that for $T(X)\in M_3(\mathbb Q(X))$ with $D=\det\overline T\not\equiv0$ and $r_p(a)=0$, every block of length $2p$ gains at least $+1$ valuation, yielding $\liminf v_p(z_n)/n\ge\frac{1}{2p}$ (matching 16B's cyclic-shift constant $1/2$ asymptotically), $\log H_n/n\to+\infty$, and $\liminf\log H_n/(n\log n)\ge\frac{1}{2D_F(2+\beta)}$ under uniform precision | Requires $r_p(a)=0$ and $d=3$ (for $d\ge4$, rank-deficient images have dimension $\ge2$ and need not reset to one line); does not distinguish $\gamma$ from $1/2$ |
+| [17D: Irregular Singularity & Gevrey Boundary](stokes17.md) | Gives a self-contained linear-independence verification of Rivoal (2012) (at least one of $\gamma,\delta=eE_1(1)$ is transcendental); pinpoints the Gevrey-1 divergence of $e^zE_1(z)$ ($|w|_p<1$) and explains why pure Stokes jumps do not fix $\gamma$ | Relation lifting plus non-splitting restates the relevant case of the Exponential Period Conjecture; no unconditional bridge is known |
+| [17E: Audit & Correction Record](audit17.md) | Independently audits all 12 completed Kimi sessions (8 research + 4 adversarial audits); fixes Group A's derivative sign, Group D's $q_n$ growth typo, and Group F's conflation of $\phi_n$ and $g_A$, and incorporates all I–L refinements | All results remain research drafts, not yet formally verified |
+
+## 2. Strategic Takeaways
+
+* **Diophantine Log-Free Benchmarks:** [17A](confluent17.md) unifies the confluent hypergeometric family $F_n^{(b)}$ ($b=2,3,4,\ldots$) and confirms that raising multiplicity $b$ accelerates errors to $e^{-c_b n^{(b-1)/b}}$ while leaving $g_A$ essentially trivial ($g_A=1$ or $7$ at $n=80$). [17B](sondow17.md) corrects the misconception that Sondow integrals are automatically log-free, characterizes the exact $(N^2+2N-\pi(N))$-dimensional log-free subspace (with no extra factorial denominator), nearly doubles 16A's unconditional positive-Binet-kernel window to $\delta_0=0.015$ with an Arb interval certificate, and proves smooth-support zero-forcing gives no exponential degree gain.
+* **High-Dimensional Rigidity & Irregular Singularities:** [17C](rank17.md) closes the main non-triangularizable $d=3$ gap left by [16B](hidden16.md) via a 10-line modular rank-1 reset argument matching the exact leading constant $1/2$. [17D](stokes17.md) clarifies why $E$-function linear independence yields transcendence of at least one of $\gamma,\delta$, whereas isolating $\gamma$ requires a genuine irregular-singularity relation-lifting theorem.
+
+## 3. Directions for Round 18
+
+1. **Hunting Genuine Prime-Cancellation Factors $\Phi_n$:** Search balanced multi-variable hypergeometric/Sondow log-free families and simultaneous $(1,\gamma,E_1(1))$ Padé constructions specifically for nontrivial $C_{\text{eff}} < C_{\text{raw}}$.
+2. **Dimension $d=4$ Non-Triangularizable Drift & $r_p(a)>0$:** Test whether iterated rank-deficient image intersections force a universal lower drift in $d=4$, or construct a genuine $d=4$ orbit with $v_p(z_n)/n=o(1/p)$.
+3. **Quantitative Simultaneous Approximation to $(\gamma,\delta)$:** Use explicit Hermite–Padé approximants to $(1,e^{-z},\operatorname{Ein}(z))$ around $\operatorname{Ein}(1)=\gamma+\delta e^{-1}$ to benchmark effective simultaneous Diophantine exponents for $(\gamma,\delta)$.
+
+See [Reproducing Guide](../../REPRODUCING_EN.md) and [Research Log](../../RESEARCH_LOG_EN.md).
