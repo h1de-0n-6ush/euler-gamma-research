@@ -17,6 +17,7 @@ python replay.py
 | `python replay.py signed` | 第十二轮差分、平移、精确分母、两路证书和固定对数 | 6 |
 | `python replay.py jets` | 第十三轮局部反演、两种同时逼近、二进最优性与行列式 | 5 |
 | `python replay.py rigidity` | 第十四轮最小分母、层间进位、固定核和整数形式 | 4 |
+| `python replay.py grid` | 第十五轮连续平方节点微扰与预制二进字典降分母 | 2 |
 
 ## 如何核对结果
 
@@ -40,3 +41,8 @@ python replay.py
 * [layers14.py](research/layers14.py) 从圆柱集求六组 Iwasawa 系数，复核前五阶进位、局部斜率与 120 个三行组合。
 * [kernel14.py](research/kernel14.py) 验证多项式整除、有限处第 0 至 6 阶同余及等行数的实误差区间。旧表截断参数比新表少 1。
 * [integer14.py](research/integer14.py) 先用精确分数检查插值与大素数分母，再用 Arb 检查有限误差符号。这里没有测试任意素数的无穷极限、回返引理或动机比较猜想。
+
+第十五轮 `grid` 组的两份标准输出同样逐行比较，可用 `python replay.py grid` 单独复核。
+
+* [grid15.py](research/grid15.py) 精确复算 $n\in\{6,9,12,16,21\}$ 的微扰最简分母与有限域尾和，对 $n\le96$ 的 18268 对上半区 $(n,p)$ 扫描原始点 $u=0$ 的实际抵消，并用 Arb 核对鞍点标准化误差。
+* [dict15.py](research/dict15.py) 先独立构建二进对数差分字典，再纯有理转换 14F 的固定核，验证线性版本（至 $N=576$）与较长输入版本（至 $N=144$）的联合最简性、有限处第 0 至 5 阶同余及带符号误差。这里没有形式化验证 15B、15C 的渐近定理。
