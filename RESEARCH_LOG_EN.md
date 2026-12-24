@@ -2,7 +2,7 @@
 
 # Research Log & Pivots
 
-This log records the mathematical trajectory of Rounds 1 through 17 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
+This log records the mathematical trajectory of Rounds 1 through 18 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
 
 | Round | Core Problems & Results | Reason for Pivot |
 |---|---|---|
@@ -22,6 +22,7 @@ This log records the mathematical trajectory of Rounds 1 through 17 so every piv
 | [15](research/gamma15.md) | Analyzed continuous square-node perturbations, singular low-dimensional recurrence obstructions, and precomputed binary-dictionary denominator reduction | Perturbed family still diverges quadratically; $u=0$ has finite cancellations; dictionary tables retain ordinary logs |
 | [16](research/en/gamma16.md) | Established Lukács–Chebyshev barrier for positive Binet kernels, arbitrary-dim hidden-state & singular $M_d(\mathbb Q(X))$ obstructions, exact Saff–Varga speed limit, explicit degree-8 acceleration kernel, and pure-log-table collapse | High-index ($j_0\asymp N$) positive integer kernels and non-triangularizable $d\ge3$ height bounds remain open; pure log tables lack independent constant terms |
 | [17](research/en/gamma17.md) | Built unified log-free benchmark & coprimality bounds for confluent families, corrected Sondow log decomposition, tightened 16A window to $\delta_0=0.015$ via Arb certificate, proved non-triangularizable 3D rank-1 reset theorem, and localized Gevrey gap | Single-parameter confluent families lack systematic prime cancellation; high-index positive cones, log-free integer Sondow cones, and $d\ge4$ non-triangularizable drift remain open |
+| [18](research/en/gamma18.md) | Upgraded target to transcendence: proved $\operatorname{Sym}^d$ Dwork full-rank & exact Smith invariant formula across non-Wilson and Wilson primes, constructed pure-integer multi-prime $\operatorname{Sym}^d$ counterexamples, proved Stokes centralizer $\gamma$-blindness, corrected $e^{\delta s}$ Stirling type, and derived unconditional $(\gamma,\delta)$ simultaneous approximation measure $q^{-3-\varepsilon}$ | Finite-$S$ counterexamples rule out finite-prime lifting; global positive-radius integer $G$-function Gevrey-1 test, $C_{0\to\infty}(\gamma)$ vs. overconvergent $F$-isocrystal comparison, and $e^{-1}$-elimination remain open |
 
 ## Summary of Rounds 12–15
 
@@ -72,3 +73,23 @@ Full verification details are recorded in [17E](research/en/audit17.md):
 * Incorporated all valid refinements from Audits I–L: the 70-subinterval Arb certificate in 17B, unramified completion $\mathcal O_{\mathfrak p}/\mathbb F_q$ and uniform unimodular basis statements in 17C, and the convergence disc and relation-lifting restatement in 17D (retaining 15A's verified $s_0$ factor).
 
 Added the `confluent` replay group (`confluent17`, `sondow17`), bringing the repository to 39 reproducible entries, verified on a clean export from the Git index with synchronized English/Chinese GitHub documentation. All results remain research drafts; irrationality of $\gamma$ remains unproved.
+
+## Round 18 — 2026-12-24
+
+Following the updated priority table broadening our target to **transcendence** via arithmetic tensor geometry at irregular singularities, exponential motives, Gevrey-1 relation lifting, Stokes data arithmetic, and structural exclusion of the $1/2$ control, we ran **12 independent parallel Open Math OS Platform sessions** using **Kimi K3.1 Pro** (8 research groups A–H in Stage 1 and 4 independent adversarial audits I–L in Stage 2). All **12/12** returned model-call records, complete texts, and `turn_complete` events. No private sessions, identifiers, or credentials are stored in this repository.
+
+### Main Thread & Mathematical Choices
+
+1. **$\operatorname{Sym}^d$ Dwork Frobenius Orbits & Exact Smith Invariants ([18A](research/en/tensor18.md)).** Upgraded 06A/06C from $d=1$ to arbitrary degree $d\ge 1$: proved archimedean rank drop $\le d$ if $P(\gamma)=0$ (corank $\ge k$ for $P^k$), $p$-adic full rank $d+1$ at every prime with $c_p\ne 0$ and $p>\max(d,|a_r|)$ (both non-Wilson $w=1$ and certified Wilson $w=2$ primes), exact combinatorial Smith invariant formula $s_{t-1}=M_t-M_{t-1}$ invariant in the original integral basis via $\mathrm{SL}_{d+1}(\mathbb Z_p)$, and full rank of $2X-1$ at every prime $p\ge 2$.
+2. **Multi-Prime vs. Global Adelic Gevrey-1 Relation Lifting ([18B](research/en/gevrey18.md)).** Extended 06B to any finite set of primes $S$ via local-to-global integrality ($a_n^{(S)},z_n^{(S)}\in\mathbb Z$, $\mathcal S_\infty(Z_S)=0$, $\mathcal S_q(Z_S)=M\ne 0$ simultaneously for all $q\in S$) and constructed a **single pure-integer sequence** $k_n^{(S)}\in\mathbb Z$ reproducing the $\operatorname{Sym}^d$ rank drop vs. full rank across all $q\in S$ via one unified matrix formula for any positive rational $a/b$ or irreducible radical $D^{1/d}$ (verified for $1/2,\sqrt2,2^{1/3}$ over $S=\{3,5\}$). Proved unique rational Borel reduction modulo $(1-\partial_t)\mathcal R_+^0$ and documented the confluence obstruction and global positive-radius open problem.
+3. **Stokes–Connection Matrices & $1/2$-Control Criteria ([18C](research/en/stokes18.md)).** Proved $\widehat M_\infty\operatorname{St}_\pi=C_{0\to\infty}(\gamma)M_0C_{0\to\infty}(\gamma)^{-1}$ and the **centralizer $\gamma$-blindness theorem** ($U(\delta)M_0=M_0U(\delta)$) for $(1,e^{-z},\operatorname{Ein}(z))$, classified local/global differential Galois groups of all three Euler systems, and corrected the earlier "Borel pole shift" wording for $e^{\delta s}\Gamma(1+s)$ to the exact Stirling exponential type $-1+\delta$.
+4. **Exponential Motivic Galois Group & $(\gamma,\delta)$ Simultaneous Measure ([18D](research/en/tannaka18.md)).** Recorded the exact group law $(ts,v+us)$ and dual $\operatorname{Sym}^d$ action of $\mathcal G^{\exp}(\langle E_\gamma,\mathbb Q(1)\rangle)=\mathbb G_m\ltimes\mathbb G_a$ and period-torsor genericity equivalences; proved explicit positive shifted-Legendre linear forms with exact coupled-Laplace asymptotics $\frac{\sqrt\pi e^{-1/2}}{2n^{3/2}4^n n!}$, verified exact Type-I Hermite–Padé forms ($n\le 7$, nonzero consecutive $3\times 3$ determinants), and derived the unconditional effective simultaneous rational approximation measure $\max(|\gamma-p/q|,|\delta-r/q|)\ge c_\varepsilon' q^{-3-\varepsilon}$ (conditional $\mu\le 3$).
+
+### Open Math OS Audit Summary
+
+Full verification details are recorded in [18E](research/en/audit18.md):
+
+* Refuted five algebraic errors in Group C ($G_S\ne\prod G_p$, false $v_q\ge\lceil n/2\rceil$ bound refuted at $S=\{3,5\}$, wrong $Z_S$ formula, wrong $a_1^{(S)}$, missing $g(0)=0$), three flaws in Group G (mismatched formulas, $\mathcal S_q=1$ vs. $M$, $\beta=-\xi$ sign error), Group E's entire-function monodromy and Galois-dimension errors, Group B's group law and dual-action bugs, and Group H's asymmetric Rodrigues boundary-term failure ($\int_0^1(3t-6t^2)\,dt=-1/2\ne 0$) and simultaneous-measure denial.
+* Adopted Group A's Smith formula (fixing its $c_p=0$ edge remark), Group D's confluence survey, Group F's Borel-pole refutation, and all valid fixes from Adversarial Audits I–L (removing "unique" minimizing column in 18A.2(3), explicit $a/b$ and irreducibility of $X^d-D$ plus Dwork parameter condition in 18B, fixing the $\operatorname{St}_\pi$ table typo $E_{13}\to E_{12}$ and orientation note in 18C while independently correcting Audit K's 2D global $W$-group dimension $\mathbb G_a\rtimes\mathbb G_m$, and fixing 18D.1's group law and dual $\operatorname{Sym}^d$ action).
+
+Added the `irregular` replay group (`tensor18`, `gevrey18`), bringing the repository to 41 reproducible entries, verified on a clean export from the Git index with synchronized English/Chinese GitHub documentation. All results remain research drafts; irrationality and transcendence of $\gamma$ remain unproved.

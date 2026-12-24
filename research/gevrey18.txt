@@ -1,0 +1,13 @@
+=== 1. Multi-prime kernel Z_S(t) = (M-1) - e^t h_S'(t) ===
+S=(2, 3) M=6 N=48 a1=30 v_q(a_N)={2: 24, 3: 23} |int_Z|<1e-30
+  refutes ceil(n/2) claim at [(3, 5, 2, 3), (3, 7, 3, 4), (3, 8, 3, 4)]
+S=(3, 5) M=15 N=44 a1=3151 v_q(a_N)={3: 20, 5: 10} |int_Z|<1e-30
+  refutes ceil(n/2) claim at [(3, 1, 0, 1), (3, 2, 0, 1), (3, 4, 1, 2)]
+S=(2, 3, 5) M=30 N=36 a1=3154 v_q(a_N)={2: 18, 3: 17, 5: 8} |int_Z|<1e-30
+  refutes ceil(n/2) claim at [(3, 1, 0, 1), (3, 2, 0, 1), (3, 4, 1, 2)]
+=== 2. Pure-integer multi-prime Sym^d counterexamples ===
+r=1/2 (d=1): S=(3, 5) xi=0 k_0..k_2=[3150, -38910951, 1095727698813] v_q(sum-xi*M)={3: 16, 5: 7} ranks=(inf:1, q in S:2)
+sqrt(2) (d=2): S=(3, 5) xi=1 k_0..k_2=[17, 12582, -233610350] v_q(sum-xi*M)={3: 15, 5: 8} ranks=(inf:2, q in S:3)
+2^(1/3) (d=3): S=(3, 5) xi=1 k_0..k_2=[18, 18831, -350810277] v_q(sum-xi*M)={3: 19, 5: 7} ranks=(inf:3, q in S:4)
+=== 3. Exact rational reduction modulo (1 - d/dt)g(t), g(0)=0 ===
+B_red = 19/4 + 1/(t + 2) - 4/(t + 1), |int_0^inf e^-t (1-d/dt)g|<1e-32, v_p(S_35)={3: 17, 5: 8, 7: 5}, v_2(S_35)=-4

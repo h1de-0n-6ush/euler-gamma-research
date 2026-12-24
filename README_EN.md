@@ -2,15 +2,16 @@
 
 # euler-gamma-research
 
-Research notes, verification scripts, and finite computational certificates toward the irrationality of the Euler–Mascheroni constant $\gamma$.
+Research notes, verification scripts, and finite computational certificates toward the irrationality and transcendence of the Euler–Mascheroni constant $\gamma$.
 
-**This project has NOT proved that $\gamma$ is irrational.** The central focus is identifying which arithmetic compatibility conditions genuinely constrain the archimedean constant and which still admit rational controls (such as $1/2$). All notes are research drafts and have not undergone peer review or complete formal verification.
+**This project has NOT proved that $\gamma$ is irrational or transcendental.** The central focus is identifying which arithmetic compatibility and geometric comparison conditions genuinely constrain the archimedean constant and which still admit rational or algebraic controls (such as $1/2$, $\sqrt2$, or $2^{1/3}$). All notes are research drafts and have not undergone peer review or complete formal verification.
 
-> **Bilingual note:** The top-level repository documentation ([README_EN.md](README_EN.md), [RESEARCH_LOG_EN.md](RESEARCH_LOG_EN.md), [REPRODUCING_EN.md](REPRODUCING_EN.md)) and all Round 16–17 research papers ([research/en/gamma17.md](research/en/gamma17.md), [research/en/gamma16.md](research/en/gamma16.md), and 16A–17E) are provided in both English and Chinese. Historical working notes from Rounds 01–15 remain in Chinese (with English Open Math OS audit notes where applicable).
+> **Bilingual note:** The top-level repository documentation ([README_EN.md](README_EN.md), [RESEARCH_LOG_EN.md](RESEARCH_LOG_EN.md), [REPRODUCING_EN.md](REPRODUCING_EN.md)) and all Round 16–18 research papers ([research/en/gamma18.md](research/en/gamma18.md), [research/en/gamma17.md](research/en/gamma17.md), [research/en/gamma16.md](research/en/gamma16.md), and 16A–18E) are provided in both English and Chinese. Historical working notes from Rounds 01–15 remain in Chinese (with English Open Math OS audit notes where applicable).
 
 ## Start Here
 
-* [Research Log (English)](RESEARCH_LOG_EN.md) ([中文](RESEARCH_LOG.md)) records the problems, methods, counterexamples, and pivots across Rounds 1 through 17.
+* [Research Log (English)](RESEARCH_LOG_EN.md) ([中文](RESEARCH_LOG.md)) records the problems, methods, counterexamples, and pivots across Rounds 1 through 18.
+* [Round 18 Overview (English)](research/en/gamma18.md) ([中文](research/gamma18.md)) presents $\operatorname{Sym}^d$ Dwork Frobenius orbits and exact Smith invariants, pure-integer multi-prime Gevrey-1 counterexamples, Stokes centralizer blindness, and an unconditional simultaneous approximation measure for $(\gamma,\delta)$.
 * [Round 17 Overview (English)](research/en/gamma17.md) ([中文](research/gamma17.md)) presents the confluent hypergeometric prime-cancellation benchmark, exact Sondow logarithmic decomposition, the non-triangularizable 3D rank-1 reset theorem, and the irregular-singularity Gevrey obstruction.
 * [Round 16 Overview (English)](research/en/gamma16.md) ([中文](research/gamma16.md)) presents the positive-Binet-kernel barrier, arbitrary-dimensional hidden-state and singular projective recurrence obstructions, the Saff–Varga potential-theoretic speed limit, and an explicit degree-8 acceleration kernel.
 * [Round 15 Overview](research/gamma15.md) covers continuous square-node perturbations, singular low-dimensional recurrence obstructions, and denominator reduction via a precomputed binary dictionary.
@@ -19,6 +20,13 @@ Research notes, verification scripts, and finite computational certificates towa
 * [Round 12 Overview](research/gamma12.md) introduces signed logarithmic differences and finite rational-exclusion certificates.
 * [Reproducing Guide (English)](REPRODUCING_EN.md) ([中文](REPRODUCING.md)) explains the Python environment, replay scripts, certificates, and verification scope.
 * [Baseline Model from Round 11](research/short11.md) defines the common logarithmic table and notation used throughout.
+
+## Round 18 Results
+
+* **[$\operatorname{Sym}^d$ Dwork Frobenius Orbits & Exact Smith Invariants (18A)](research/en/tensor18.md)** ([中文](research/tensor18.md)) upgrades 06A/06C to arbitrary algebraic degree $d\ge 1$ on $\operatorname{Sym}^d(H_{\mathrm{dR}}^\vee)$: proves archimedean rank drop $\le d$ if $P(\gamma)=0$, $p$-adic full rank $d+1$ at every good prime (and certified Wilson primes $p=5,13$), and an exact combinatorial formula $s_{t-1}=M_t-M_{t-1}$ for all $p$-adic Smith invariants in the original integral basis; proves $2X-1$ has full rank at every prime $p\ge 2$.
+* **[Multi-Prime vs. Global Adelic Gevrey-1 Relation Lifting (18B)](research/en/gevrey18.md)** ([中文](research/gevrey18.md)) extends 06B to any finite set of primes $S$ and constructs a **single pure-integer sequence** (no irrational parameters) reproducing the $\operatorname{Sym}^d$ rank drop vs. full rank across all $q\in S$ via one unified matrix formula for any positive rational $a/b$ or irreducible radical $D^{1/d}$; proves unique rational Borel reduction modulo $(1-\partial_t)\mathcal R_+^0$ and documents the confluence lifting barrier.
+* **[Exact Stokes–Connection Matrices & $1/2$-Control Criteria (18C)](research/en/stokes18.md)** ([中文](research/stokes18.md)) proves the exact identity $\widehat M_\infty\operatorname{St}_\pi=C_{0\to\infty}(\gamma)M_0C_{0\to\infty}(\gamma)^{-1}$ and **centralizer $\gamma$-blindness theorem** for $(1,e^{-z},\operatorname{Ein}(z))$, classifies local/global differential Galois groups of all three Euler systems, and replaces the erroneous "Borel pole shift" for $e^{\delta s}\Gamma(1+s)$ with the exact Stirling exponential type $-1+\delta$.
+* **[Exponential Motivic Galois Group & $(\gamma,\delta)$ Simultaneous Measure (18D)](research/en/tannaka18.md)** ([中文](research/tannaka18.md)) establishes the exact group law $(ts,v+us)$ and dual $\operatorname{Sym}^d$ action of $\mathcal G^{\exp}(\langle E_\gamma,\mathbb Q(1)\rangle)=\mathbb G_m\ltimes\mathbb G_a$, proves explicit positive shifted-Legendre linear forms with exact asymptotics $\frac{\sqrt\pi e^{-1/2}}{2n^{3/2}4^n n!}$, verifies exact Type-I Hermite–Padé forms ($n\le 7$, nonzero consecutive $3\times 3$ determinants), and derives the unconditional simultaneous rational approximation measure $\max(|\gamma-p/q|,|\delta-r/q|)\ge c_\varepsilon' q^{-3-\varepsilon}$. See [Audit 18E](research/en/audit18.md) for the full 12-session review record.
 
 ## Round 17 Results
 

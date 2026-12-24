@@ -22,6 +22,7 @@ python replay.py
 | `python replay.py grid` | 第十五轮连续平方节点微扰与预制二进字典降分母 | 2 |
 | `python replay.py barriers` | 第十六轮正 Binet 核、循环移位漂移、势论极限与八次加速核 | 2 |
 | `python replay.py confluent` | 第十七轮汇合超几何约分图谱、Sondow 精确对数分解、Arb 窗口证书与三维重置 | 2 |
+| `python replay.py irregular` | 第十八轮 \(\operatorname{Sym}^d\) Dwork Smith 不变量、多素数纯整数反例、Stokes 恒等式与 Hermite–Padé | 2 |
 
 ## 如何核对结果
 
@@ -60,3 +61,8 @@ python replay.py
 
 * [confluent17.py](research/confluent17.py) 精确复算广义汇合超几何族 \(b=2,3,4\) 至 \(n=80\) 的整性、互素性、总约分因子 \(\phi_n\) 与 \(A_n\) 约分因子 \(g_A\)，检验 1,047 组 Lucas 同余，并核验三维非三角化矩阵在 \(p\in\{5,7,11,13\}\) 处每长 \(2p\) 区间至少增 1。
 * [sondow17.py](research/sondow17.py) 以 40 位二重数值积分核对 Sondow 精确对数公式与 \(n=1\) 经典核的 \(+2\log2\) 项、8 个素数独立基与 12 个对角恒等式，并以 70 个子区间的 Arb 严格区间算术认证 \([0.008,0.015]\) 上一致满足 \(F_{\mathrm{red}}<0.999\)。这里没有形式化验证 17C、17D 的一般渐近与超越数定理。
+
+第十八轮 `irregular` 组的两份标准输出同样逐行比较，可用 `python replay.py irregular` 单独复核（全仓共 41 个复算入口）。
+
+* [tensor18.py](research/tensor18.py) 在原整基 \((X^m Y^{d-m})\) 中直接计算 \(2X-1\) 于全部 15 个素数（\(2\le p\le 47\)）及 5 个二次、三次整多项式在非 Wilson（\(w=1\)）与 Wilson（\(w=2\)）素数上的精确 \(p\) 进 Smith 不变量；符号核验三维 Stokes–单值–连接恒等式 \(\widehat M_\infty\operatorname{St}_\pi=C_{0\to\infty}(\gamma)M_0C_{0\to\infty}(\gamma)^{-1}\) 与中心化子不变性，并用 Arb 认证 \(\gamma-\frac12>0.07721566\)；核验移位 Legendre 正号线性型（至 \(n=16\)）及精确 Type-I Hermite–Padé（\(n=1,\ldots,7\)，相邻 \(3\times 3\) 行列式全部非零）。
+* [gevrey18.py](research/gevrey18.py) 精确复算 \(S\in\{\{2,3\},\{3,5\},\{2,3,5\}\}\) 多素数核 \(Z_S(t)\) 的整性、裂项、30 位实端积分与同步估值下界（显式否证 \(v_q\ge\lceil n/2\rceil\)），验证单一纯整数序列 \(K_S(t)\) 对 \(r=1/2,\sqrt2,2^{1/3}\) 在 \(S=\{3,5\}\) 上的同步 \(q\)-进收敛、28 位直接实积分与 \(\operatorname{Sym}^d\) 秩差，并核对有理函数模 \((1-\partial_t)g\)（\(g(0)=0\)）的精确约化及极点赋值边界。这里没有形式化验证 18A–18D 的一般渐近、动机与超越数定理。

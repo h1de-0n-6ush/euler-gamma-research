@@ -22,6 +22,7 @@
 | [15](research/gamma15.md) | 分析连续平方节点微扰分母、允许奇异层的低维递推障碍与预制二进字典降分母 | 微扰族仍二次发散，单点 $u=0$ 有有限抵消，字典表仍含普通对数 |
 | [16](research/gamma16.md) | 建立正 Binet 核 Lukács–Chebyshev 障碍、任意维隐状态递推障碍、Saff–Varga 势论极限与显式八次加速核，刻画纯对数表坍缩 | $j_0\asymp N$ 正核与非三角化高维下界仍未决，纯对数表仍缺独立常数项 |
 | [17](research/gamma17.md) | 建立汇合超几何统一基准与互素约分限制、更正 Sondow 对数分解、收紧 16A 窗口至 $\delta_0=0.015$、证出三维非三角化秩一重置定理并定位 Gevrey 障碍 | 单参数汇合族无系统素数约分；高指标正核、无对数 Sondow 整锥与 $d\ge4$ 非三角化仍开放 |
+| [18](research/gamma18.md) | 研究目标拓展至超越性：建立高次对称幂 $\operatorname{Sym}^d$ Dwork 轨道满秩与精确 Smith 不变量公式、构造单一纯整数多素数 $\operatorname{Sym}^d$ 反例、证出 Stokes 中心化子 $\gamma$-盲视定理、修正 $e^{\delta s}$ Stirling 指数型并导出 $(\gamma,\delta)$ 无条件联立逼近测度 $q^{-3-\varepsilon}$ | 有限素数集反例封死有限素数提升；全局正半径整系数 $G$-函数检验、$C_{0\to\infty}(\gamma)$ 与过收敛 $F$-等晶比较及 $e^{-1}$ 消除仍开放 |
 
 ## 第十二轮的实验顺序
 
@@ -147,3 +148,24 @@
 * 逐项吸纳 I、J、K、L 四组独立对抗审查的补严意见：包括 17B 的 70 子区间 Arb 严格区间证书、17C 的不分歧完备化 \(\mathcal O_{\mathfrak p}/\mathbb F_q\) 与一致换基表述、以及 17D 的收敛盘与关系提升缺口定位；同时记录并保留了 I 组重复质疑的 15A 精确因子 \(s_0\)。
 
 本轮新增 `confluent` 复算组（`confluent17`、`sondow17`），全仓共 39 个复算入口，并已在 Git 暂存区导出的干净副本中全部核验，同步更新英汉双语 GitHub 文档。所有结论仍为研究草稿，尚未证明 \(\gamma\) 无理。
+
+
+## 第十八轮　2026 年 12 月 24 日
+
+按照本轮更新的研究优先级，将研究目标正式由孤立无理性拓展至**超越性**，聚焦算术张量几何向不规则奇点的推广、欧拉指数动机、Gevrey-1 算术关系提升、Stokes 数据算术性质与 \(1/2\) 有理对照排除。调用 Open Math OS Platform 的 **Kimi K3.1 Pro** 并行运行 12 个独立会话（第一阶段 8 组研究 A 至 H，第二阶段 4 组独立对抗审查 I 至 L），**全部 12/12** 均获得实际模型调用记录、完整正文与 `turn_complete` 事件。所有平台私有会话、标识与凭证均不入库。
+
+### 主线与取舍
+
+1. **高次对称幂 Dwork Frobenius 轨道与精确 Smith 不变量。** [18A](research/tensor18.md) 将 06A/06C 升级到任意代数次数 \(d\ge 1\) 的 \(\operatorname{Sym}^d(H_{\mathrm{dR}}^\vee)\)：证明 \(P(\gamma)=0\) 时实端降秩 \(\le d\)（\(P^k\) 余秩 \(\ge k\)），而在一切 \(c_p\ne 0\) 且 \(p>\max(d,|a_r|)\) 的素数（含非 Wilson \(w=1\) 与认证 Wilson \(w=2\) 素数）处 \(p\) 进满秩 \(d+1\)，建立原整基下全部 Smith 不变量的精确组合公式 \(s_{t-1}=M_t-M_{t-1}\)，并证出 \(2X-1\) 在全部素数 \(p\ge 2\) 无例外满秩。
+2. **多素数与全局阿代尔 Gevrey-1 关系提升。** [18B](research/gevrey18.md) 以局部到全局素数分解将 06B 推广至任意有限素数集 \(S\)（\(a_n^{(S)},z_n^{(S)}\in\mathbb Z\)、\(\mathcal S_\infty(Z_S)=0\)、对全部 \(q\in S\) 同步收敛至 \(M\ne 0\)），进一步构造**不含任何无理数的单一纯整数序列** \(k_n^{(S)}\in\mathbb Z\)，在同一统一矩阵公式下对任意正有理数 \(a/b\) 与不可约根式 \(D^{1/d}\) 在全部 \(q\in S\) 同步复现 \(\operatorname{Sym}^d\) 秩差（对 \(1/2,\sqrt2,2^{1/3}\) 于 \(S=\{3,5\}\) 实测通过）；同时证明有理 Borel 核模 \((1-\partial_t)\mathcal R_+^0\) 的唯一标准约化并定位汇合障碍。
+3. **精确 Stokes–中心连接矩阵与 \(1/2\) 对照排除。** [18C](research/stokes18.md) 证得 \((1,e^{-z},\operatorname{Ein}(z))\) 的精确拓扑相容恒等式 \(\widehat M_\infty\operatorname{St}_\pi=C_{0\to\infty}(\gamma)M_0C_{0\to\infty}(\gamma)^{-1}\) 与**中心化子 \(\gamma\)-盲视定理**（\(U(\delta)M_0=M_0 U(\delta)\)），厘清三个欧拉微分系统的局部（\(0\) 处、\(\infty\) 处）与全局微分 Galois 群，并将此前“\(e^{\delta s}\) 平移 Borel 极点”的错误表述更正为精确的 Stirling 指数型 \(-1+\delta\)。
+4. **欧拉指数动机 Galois 群与 \((\gamma,\delta)\) 联立测度。** [18D](research/tannaka18.md) 给出 \(\mathcal G^{\exp}(\langle E_\gamma,\mathbb Q(1)\rangle)=\mathbb G_m\ltimes\mathbb G_a\) 的精确群律 \((ts,v+us)\)、对偶 \(\operatorname{Sym}^d\) 列作用与周期挠子泛性等价；证明移位 Legendre 积分显式正号线性型及其精确渐近式 \(\frac{\sqrt\pi e^{-1/2}}{2n^{3/2}4^n n!}\)，计算 \(n\le 7\) 的精确 Type-I Hermite–Padé（相邻 \(3\times 3\) 行列式全部非零），并由定量 Siegel–Shidlovskii 推出无条件有效联立有理逼近测度 \(\max(|\gamma-p/q|,|\delta-r/q|)\ge c_\varepsilon' q^{-3-\varepsilon}\)（条件 \(\mu\le 3\)）。
+
+### Open Math OS 审查与修正摘要
+
+完整核对记录见 [18E](research/audit18.md)：
+
+* 集中否证 C 组五处代数漏洞（\(G_S\ne\prod G_p\)、\(v_q\ge\lceil n/2\rceil\) 在 \(S=\{3,5\}\) 被显式否证、\(Z_S\) 与 \(a_1^{(S)}\) 错误及漏掉 \(g(0)=0\)）、G 组三处缺陷（两处不同公式、\(\mathcal S_q=1\) 误写及 \(\beta=-\xi\) 符号错）、E 组整函数单值与 Galois 群维数错误、B 组表示群律与对偶列作用错误，以及 H 组非对称 Rodrigues 边界项失效（\(\int_0^1(3t-6t^2)\,dt=-1/2\ne 0\)）与联立测度误判。
+* 采纳 A 组 Smith 公式（修正其 \(c_p=0\) 边界注记）、D 组汇合障碍综述、F 组对 Borel 极点平移的否证，以及对抗审查 I–L 的全部有效修正（包括删除 18A.2(3) 列集极小值的“唯一”措辞、补齐 18B.2 的一般正有理数 \(a/b\) 与 \(X^d-D\) 不可约前提及 Dwork 参数条件、修正 18C 表格 \(\operatorname{St}_\pi\) 笔误 \(E_{13}\to E_{12}\) 与定向说明并独立纠正 K 组对纯 \(W\)-系统二维全局群 \(\mathbb G_a\rtimes\mathbb G_m\) 的误判、修正 18D.1 群律与对偶 \(\operatorname{Sym}^d\) 公式）。
+
+本轮新增 `irregular` 复算组（`tensor18`、`gevrey18`），全仓共 41 个复算入口，并已在 Git 暂存区导出的干净副本中全部核验，同步更新英汉双语 GitHub 文档。所有结论仍为研究草稿，尚未证明 \(\gamma\) 无理或超越。

@@ -2,13 +2,14 @@
 
 # euler-gamma-research
 
-欧拉–马歇罗尼常数 $\gamma$ 的无理性研究笔记、代码和有限计算证书。
+欧拉–马歇罗尼常数 $\gamma$ 的无理性与超越性研究笔记、代码和有限计算证书。
 
-**本项目没有证明 $\gamma$ 无理。** 研究的重点是哪些算术相容条件能约束实端常数，以及哪些条件仍允许有理数对照。各篇为研究草稿，未经同行评审或完整形式化验证。
+**本项目没有证明 $\gamma$ 无理或超越。** 研究的重点是哪些算术相容与几何比较条件能约束实端常数，以及哪些条件仍允许有理数或代数数对照。各篇为研究草稿，未经同行评审或完整形式化验证。
 
 ## 从这里开始
 
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 17 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 18 轮的问题、方法、反例和改换方向的依据。
+* [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。
 * [第十七轮总览](research/gamma17.md) 给出汇合超几何约分图谱、Sondow 精确对数分解、三维非三角化秩一重置定理与不规则奇点障碍。
 * [第十六轮总览](research/gamma16.md) 给出正 Binet 核障碍、任意维隐状态递推、势论速度极限与八次加速核。
 * [第十五轮总览](research/gamma15.md) 给出连续平方节点微扰、奇异低维递推障碍和预制二进字典降分母。
@@ -17,6 +18,14 @@
 * [第十二轮总览](research/gamma12.md) 介绍差分修正和有限证书。
 * [复算指南](REPRODUCING.md) 说明环境、脚本、证书和检查范围。
 * [上一轮的原始模型](research/short11.md) 定义共同对数表以及全文沿用的符号。
+
+## 第十八轮的结果
+
+[高次对称幂 Dwork 轨道](research/tensor18.md) 将 06A/06C 的二维轨道推广至任意次数 $d\ge 1$ 的 $\operatorname{Sym}^d(H_{\mathrm{dR}}^\vee)$，证明 $P(\gamma)=0$ 时实端降秩 $\le d$，而在全部好素数（及已认证非零的 Wilson 素数 $p=5,13$）处 $p$ 进满秩 $d+1$，建立原整基下全部 Smith 不变量的闭式组合公式 $s_{t-1}=M_t-M_{t-1}$，并证明 $2X-1$ 在全部素数 $p\ge 2$ 无例外满秩。
+
+[多素数与全局阿代尔 Gevrey-1 关系提升](research/gevrey18.md) 将 06B 推广至任意有限素数集 $S$，并构造**不含任何无理数的单一纯整数序列**，在同一统一矩阵公式下对任意正有理数 $a/b$ 与不可约根式 $D^{1/d}$ 同步复现全部 $q\in S$ 上的 $\operatorname{Sym}^d$ 秩差；同时证明有理 Borel 核模 $(1-\partial_t)\mathcal R_+^0$ 的唯一标准约化并定位汇合障碍。
+
+[精确 Stokes–中心连接矩阵与 $1/2$ 对照排除](research/stokes18.md) 证得 $(1,e^{-z},\operatorname{Ein}(z))$ 的拓扑相容恒等式 $\widehat M_\infty\operatorname{St}_\pi=C_{0\to\infty}(\gamma)M_0C_{0\to\infty}(\gamma)^{-1}$ 与中心化子 $\gamma$-盲视定理，厘清三个欧拉微分系统的局部/全局微分 Galois 群，并将 $e^{\delta s}\Gamma(1+s)$ 的“Borel 极点平移”误说更正为 Stirling 指数型 $-1+\delta$。[欧拉指数动机与联立测度](research/tannaka18.md) 给出 $\mathcal G^{\exp}(\langle E_\gamma,\mathbb Q(1)\rangle)=\mathbb G_m\ltimes\mathbb G_a$ 的精确群律与对偶 $\operatorname{Sym}^d$ 作用、显式移位 Legendre 正号超指数线性型及 Type-I Hermite–Padé（相邻 $3\times 3$ 行列式均非零），并推出无条件联立逼近测度 $\max(|\gamma-p/q|,|\delta-r/q|)\ge c_\varepsilon' q^{-3-\varepsilon}$。复核记录见 [18E](research/audit18.md)。
 
 ## 第十七轮的结果
 
