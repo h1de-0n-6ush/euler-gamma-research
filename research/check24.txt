@@ -1,0 +1,7 @@
+Taylor convolution and denominators 100 OK
+logarithmic normal forms through degree 12 OK
+half branch identities OK
+sqrt2 branch identities OK
+cbrt2 branch identities OK
+gamma branch identities OK
+affine incomplete Gamma reduction OK

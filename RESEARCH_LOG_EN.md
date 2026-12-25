@@ -144,3 +144,7 @@ The follow-up to [21B](research/en/gamma21.md) eliminates exceptional primes of 
 ## Round 23 — Branch growth
 
 [Round 23](research/en/gamma23.md) derives a quantitative bound from the 2004 auxiliary forms and gives a finite branch test for reverse transfer. This reclassifies 22B as an alternative proof. Testing the original ray alone remains insufficient for the argument. No direct encoding was obtained.
+
+## Round 24 — Opposite windings
+
+[Round 24](research/en/gamma24.md) encodes Euler’s constant by opposite windings, classifies logarithmic kernels and identifies the exact strength of reverse transfer. The odd difference detects the target, while the second difference stays nonzero. The normalized branch difference has a transcendental initial value for algebraic parameters.
