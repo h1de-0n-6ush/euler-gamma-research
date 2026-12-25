@@ -1,0 +1,13 @@
+=== 1. Non-split Q(z)-defined rank-3 irregular motives for {1/2, sqrt(2), 2^(1/3)} ===
+  1/2 (a=1/2, lam=1, mu=4, non-split): Q-Frobenius & rapid-decay ratio=0.5 PASS
+  sqrt(2) (a=1/2, lam=1, mu=2, non-split): Q-Frobenius & rapid-decay ratio=1.4142135623731 PASS
+  2^(1/3) (a=1/3, lam=1, mu=2, non-split): Q-Frobenius & rapid-decay ratio=1.25992104989487 PASS
+=== 2. Exact p-curvature non-nilpotence & zero-Arakelov-degree Hermitian decoupling ===
+  psi_p^3 = psi_p^2 != 0 (psi_p^N e_2 = psi_p e_2 != 0, non-nilpotent) & det(H_r)=1 (Arakelov deg 0 for all 4 targets) PASS
+=== 3. Holonomic algebraic & Picard-Fuchs S_p mod p audit & S_inf > 0 => C_P = +inf ===
+  1/sqrt(1+4t)              : zeros mod p for 3<=p<200 (45 primes) = [] PASS
+  2F1(1/2,1/2;1;-16t)       : zeros mod p for 3<=p<200 (45 primes) = [3, 7] PASS
+  sum (-1)^n C(2n,n)^3 t^n  : zeros mod p for 3<=p<200 (45 primes) = [5, 23] PASS
+  S_inf((1+4t)^(-1/2)) = 0.545641360765047 > 0; S_inf(B_0) = 0 (<1e-30) PASS
+=== 4. Master Theorem 20D.1, Dichotomy 20D.4 & Non-Holonomic C_P = log(2) Counterexample ===
+  Algebraic L_alg(e^t)=(3+4t)e^t!=0 => S_p=0 (p=2,3,5,7); non-holonomic R>=1 C_P=log(2) verified to n=60 (c_2=-1/2, odd-free dens) PASS

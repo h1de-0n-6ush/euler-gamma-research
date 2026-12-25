@@ -23,6 +23,8 @@
 | [16](research/gamma16.md) | 建立正 Binet 核 Lukács–Chebyshev 障碍、任意维隐状态递推障碍、Saff–Varga 势论极限与显式八次加速核，刻画纯对数表坍缩 | $j_0\asymp N$ 正核与非三角化高维下界仍未决，纯对数表仍缺独立常数项 |
 | [17](research/gamma17.md) | 建立汇合超几何统一基准与互素约分限制、更正 Sondow 对数分解、收紧 16A 窗口至 $\delta_0=0.015$、证出三维非三角化秩一重置定理并定位 Gevrey 障碍 | 单参数汇合族无系统素数约分；高指标正核、无对数 Sondow 整锥与 $d\ge4$ 非三角化仍开放 |
 | [18](research/gamma18.md) | 研究目标拓展至超越性：建立高次对称幂 $\operatorname{Sym}^d$ Dwork 轨道满秩与精确 Smith 不变量公式、构造单一纯整数多素数 $\operatorname{Sym}^d$ 反例、证出 Stokes 中心化子 $\gamma$-盲视定理、修正 $e^{\delta s}$ Stirling 指数型并导出 $(\gamma,\delta)$ 无条件联立逼近测度 $q^{-3-\varepsilon}$ | 有限素数集反例封死有限素数提升；全局正半径整系数 $G$-函数检验、$C_{0\to\infty}(\gamma)$ 与过收敛 $F$-等晶比较及 $e^{-1}$ 消除仍开放 |
+| [19](research/gamma19.md) | 聚焦中心连接矩阵跨地方比较（归一化加法禁行定理与闭式 $p$-曲率）、全局 $R=1/2$ 全素数非 holonomic 反例，以及严格零历史 10 路线盲测实验（带回 CM 恒等式 `d5` 与 $q$-Gamma 中点 `d7`） | 局部不变量与非 holonomic 级数全部失效；须严格检验 19C 新路线并转向强制算术性质的结构定理 |
+| [20](research/gamma20.md) | 证明整系数 holonomic $G$-函数**零–无穷二分定理** $C_{\mathcal P}(B)\in\{0,\infty\}$ 及 $R\ge 1$ 非 holonomic $C_{\mathcal P}=\log 2$ 反例；证出 CM 恒等式、线性非-$k$-Mahler、四区段 Baker–Richardson、非整 $q$-Padé 与无穷远 Robba 环 $\mathcal R_\infty$ 不可解障碍；召开[二十轮路线淘汰会议](research/triage20.md)并归档[31 条协作规则](COLLABORATION_RULES.md) | 淘汰 8 大根本受阻路线（含 19C `d5`/`d7`），第 21 轮集中主攻 holonomic 整 $G$-函数跨地方关系提升（引理 X） |
 
 ## 第十二轮的实验顺序
 
@@ -188,3 +190,21 @@
 * 拦截并修正 U2 m4 初稿 \(\delta_2\equiv 1\pmod 2\) 笔误为精确的 \(\delta_2\equiv 4\pmod 8\)（\(v_2(\delta_2)=2\)）、\(\mathcal S_2(B_{1/2})\equiv 1\pmod 8\)；采纳 U2 m3 对单极点非恰当条件 \((c_0,d)\ne(0,0)\) 及形式/有理函数原函数术语的澄清；拦截并双认证 U3 d7 初稿 \(D(e^{-\varepsilon})\) 的 \(\varepsilon^4\) 系数修正为精确 \(+\frac{217}{691200}\)；修正 U3 d9/d10 两处局部表达式笔误；统一 U1 \(a=-c\) 符号约定并修正标量递推漏写的因子 \(n\)；在本地将 Kronecker CM 恒等式的 \(\beta'(1)\) 计算由有限差分升级为 50 位解析导数（相对误差 \(0.0\)）。
 
 本轮新增 `connection` 复算组（`connection19`、`global19`、`blind19`），全仓共 **44 个**复算入口，并已在 Git 暂存区导出的干净副本中全部核验，同步更新英汉双语 GitHub 文档。所有结论仍为研究草稿，尚未证明 \(\gamma\) 无理或超越。
+
+
+## 第二十轮　2026 年 12 月 25 日
+
+围绕 `Round 20 — Arithmetic Bridges & Transcendence Breakthrough` 战略转型，本轮动用 Open Math OS Platform 上 **5 个独立模型家族共 12 组有效完成会话**（`20A-1..3`、`20C-1..2` 使用 **Kimi K3.1 Pro**；`20B-1..3` 使用 **DeepSeek V4.1 Flash 1214**；严格隔离的 `20D-1` 使用 **Mistral 5 Flash**；严格干净室 `20D-2` 使用 **Inkling 2 Small**；独立对抗审查 `20R-1` 使用 **GLM 5.4** `high`，跨模型对抗审查 `20R-3` 使用 **DeepSeek V4.1 Flash 1214** `high`），同步落实并归档[31 条研究协作规则](COLLABORATION_RULES.md)，严格执行强制四目标对照测试 \(\{\gamma,\frac12,\sqrt2,2^{1/3}\}\)，并召开[二十轮研究路线淘汰会议](research/triage20.md)。所有平台私有会话、标识与凭证均不入库。
+
+### 主线与取舍
+
+1. **CM 点、Dirichlet \(L\)-函数与 Arakelov 高度。** [20A](research/cm20.md) 证明任意类数 \(h(D)\ge 1\) 普适主恒等式 \(u_D+\frac{w_D}{2h(D)}S_D=\gamma+\log(2\pi)\) 与完全加权抵消律，证明 Chudnovsky 代数独立性仅给出对非零代数对照空泛的析取“\(X,e^\gamma\) 至少其一超越”，同时证出平均 Colmez 证明中 \(\log(4\pi e^\gamma)\) 精确抵消、任意实数 \(\rho\)-度量反模型与 Ferrero–Greenberg 四重脱耦，正式确认 19C `d5` 归入淘汰组。
+2. **\(q\)-Gamma、Lambert \(S(q)\) 与 Mahler–Baker–Padé 障碍。** [20B](research/mahler20.md) 证出素数幂扭曲恒等式与**无条件线性非-\(k\)-Mahler 定理**（覆盖 \(S,T,\gamma_q\) 及万有覆盖上的 \(D\)，对一切 \(k\ge 2\) 成立），求出精确 Gevrey-1 闭式 \(c_{2k}\)、\(k=7\) 定号律与全四区段 Baker–Richardson 障碍（\(B_{m,N}/U_{m,N}\to\infty\)），并证出非整倒数 little-\(q\)-Legendre 不可约分母 \(d^{(3n^2-n)/2}\) 障碍，正式关闭 19C `d7` 升级路径。
+3. **中心连接矩阵规范刚化与跨地方高度比较。** [20C](research/rigidity20.md) 以非分裂 \(\mathbb Q(z)\)-Kummer 动机（\(a=\frac12,\mu=4\) 实现 \(1/2\)；完整分裂轨迹 \(a\in\mathbb Z_{>0}\)）精确实现全部三代数对照，证出 \(\psi_p(A_a)\) 精确 Jordan 型 \(J_2(0)\oplus J_1(1)\) 与固定连接在无穷远 Robba 环 \(\mathcal R_\infty\) 上的直接不可解/无过收敛 \(F\)-等晶障碍，构造零 Arakelov 次数解耦丛 \(H_r\)，并隔离单动机 Fresán–Jossen 周期猜想与规范引理 \(BL_*\)。
+4. **Holonomic 整系数 \(G\)-函数零–无穷二分律与干净室探索。** [20D](research/holonomic20.md) 取得本轮核心全局算术突破：严格证明主定理 20D.2（代数/Fuchsian/\(G\)-函数原函数自动全局整）与**零–无穷二分定理 20D.3**（\(C_{\mathcal P}(B)\in\{0,\infty\}\)），用显式 \(R\ge 1\) 非 holonomic 反例达到 \(C_{\mathcal P}=\log 2\) 证出 holonomic + ACK 正则性不可或缺，无条件锁定平方根、椭圆与 K3 核的 \(C_{\mathcal P}=+\infty\)，并将核心开放问题收窄为跨地方有限关系提升（缺失引理 X）。
+
+### 跨模型对抗审查与拦截修正摘要
+
+完整记录见 [20R](research/audit20.md)：本轮本地审查与两路独立对抗审查（`20R-1` GLM 5.4、`20R-3` DeepSeek V4.1 Flash）共拦截修正 11 项实质漏洞（含 20B-1 \(k=2^a\) 矩阵奇异及第 4 节非线性 Mahler 伪证、20B-2 第 4 区段不等式反向、20B.2 \(D(q)\) 万有覆盖严格重写、20C-1 \(a=1\) 分裂陷阱与秩-6 诱导记账、20C-2 \(\psi_p\) Jordan 型与 \(\mathcal R_\infty\) 基点、以及干净室 20D-2 将 \(W_0=u_D\) 与 \(\gamma\) 混同的 ML-CM 缺陷）；同时按第 17 条检查节点如实记录 GLM 5.4 在 `max` 档的循环与 `20R-2` 1800s 超时处置。
+
+本轮新增 `bridges` 复算组（`cm20`、`mahler20`、`bridge20`），全仓共 **47 个**复算入口，全部在 Git 暂存区导出的干净副本中按行核验通过，同步更新英汉双语 GitHub 文档与 31 条协作规则。所有结论仍为研究草稿，尚未证明 \(\gamma\) 无理或超越。

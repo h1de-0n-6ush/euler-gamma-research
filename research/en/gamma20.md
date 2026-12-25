@@ -1,0 +1,40 @@
+> [中文](../gamma20.md) | English
+
+# Round 20: Arithmetic Bridges, Obstruction Clearance, and the 20-Round Route Elimination Conference
+
+**This round has NOT proved that the Euler–Mascheroni constant $\gamma$ is irrational or transcendental.** Every `[PROVED THEOREM]` below denotes a rigorous derivation under its explicitly stated hypotheses and has not undergone peer review or complete Lean formalization. Executing Round 20's strategic pivot—moving from accumulating identities to proving arithmetic forcing theorems and testing structural bridges—we ran **12 completed sessions across 5 distinct model families** on Open Math OS (Kimi K3.1 Pro, DeepSeek V4.1 Flash 1214, Mistral 5 Flash, Inkling 2 Small, and GLM 5.4; with Track 20D strictly isolated), enforced all three acceptance standards (rigorous proofs, mandatory four-target control tests $\{\gamma,\ 1/2,\ \sqrt2,\ 2^{1/3}\}$, and strict status classification), and concluded with a dedicated **20-Round Route Elimination Conference**.
+
+---
+
+## 1. Overview of Round 20 Tracks and Route Elimination
+
+| Track | Core Proved Results (with Local Verification Scripts) | Four-Target Verdict $\{\gamma,1/2,\sqrt2,2^{1/3}\}$ & Triage Group |
+|---|---|---|
+| [20A: CM Points, Dirichlet $L$-Derivatives & Arakelov Heights](cm20.md) | Proved the universal arbitrary class-number $h(D)\ge 1$ master identity $u_D+\frac{w_D}{2h(D)}S_D=\gamma+\log(2\pi)$, $D=-4,-3$ specializations, and complete weighted cancellation law; proved Chudnovsky's unconditional disjunction (at least one of $X,e^\gamma$ is transcendental) and exact field dichotomy $X\in\overline{K_4}\iff e^\gamma\in\overline{K_4}$; proved exact $\log(4\pi e^\gamma)$ cancellation in averaged Colmez, arbitrary-$\rho$ Hermitian metrics, and four-fold decoupling from Ferrero–Greenberg | Every known transcendence theorem (Chudnovsky/Nesterenko/Baker/Wüstholz/Rivoal/Murty–Saradha) is consistent with $\{1/2,\sqrt2,2^{1/3}\}$; Chudnovsky's disjunction is vacuous for nonzero algebraic controls. **Triage: Group 1 (Eliminated)** |
+| [20B: $q$-Gamma, Lambert Series $S(q)$ & Mahler–Baker–Padé Obstructions](mahler20.md) | Proved prime-power twist $\mathcal E_{p^a}S=(a+1)S(q^{p^a})-aS(q^{p^{a+1}})$ and **Unconditional Linear Non-$k$-Mahler Theorem** ($S,T,\gamma_q$, and universal-cover $D$ satisfy NO linear $k$-Mahler equation for any $k\ge 2$); derived exact Gevrey-1 $c_{2k}=\frac{B_{2k}(1-B_{2k})}{2k(2k)!}$, $k=7$ sign flip, and 4-regime Baker–Richardson barrier ($B_{m,N}/U_{m,N}\to\infty$, blocking $\kappa<2$); proved irreducible denominator $d^{(3n^2-n)/2}$ for non-integral $q$-Padé (diverging for $q=(b-1)/b$, $b\ge 3$) | $M_r(q),C_r(q)$ match $O(\varepsilon^2)$ for all three algebraic controls; integer-base $q$-Padé has $\mu\approx 1.663<2$ (sub-Roth) and non-integral diverges; nonlinear algebraic $k$-Mahler remains open. **Triage: Group 1 (Eliminated)** |
+| [20C: Canonical Rigidification of $C_{0\to\infty}(\gamma)$ & Cross-Place Heights](rigidity20.md) | Constructed non-split $\mathbb Q(z)$-defined rank-3 Kummer irregular motives with rational Frobenius basis and nontrivial Stokes jumps realizing all three algebraic controls ($a=\frac12,\mu=4$ for $1/2$; exact split locus $a\in\mathbb Z_{>0}$); proved exact Jordan type $J_2(0)\oplus J_1(1)$ of $\psi_p(A_a)$ and **Robba-ring $\mathcal R_\infty$ non-solvability / nonexistence of overconvergent $F$-isocrystals** ($h=\exp(w^{-1}-w^{-p})$ diverges and $R(\rho)\to p^{-1/(p-1)}<1$); built zero-Arakelov-degree $H_r$ and isolated the single-motive period conjecture & $BL_*$ | Local invariants and decoupled models permit all four targets; only Fresán–Jossen's $\operatorname{trdeg}_{\mathbb Q}\mathbb Q(\gamma,2\pi i)=2$ or $BL_*$ (with relation lifting and $v_p(c_p)>0$) excludes all three controls and proves $\gamma\notin\overline{\mathbb Q}$. **Triage: local data Group 1; exponential-motive comparison Group 2** |
+| [20D: Zero-or-Infinite Dichotomy for Holonomic Integer $G$-Functions & Clean-Room Search](holonomic20.md) | **Flagship Round 20 global arithmetic breakthrough:** proved **Master Theorem 20D.2** (automatic global integrality of algebraic, Fuchsian, and $G$-function primitives with $L(e^t)\ne 0$) and **Zero-or-Infinite Dichotomy Theorem 20D.3** ($C_{\mathcal P}(B)\in\{0,\infty\}$ for EVERY holonomic integer $G$-function); built an explicit $R\ge 1$ non-holonomic series with $C_{\mathcal P}=\log 2$ proving holonomicity + ACK regularity indispensable; proved unconditionally $C_{\mathcal P}=+\infty$ for square-root, elliptic, and K3 kernels; clean-room 20D-2 proved the Gauge Theorem while its ML-CM bug was intercepted | All four $T_r=\gamma-r\ne 0$ force $C_{\mathcal P}=\infty$; core open problem isolated to one non-circular principle: **Missing Lemma X (archimedean-to-$p$-adic finite-relation lifting)**. **Triage: Group 3 (Primary Round 21 engine)** |
+| [20R: Multi-Model Execution & Adversarial Audit Record](audit20.md) | Documents all 12 completed sessions (5 model families), checkpoint interventions, and 11 substantive mathematical flaws intercepted and fixed (including cross-model verdicts from `20R-1` GLM 5.4 & `20R-3` DeepSeek V4.1 Flash) | 3 new replay scripts added (**47/47 total entries**), all passing on a clean Git-index export |
+| [20T: 20-Round Route Elimination Conference](triage20.md) | Strict 3-tier triage across Rounds 1–20: Group 1 (8 eliminated families), Group 2 (3 retained on watch), Group 3 (Holonomic integer $G$-function dichotomy & relation lifting as primary Round 21 engine) | Pinpoints 3 focused Round 21 open lemmas, concentrating >80% effort on Group 3 |
+
+---
+
+## 2. Honest Assessment Against Round 20 Success Criteria
+
+Round 20 achieved **both a genuine global arithmetic structure theorem and a decisive strategic clearance**:
+
+1. **Is $\gamma$ proved irrational or transcendental?** **No.** None of the proved theorems excludes algebraic or rational $\gamma$; all limits and open gaps are stated plainly.
+2. **What is the most valuable new mathematical structure?** The **Zero-or-Infinite Dichotomy for Holonomic Integer $G$-Functions ($C_{\mathcal P}(B)\in\{0,\infty\}$)** in [20D](holonomic20.md), together with the $R\ge 1$ non-holonomic counterexample attaining $C_{\mathcal P}=\log 2$. For the first time across our 20 rounds, André–Chudnovsky–Katz global regularity produces an exception-free all-primes arithmetic rigidity dichotomy governing $(1-D)g_0=B$ across all algebraic and Picard–Fuchs kernels.
+3. **What strategic dead ends were cleanly cleared?** Both headline leads from [19C](blind19.md)—`d5` CM identities ([20A](cm20.md)) and `d7` $q$-Gamma midpoint approximations ([20B](mahler20.md))—now carry unconditional obstruction theorems, and [20C](rigidity20.md) proved the $\mathcal R_\infty$ non-solvability obstruction against direct overconvergent $F$-isocrystals on $A_a$.
+
+---
+
+## 3. Round 21 Recommendations and Key Open Lemmas
+
+Under the newly archived [31-Article Collaboration Rules](../../COLLABORATION_RULES_EN.md) and [20T](triage20.md), Round 21 should concentrate on three lean objectives:
+
+1. **Primary Attack — Key Lemma 21-I (Holonomic Integer $G$-Function Relation Lifting / Missing Lemma X):** investigate extending André's global $G$-function relation principle across the irregular extension $(1-D)g_0=B$ on one-parameter / Picard–Fuchs families, and search for holonomic logarithmic $G$-operator pairs directly realizing $\gamma$ as a Laplace value.
+2. **Secondary Watch — Key Lemma 21-II (Exponential-Motive Cross-Place Comparison / $BL_*$):** investigate cohomology-level exponential realizations bypassing fixed-connection $\mathcal R_\infty$ non-solvability.
+3. **Rapid Triage — Key Lemma 21-III (19C `d3`/`d4`):** run 1–2 lightweight executor sessions to decide whether rationalized Laguerre–Hankel–Schur $\zeta$-quadratics and the odd-$\zeta$ period $T$ clear denominators or join Group 1.
+
+Reproducibility details: [REPRODUCING_EN.md](../../REPRODUCING_EN.md) (`python replay.py bridges`). Full audit & execution history: [20R](audit20.md) and [RESEARCH_LOG_EN.md](../../RESEARCH_LOG_EN.md).

@@ -8,7 +8,9 @@
 
 ## 从这里开始
 
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 19 轮的问题、方法、反例和改换方向的依据。
+* [研究协作规则（31 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 20 轮的问题、方法、反例和改换方向的依据。
+* [第二十轮总览](research/gamma20.md) 与 [二十轮研究路线淘汰会议](research/triage20.md) 证明整系数 holonomic \(G\)-函数**零–无穷二分定理**（\(C_{\mathcal P}(B)\in\{0,\infty\}\)）及非 holonomic \(C_{\mathcal P}=\log 2\) 反例，彻底查明 CM 恒等式与 \(q\)-Gamma 线性 Mahler / Baker–Richardson / 非整 \(q\)-Padé 的算术障碍，并给出全 20 轮三组路线淘汰与第 21 轮主攻引理。
 * [第十九轮总览](research/gamma19.md) 聚焦中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 的跨地方高度比较、全局正收敛半径整系数 \(G\)-函数与全素数非 holonomic 反例，以及严格零历史隔离的 10 路线盲测实验。
 * [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。
 * [第十七轮总览](research/gamma17.md) 给出汇合超几何约分图谱、Sondow 精确对数分解、三维非三角化秩一重置定理与不规则奇点障碍。
@@ -19,6 +21,16 @@
 * [第十二轮总览](research/gamma12.md) 介绍差分修正和有限证书。
 * [复算指南](REPRODUCING.md) 说明环境、脚本、证书和检查范围。
 * [上一轮的原始模型](research/short11.md) 定义共同对数表以及全文沿用的符号。
+
+## 第二十轮的结果
+
+[CM 点、Dirichlet \(L\)-函数与 Arakelov 高度（20A）](research/cm20.md) 证明任意负基本判别式（任意类数 \(h(D)\ge 1\)）普适主恒等式 \(u_D+\frac{w_D}{2h(D)}S_D=\gamma+\log(2\pi)\) 及完全加权抵消律，证明 Chudnovsky 代数独立性仅给出对非零代数对照空泛的析取“\(X,e^\gamma\) 至少其一超越”，同时证出平均 Colmez 证明中 \(\log(4\pi e^\gamma)\) 精确抵消、任意 \(\rho\)-度量反模型及 Ferrero–Greenberg 四重脱耦，确认 19C `d5` 不能单独约束 \(\gamma\)。
+
+[\(q\)-Gamma、Lambert 级数 \(S(q)\) 与 Mahler–Baker–Padé 障碍（20B）](research/mahler20.md) 证出素数幂扭曲恒等式 \(\mathcal E_{p^a}S=(a+1)S(q^{p^a})-aS(q^{p^{a+1}})\) 与**无条件线性非-\(k\)-Mahler 定理**（\(S,T,\gamma_q\) 及万有覆盖上的 \(D\) 对一切 \(k\ge 2\) 无解）；求出精确 Gevrey-1 闭式 \(c_{2k}=\frac{B_{2k}(1-B_{2k})}{2k(2k)!}\)、\(k=7\) 定号律与全四区段 Baker–Richardson 障碍（\(B_{m,N}/U_{m,N}\to\infty\)）；证出非整倒数 little-\(q\)-Legendre 不可约分母 \(d^{(3n^2-n)/2}\) 障碍，彻底关闭 19C `d7` 的 Mahler/Baker/Padé 升级路线。
+
+[中心连接矩阵规范刚化与跨地方高度比较（20C）](research/rigidity20.md) 构造 \(\mathbb Q(z)\)-定义、有理 Frobenius 且在 \(\infty\) 具**真非分裂 Stokes 跃迁**的秩-3 Kummer 动机精确实现全部三代数对照数 \(\{\frac12,\sqrt2,2^{1/3}\}\)（以 \(a=\frac12,\mu=4\) 实现 \(1/2\) 并刻画完整分裂轨迹 \(a\in\mathbb Z_{>0}\)）；证出 \(\psi_p(A_a)\) 精确 Jordan 型 \(J_2(0)\oplus J_1(1)\) 与固定连接在无穷远 Robba 环 \(\mathcal R_\infty\) 上的不可解/无过收敛 \(F\)-等晶障碍；构造零 Arakelov 次数解耦丛 \(H_r\) 并隔离单动机周期猜想与规范引理 \(BL_*\)。
+
+[Holonomic 整系数 \(G\)-函数零–无穷二分律与干净室探索（20D）](research/holonomic20.md) 取得本轮核心全局算术突破：严格证明**主定理 20D.2**（代数、Fuchsian 与 \(G\)-函数原函数自动全局整）与**零–无穷二分定理 20D.3**（一切整系数 holonomic \(G\)-函数必满足 \(C_{\mathcal P}(B)\in\{0,\infty\}\)），用显式 \(R\ge 1\) 非 holonomic 反例达到 \(C_{\mathcal P}=\log 2\) 证明 ACK 正则性不可或缺，并无条件证明平方根、椭圆与 K3 核均满足 \(C_{\mathcal P}=+\infty\)；干净室 20D-2 证出规范禁行定理并拦截 ML-CM 混同错误。详见多模型对抗审查总录 [20R](research/audit20.md) 与[二十轮研究路线淘汰会议 20T](research/triage20.md)。
 
 ## 第十九轮的结果
 
