@@ -25,6 +25,7 @@ python replay.py
 | `python replay.py irregular` | 第十八轮 \(\operatorname{Sym}^d\) Dwork Smith 不变量、多素数纯整数反例、Stokes 恒等式与 Hermite–Padé | 2 |
 | `python replay.py connection` | 第十九轮闭式 \(p\)-曲率、全局 \(R=1/2\) 全素数非 holonomic 反例与盲测六项定量恒等式 | 3 |
 | `python replay.py bridges` | 第二十轮多类数 CM 恒等式、素数幂/非-Mahler/Gevrey-1/非整 \(q\)-Padé 与非分裂 Kummer 动机/\(C_{\mathcal P}=\log 2\) 反例 | 3 |
+| `python replay.py lifting` | 第 21 至 26 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii 行列式与干净室复核 | 6 |
 
 ## 如何核对结果
 
@@ -89,4 +90,6 @@ python replay.py
 
 第 24 轮将 [check24.py](research/check24.py) 加入 `python replay.py lifting`，逐行比对 [check24.txt](research/check24.txt)。截至该轮共 51 项。
 
-第 25 轮将 [check25.py](research/check25.py) 加入 `python replay.py lifting`，逐行比对 [check25.txt](research/check25.txt)（核验第 24 轮两处勘误修复、广义双点 BVP 约化与单值、`24B` 尾项估值、耦合 $(F_1,F_2)$ 系统与 BCY 多项式分母界、Shidlovskii 行列式非退化、$p\le500$ 模 $p^2$ 非消失、25E 不规则系统与规范变换、$E/D$ 混合鞍点障碍、双原点 Padé 族及 $\mathcal B(Y_1^2)$ 对数次数拦截）。全仓共 **52** 项。
+第 25 轮将 [check25.py](research/check25.py) 加入 `python replay.py lifting`，逐行比对 [check25.txt](research/check25.txt)（核验第 24 轮两处勘误修复、广义双点 BVP 约化与单值、`24B` 尾项估值、耦合 $(F_1,F_2)$ 系统与 BCY 多项式分母界、Shidlovskii 行列式非退化、$p\le500$ 模 $p^2$ 非消失、25E 不规则系统与规范变换、$E/D$ 混合鞍点障碍、双原点 Padé 族及 $\mathcal B(Y_1^2)$ 对数次数拦截）。截至第 25 轮共 52 项。
+
+第 26 轮将 [check26.py](research/check26.py) 加入 `python replay.py lifting`，逐行比对 [check26.txt](research/check26.txt)（核验 26A 秩-2 $L_{\mathrm{mix}}$ 与精确 3/2/4/5 阶算子及 4×4 行列式、证伪 `26A` 原稿 $n=4,6$ 整除步骤并验证 $G_c$ 精确 Borel 不规则 ODE、26B 任意阶 Stirling 塔 ODE/Borel 变换与 $F_3$ 的 $\operatorname{Li}_2(-s)$ 纠偏、42 位 $e\Gamma(-u,1)$ 恒等式、Kolchin–Ostrowski 下三角变换、Kummer 多项式分母界、纯单项式 Shidlovskii 行列式 $M=3\ (n\le5)$ 与 $M=4\ (n\le3)$、精确矩阵高度 $H(\operatorname{Sym}^dD_m)=d$、$p\le300$ 的 $U_p(1),V_{p,2}$ 非消失，以及 26D-1 digamma Borel/Binet 与 26D-4 Morita $\gamma_5\equiv20\pmod{25}$ 及 CRT 算例 $A=65,30095$）。全仓共 **53** 项。

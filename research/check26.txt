@@ -1,0 +1,15 @@
+Track 26A L_mix(F_tilde)=L_mix(G_tilde)=1, L_mix(Psi_tilde)=0 & 4 controls OK
+Track 26A exact order-3 (F_r), order-2 (g), order-4 (A_r, det!=0 all r), order-5 (LCLM) OK
+Track 26A Theorem 26A.1 (refutes c=0 sufficiency at n=6; exact Borel ODE & irregular t=inf for ALL c) OK
+Track 26D-1 digamma Borel transform 1/t - 1/(1-e^{-t}) & Binet integral OK
+Track 26D-2/3/4 operators, G(z)=sum H_n z^n/n!, Morita gamma_5==20 (mod 25) & CRT A=65/30095 OK
+Stirling tower ODE chain z^2 F_k' + (z+1) F_k = -z F_{k-1} (k=0..5, n<30) OK
+Stirling tower Borel transforms B(Y_k) = ((-1)^k/(k+1)!) log(1+s)^{k+1} (k=0..5) OK
+Track 26B F_3 Li_2(-s) correction & archimedean sum G_k u^k = e*Gamma(-u, 1) (42 digits) OK
+Kolchin-Ostrowski triangular bridge u_k <-> w_j verified for k=0..6 OK
+Multinomial Kummer denominator bound L_n^{a0+2a1+3a2-1} through deg 2, ord 20 OK
+Rank-4 Shidlovskii pure monomial for (1, F_0, F_1, F_2) at n=2: det(z)=5038848*z^14 OK
+Theorem 26B.2 pure-monomial Shidlovskii det = C_n * z^{3n+3} verified for n=1..5 OK
+Theorem 26B.2 pure-monomial det = C_(2,n) * z^{4n+6} (n=1..3) & exact H(Sym^d D_m)=d OK
+Empirical p<=300: U_p(1) mod-p zeros=[2, 5, 13, 37] (v_2=2, 100% nonzero); V_(p,2) mod-p zeros=[19] (all nonzero mod p^2) OK
+ALL ROUND 26 VERIFICATIONS PASSED
