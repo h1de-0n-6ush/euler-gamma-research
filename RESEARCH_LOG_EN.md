@@ -140,3 +140,7 @@ The follow-up to [21B](research/en/gamma21.md) eliminates exceptional primes of 
 ## Round 22 — Polynomial relations
 
 [Round 22](research/en/gamma22.md) proves polynomial transfer from finite places to the real place and weighted nonvanishing for several Euler factorial series. The converse remains open. Multinomial denominators require a logarithmic local loss. Iterated branch differences isolate one pole even when subset sums coincide.
+
+## Round 23 — Branch growth
+
+[Round 23](research/en/gamma23.md) derives a quantitative bound from the 2004 auxiliary forms and gives a finite branch test for reverse transfer. This reclassifies 22B as an alternative proof. Testing the original ray alone remains insufficient for the argument. No direct encoding was obtained.

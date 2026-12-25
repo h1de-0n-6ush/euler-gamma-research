@@ -83,4 +83,6 @@ python replay.py
 
 第 21 轮新增 `python replay.py lifting`，逐行核对 [lift21.txt](research/lift21.txt)。截至该轮共 48 项。
 
-第 22 轮将 [lift22.py](research/lift22.py) 加入 `python replay.py lifting`，逐行比对 [lift22.txt](research/lift22.txt)。全仓共 49 项。
+第 22 轮将 [lift22.py](research/lift22.py) 加入 `python replay.py lifting`，逐行比对 [lift22.txt](research/lift22.txt)。截至该轮共 49 项。
+
+第 23 轮将 [check23.py](research/check23.py) 加入 `python replay.py lifting`，逐行比对 [check23.txt](research/check23.txt)。全仓共 50 项。

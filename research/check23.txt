@@ -1,0 +1,4 @@
+Euler differential systems OK 40
+abstract word bound OK through rank 7
+half-power reductions 625
+factorial weights OK

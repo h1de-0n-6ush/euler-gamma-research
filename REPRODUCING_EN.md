@@ -28,7 +28,7 @@ python replay.py
 
 ## Verification Details
 
-All 49 replay entries across Rounds 1 through 22 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
+All 50 replay entries across Rounds 1 through 23 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
 
 * **Round 12 (`signed`)**: [correct12.py](research/correct12.py) chooses integer rows before cross-checking against built-in $\gamma$; [translate12.py](research/translate12.py) checks target $1/2$; [support12.py](research/support12.py) verifies exact minimal common denominators by prime factorization; [farey12.py](research/farey12.py) and [independent12.py](research/independent12.py) generate and independently audit Farey rational bounds; [fixed12.py](research/fixed12.py) verifies two-log controls.
 * **Round 13 (`jets`)**: Five scripts compared line-by-line against saved `.txt` outputs, verifying finite-place inversion, simultaneous approximations for $\gamma$ and $1/2$, exact 2-adic optimality, and three-layer determinant arithmetic.
@@ -57,3 +57,5 @@ Passing finite tests certifies only the checked finite instances and does not co
 Round 21 adds `python replay.py lifting` with line-by-line comparison against [lift21.txt](research/lift21.txt).
 
 Round 22 adds [lift22.py](research/lift22.py) to `python replay.py lifting`, checked against [lift22.txt](research/lift22.txt).
+
+Round 23 adds [check23.py](research/check23.py) to `python replay.py lifting`, compared to [check23.txt](research/check23.txt).
