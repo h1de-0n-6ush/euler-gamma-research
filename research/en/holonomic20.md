@@ -1,3 +1,5 @@
+> **Round 21 correction.** The blanket gauge invariance claim in §3 is withdrawn. The product gives reciprocal Gamma and twisting can change Fourier coefficients. The dichotomy survives independently. See [21A](gamma21.md) for the single-pole repair.
+
 > [中文](../holonomic20.md) | English
 
 # 20D: Zero-or-Infinite Dichotomy for Holonomic Integer $G$-Functions and Strict Clean-Room Exploration
@@ -68,7 +70,7 @@ Assume a holonomic integer $G$-function $B\in\mathbb Z[[t]]$ continues analytica
 ## 3. Strict Clean-Room Exploration (20D-2) Findings and Audit Interceptions
 
 Given ONLY $\gamma=-\Gamma'(1)$ and the target $\gamma\notin\mathbb Q$, Inkling 2 Small (20D-2) independently produced:
-1. **[PROVED THEOREM] Gauge Theorem:** $\Gamma_t(z):=ze^{tz}\prod_{n\ge 1}(1+\frac zn)e^{-z/n}=e^{(t-\gamma)z}\Gamma(z)$ and Barnes $G_t(z)=\exp((t-\gamma)\binom{z}{2})G(z)$, proving zeros, growth order, Hadamard products, Kummer sine harmonics $\{\frac{\log n}{\pi n}\}$, and Stokes/monodromy/$p$-curvature data are completely blind to $t\in\{\gamma,1/2,\sqrt2,2^{1/3}\}$, whereas Bohr–Mollerup log-convexity is purely order-topological with zero arithmetic content.
+1. **[WITHDRAWN in 21A] Gauge claim:** $\Gamma_t(z):=ze^{tz}\prod_{n\ge 1}(1+\frac zn)e^{-z/n}=e^{(t-\gamma)z}\Gamma(z)$ and Barnes $G_t(z)=\exp((t-\gamma)\binom{z}{2})G(z)$, proving zeros, growth order, Hadamard products, Kummer sine harmonics $\{\frac{\log n}{\pi n}\}$, and Stokes/monodromy/$p$-curvature data are completely blind to $t\in\{\gamma,1/2,\sqrt2,2^{1/3}\}$, whereas Bohr–Mollerup log-convexity is purely order-topological with zero arithmetic content.
 2. **Independent clean-room convergence:** independently re-derived Siegel–Shidlovskii independence of $1,e^{-1},\operatorname{Ein}(1)$ and the exact CM/Hecke transcription $\gamma=\frac{\sqrt{|D|}}{\pi L(0,\chi_D)}L'(1,\chi_D)+\frac{L'(0,\chi_D)}{L(0,\chi_D)}+\log|D|-\log(2\pi)$ (matching 20A!).
 3. **Three intercepted bugs logged in [20R](audit20.md):**
    - **ML-CM conflation (Part IV):** defined $W_0:=\frac{\sqrt{|D_K|}}{\pi L(0,\chi_K)}L'(1,\chi_K)=\gamma+\log(2\pi)-S_D/V_D$, yet wrote "$\gamma=W_0$" in the proof of the conditional theorem and applied Baker directly to $W_0$ while dropping $S_D/V_D-\log(2\pi)$ (which contains $\log\Gamma(a/|D|)$ and $\log\pi$, untouched by Baker);

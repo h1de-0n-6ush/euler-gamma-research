@@ -1,0 +1,10 @@
+12 25 1
+40 146 1
+100 512 1
+common value -3 prefixes 100
+common value 0 prefixes 100
+common value 5 prefixes 100
+gamma residual < 1e-48
+half 0.2098939388
+sqrt2 -2.275196175
+cbrt2 -1.855785642

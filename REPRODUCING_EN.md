@@ -28,7 +28,7 @@ python replay.py
 
 ## Verification Details
 
-All 47 replay entries across Rounds 1 through 20 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
+All 48 replay entries across Rounds 1 through 21 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
 
 * **Round 12 (`signed`)**: [correct12.py](research/correct12.py) chooses integer rows before cross-checking against built-in $\gamma$; [translate12.py](research/translate12.py) checks target $1/2$; [support12.py](research/support12.py) verifies exact minimal common denominators by prime factorization; [farey12.py](research/farey12.py) and [independent12.py](research/independent12.py) generate and independently audit Farey rational bounds; [fixed12.py](research/fixed12.py) verifies two-log controls.
 * **Round 13 (`jets`)**: Five scripts compared line-by-line against saved `.txt` outputs, verifying finite-place inversion, simultaneous approximations for $\gamma$ and $1/2$, exact 2-adic optimality, and three-layer determinant arithmetic.
@@ -53,3 +53,5 @@ All 47 replay entries across Rounds 1 through 20 pass (`run_checks.py` internall
   * [bridge20.py](research/bridge20.py) certifies to 42 digits all three non-split $\mathbb Q(z)$-defined irregular motives ($a=\frac12,\mu=4$ for $1/2$, plus the $a=1$ splitting check), symbolic $\psi_p^3=\psi_p^2\ne 0$ and positive-definite $\det H_r=1$, mod-$p<200$ scans and exact Laplace integrals for benchmark algebraic & Picard–Fuchs kernels, Master Theorem 20D.2 recurrences, and the $R\ge 1$ non-holonomic $C_{\mathcal P}=\log 2$ counterexample through $n=60$.
 
 Passing finite tests certifies only the checked finite instances and does not constitute an asymptotic or formal proof. Early Lean snippets in the repository were not replayed in Rounds 12–20 and do not constitute a formal proof of irrationality or transcendence. When running individual scripts directly, change into `research/` first, and avoid running Round 10's `generate` mode during routine checks (it overwrites saved certificates).
+
+Round 21 adds `python replay.py lifting` with line-by-line comparison against [lift21.txt](research/lift21.txt).

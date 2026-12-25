@@ -13,6 +13,7 @@ GROUPS = {
     'tables': 'global10 small10 search10 algebraic10 floors10 kummer10',
     'bounds': 'table11 check11 sweep11 farey11',
     'connection': 'connection19 global19 blind19',
+    'lifting': 'lift21',
     'bridges': 'cm20 mahler20 bridge20',
     'irregular': 'tensor18 gevrey18',
     'confluent': 'confluent17 sondow17',
@@ -40,7 +41,7 @@ if __name__ == '__main__':
                 if result.returncode:
                     print(result.stdout.decode('utf-8', errors='replace')[-2000:])
                     result.check_returncode()
-                if group in {'jets','rigidity','grid','barriers','confluent','irregular','connection','bridges'} or name in {'correct12','support12','translate12','farey12','fixed12'}:
+                if group in {'lifting','jets','rigidity','grid','barriers','confluent','irregular','connection','bridges'} or name in {'correct12','support12','translate12','farey12','fixed12'}:
                     saved = (dest/(name+'.txt')).read_text(encoding='utf-8').splitlines()
                     if result.stdout.decode('utf-8').splitlines() != saved:
                         raise RuntimeError('Reproduction mismatch for '+name)

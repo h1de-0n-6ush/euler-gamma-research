@@ -1,3 +1,5 @@
+> **第 21 轮勘误**　撤回第三节规范变换的全盲性断言。乘积给出倒 Gamma 函数，指数扭转会改变傅里叶系数。二分律独立成立，单极点论证见 [21A](gamma21.md)。
+
 > 中文 | [English](en/holonomic20.md)
 
 # 20D　整系数 Holonomic \(G\)-函数的零–无穷二分定理与严格零历史隔离探索
@@ -79,7 +81,7 @@ C_{\mathcal P}(B):=\sum_{p\in\mathcal P(B)}\frac{\log p}{p-1}\in[0,\infty].
 
 在严格不接触前 19 轮构造及 20A/20B/20C 任何信息的前提下，Inkling 2 Small（20D-2）独立开展了干净室探索，其有效成果与审查拦截如下：
 
-1. **【已证明定理】规范变换禁行定理（Gauge Theorem）：** 对任意实数 \(t\in\mathbb R\)，定义 \(\Gamma_t(z):=ze^{tz}\prod_{n\ge 1}(1+\frac zn)e^{-z/n}=e^{(t-\gamma)z}\Gamma(z)\) 及 Barnes 双伽马 \(G_t(z)=\exp((t-\gamma)\binom{z}{2})G(z)\)。零点、整函数阶/型、Hadamard 乘积、Kummer 傅里叶正弦谐波系数 \(\{\frac{\log n}{\pi n}\}\) 以及常微分模 \(\mathcal M\) 的局部 Stokes/单值/\(p\)-曲率对一切实数 \(t\in\{\gamma,\frac12,\sqrt2,2^{1/3}\}\) **完全盲目**；唯一选出 \(\gamma\) 的 Bohr–Mollerup 对数凸性是纯实序拓扑判据，不含任何算术信息。
+1. **【21A 已撤回】规范变换禁行定理（Gauge Theorem）：** 对任意实数 \(t\in\mathbb R\)，定义 \(\Gamma_t(z):=ze^{tz}\prod_{n\ge 1}(1+\frac zn)e^{-z/n}=e^{(t-\gamma)z}\Gamma(z)\) 及 Barnes 双伽马 \(G_t(z)=\exp((t-\gamma)\binom{z}{2})G(z)\)。零点、整函数阶/型、Hadamard 乘积、Kummer 傅里叶正弦谐波系数 \(\{\frac{\log n}{\pi n}\}\) 以及常微分模 \(\mathcal M\) 的局部 Stokes/单值/\(p\)-曲率对一切实数 \(t\in\{\gamma,\frac12,\sqrt2,2^{1/3}\}\) **完全盲目**；唯一选出 \(\gamma\) 的 Bohr–Mollerup 对数凸性是纯实序拓扑判据，不含任何算术信息。
 2. **【独立复现】** 20D-2 在零历史条件下独立重导了 Siegel–Shidlovskii 推论（\(1,e^{-1},\operatorname{Ein}(1)\) 线性无关）以及虚二次域 CM/Hecke 转写 \(\gamma=\frac{\sqrt{|D|}}{\pi L(0,\chi_D)}L'(1,\chi_D)+\frac{L'(0,\chi_D)}{L(0,\chi_D)}+\log|D|-\log(2\pi)\)——从零历史方向独立汇合到了 20A 的精确恒等式！
 3. **【独立审查拦截的三处错误】** 详见 [20R](audit20.md)：
    - **核心逻辑混淆（Part IV ML-CM）：** 20D-2 先定义 \(W_0:=\frac{\sqrt{|D_K|}}{\pi L(0,\chi_K)}L'(1,\chi_K)=\gamma+\log(2\pi)-S_D/V_D\)，却在条件定理证明中误写“\(\gamma=W_0\)”并直接对 \(W_0\) 施用 Baker 定理，忽略了 Lerch 强制带来的 \(S_D/V_D-\log(2\pi)\) 项（其包含 \(\log\Gamma(a/|D|)\) 与 \(\log\pi\)，Baker 无法处理）！除非 \(L'(1,\chi_K)\) 精确抵消整个 \(\log\Gamma\) 词后**单独**把 \(\gamma\) 留作非零代数数对数线性型，否则原证明不成立；
