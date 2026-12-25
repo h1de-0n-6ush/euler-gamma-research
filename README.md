@@ -9,8 +9,9 @@
 ## 从这里开始
 
 * [研究协作规则（37 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [第 22 轮](research/gamma22.md) 证明从有限处到实端的多项式关系提升，以及多点 Euler 阶乘级数的加权非消失。反向仍开放。
 * [第 21 轮](research/gamma21.md) 将全素数缺陷消失化为带初值的有理微分系统，证明加权留数全零的有理核满足 X。混合编码仍缺实端提升。
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 21 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 22 轮的问题、方法、反例和改换方向的依据。
 * [第二十轮总览](research/gamma20.md) 与 [二十轮研究路线淘汰会议](research/triage20.md) 证明整系数 holonomic \(G\)-函数**零–无穷二分定理**（\(C_{\mathcal P}(B)\in\{0,\infty\}\)）及非 holonomic \(C_{\mathcal P}=\log 2\) 反例，彻底查明 CM 恒等式与 \(q\)-Gamma 线性 Mahler / Baker–Richardson / 非整 \(q\)-Padé 的算术障碍，并给出全 20 轮三组路线淘汰与第 21 轮主攻引理。
 * [第十九轮总览](research/gamma19.md) 聚焦中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 的跨地方高度比较、全局正收敛半径整系数 \(G\)-函数与全素数非 holonomic 反例，以及严格零历史隔离的 10 路线盲测实验。
 * [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。

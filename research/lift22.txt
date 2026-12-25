@@ -1,0 +1,2 @@
+multisets 69 max degree 4 Taylor order 32
+denominators, convolution recurrence, rectangular tails OK

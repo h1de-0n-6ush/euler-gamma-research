@@ -136,3 +136,7 @@ Added the `bridges` replay group (`cm20`, `mahler20`, `bridge20`), bringing the 
 [Round 21](research/en/gamma21.md) characterizes vanishing defects by a rational differential system and proves X for rational kernels with vanishing weighted residues. Mixed lifting remains open. The 20D audit retains the dichotomy and withdraws blanket gauge invariance. The one-sided conditional test is equivalent to the target. The next step requires an independent link from real zeros to rational solutions.
 
 The follow-up to [21B](research/en/gamma21.md) eliminates exceptional primes of finite total weight by applying 21A to a shifted kernel. The hypothesis remains arithmetic.
+
+## Round 22 — Polynomial relations
+
+[Round 22](research/en/gamma22.md) proves polynomial transfer from finite places to the real place and weighted nonvanishing for several Euler factorial series. The converse remains open. Multinomial denominators require a logarithmic local loss. Iterated branch differences isolate one pole even when subset sums coincide.

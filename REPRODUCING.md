@@ -81,4 +81,6 @@ python replay.py
 * [mahler20.py](research/mahler20.py) 核验除数递推、素数幂扭曲 \(\mathcal E_{p^a}S\) 与 \(\mathcal E_6S\)（40 位）、符号行列式 \(\det A=\det\widetilde A=(1-1/k)^M\)、单位根两项径向奇点与万有覆盖 \(D(e^{-x})\) 奇偶抵消、精确闭式 \(c_{2k}/d_{2k}\) 与 \(k=7\) 定号变号及 Borel 比值、四目标 \(q\)-中点对照、以及 \(p\in\{3/2,4/3,5/4\}\) 的 little-\(q\)-Legendre 不可约分母 \(d^{(3n^2-n)/2}\)。
 * [bridge20.py](research/bridge20.py) 42 位验证三代数对照非分裂 \(\mathbb Q(z)\)-动机（含 \(a=\frac12,\mu=4\) 实现 \(1/2\) 与 \(a=1\) 分裂检验）、\(\psi_p^3=\psi_p^2\ne 0\) 符号验证与零 Arakelov 次数正定阵 \(\det H_r=1\)、三类代数/Picard–Fuchs 核模 \(p<200\) 零点与精确 Laplace 积分、主定理 20D.2 符号递推、以及 \(R\ge 1\) 非 holonomic \(C_{\mathcal P}=\log 2\) 边界反例（至 \(n=60\)）。这里没有形式化验证 20A–20D 的一般超越数、ACK 正则性与动机定理。
 
-第 21 轮新增 `python replay.py lifting`，逐行核对 [lift21.txt](research/lift21.txt)。全仓 48 项。
+第 21 轮新增 `python replay.py lifting`，逐行核对 [lift21.txt](research/lift21.txt)。截至该轮共 48 项。
+
+第 22 轮将 [lift22.py](research/lift22.py) 加入 `python replay.py lifting`，逐行比对 [lift22.txt](research/lift22.txt)。全仓共 49 项。
