@@ -103,7 +103,7 @@ Once a session returns a substantive result, route it immediately rather than fo
 ```mermaid
 flowchart LR
     A["Finding Returned"] --> B["Initial Triage & Logic Check"]
-    B -->|Valid| C["Deepen Investigation"]
+    B -->|Promising| C["Deepen Investigation"]
     B -->|Doubtful| D["Independent Audit"]
     B -->|Invalid| E["Stop or Archive"]
 ```
@@ -219,6 +219,54 @@ Archive refuted routes, flawed constructions, and their corrections so future re
 
 **Article 31. Caution on Final Claims**
 Never claim that the irrationality or transcendence of $\gamma$ has been proved until a complete proof has undergone thorough verification. Every public release must accurately state result status, scope, and level of verification.
+
+---
+
+## Chapter 8. Agent Execution and Dependency Governance (Articles 32–37)
+
+**Article 32. Research Task Dependency Graph**
+Organize tasks within each round according to the genuine logical dependencies among mathematical propositions rather than mere session numbers. Explicitly distinguish:
+* Tasks that can run independently;
+* Tasks depending on unverified conclusions;
+* Tasks that can proceed early on an explicitly conditional basis;
+* Tasks that must wait until a key lemma is confirmed.
+
+This avoids unnecessary synchronized waiting without silently importing unverified assumptions during asynchronous execution.
+
+**Article 33. Incremental Reporting of Findings**
+For long-running research tasks on platforms supporting intermediate output, do not wait until the entire session ends to surface results. Report early:
+* Newly discovered key lemmas;
+* Confirmed counterexamples;
+* Important literature citations and theoretical connections;
+* Core obstructions encountered in a proof;
+* Bottlenecks requiring assistance from other researchers or models.
+
+Where a platform does not support mid-session reporting, partition tasks into appropriately sized granules.
+
+**Article 34. Phased Reasoning Escalation**
+In principle, evaluate new routes first at lower cost for feasibility, escalating compute only after concrete mathematical value emerges:
+
+```mermaid
+flowchart LR
+    S1["Initial Exploration: low-to-medium cost, identify directional value"] --> S2["Feasibility Verification: medium-to-high effort, rigorous statements"]
+    S2 --> S3["Key Breakthrough Attack: maximum effort, multi-model independent research"]
+    S3 --> S4["Rigorous Verification & Archival: independent audit & formal verification"]
+```
+
+**Article 35. Result Dependency Tracking**
+Every new theorem must record the internal project results and external mathematical theorems it depends on. Whenever a flaw is discovered in a foundational lemma, immediately audit all downstream results relying on it and retract, revise, or re-verify them as needed to prevent silent propagation across branches.
+
+**Article 36. Research Novelty Verification**
+For any apparently novel major mathematical finding, search the relevant academic literature as thoroughly as possible and explicitly distinguish:
+* Independent reproof of a known theorem;
+* New application of an established theory;
+* Generalization or strengthening of a known result;
+* Potentially original mathematical theorem.
+
+Never claim a result is a new discovery in mathematics merely because it did not appear in earlier rounds of this project.
+
+**Article 37. Re-evaluation of Eliminated Core Routes**
+Routes proved to face fundamental obstructions must stop consuming resources under the same hypotheses; however, if new mathematical theorems, technical tools, or substantive changes of hypotheses arise, previously eliminated routes may be reopened for evaluation. What is eliminated is a specific method proved ineffective—not an entire branch of mathematics (for instance, Round 20 proving that CM Kronecker identities alone yield no direct arithmetic constraint on $\gamma$ does not imply that all future CM-based research is impossible).
 
 ---
 
