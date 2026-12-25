@@ -2,7 +2,7 @@
 
 # Research Log & Pivots
 
-This log records the mathematical trajectory of Rounds 1 through 20 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
+This log records the mathematical trajectory of Rounds 1 through 25 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
 
 | Round | Core Problems & Results | Reason for Pivot |
 |---|---|---|
@@ -147,4 +147,8 @@ The follow-up to [21B](research/en/gamma21.md) eliminates exceptional primes of 
 
 ## Round 24 — Opposite windings
 
-[Round 24](research/en/gamma24.md) encodes Euler’s constant by opposite windings, classifies logarithmic kernels and identifies the exact strength of reverse transfer. The odd difference detects the target, while the second difference stays nonzero. The normalized branch difference has a transcendental initial value for algebraic parameters.
+[Round 24](research/en/gamma24.md) encodes Euler’s constant by opposite windings, classifies logarithmic kernels and identifies the exact strength of reverse transfer. The odd difference detects the target, while the second difference stays nonzero. The normalized branch difference has a transcendental initial value for algebraic parameters (Round 25 audited and repaired the $8\pi i$ factor in `24B supplement` and the $-m\lambda$ sign in `24D`; all main theorems remain intact).
+
+## Round 25 — Arithmetic Connection Constants, Logarithmic Monodromy & Mixed $E/D$ Intersection (2026-12-25)
+
+[Round 25](research/en/gamma25.md) ([中文](research/gamma25.md)) executes five Wave-1 Open Math OS sessions (`25A` Kimi K3.1 Pro `high`; `25B`/`25C` DeepSeek V4.1 Flash `max`; `25D` DeepSeek V4.1 Flash `high`; `25E` Mistral 5 Flash `high` clean-room) plus two Wave-2 cross-model adversarial audits (`25R-1` Kimi K3.1 Pro `high`; `25R-2` Mistral 5 Flash `high`), with 7/7 completed under the 37-Article Collaboration Rules. It repairs both Round 24 errata and independently re-audits `24B`'s $L_N^3$ denominator bound; proves the exact 2D quotient classification of the generalized two-point logarithmic BVP on $\mathcal V=\mathbb Q[y]\log y\oplus\mathbb Q[y]$, looped-sheet exponential explosion, and the two-origin Laguerre Padé barrier; delivers a self-contained purely algebraic proof of $\mathbb C(z)$-algebraic independence of $(F_1,F_2)$ (intercepting a Borel singularity/log-degree error in `25C`) and a quantitative joint $p$-adic nonvanishing bound $\ge1/\binom{d+2}{2}$ (yielding $\ge1/3$ for $S_p(B_r)\ne a$); withdraws any novelty claim on 25D.1 after `25R-1`/`25R-2` verified Fischler–Rivoal Theorem 2 already covers $(a,s)=(1,1)$ ($\mathbf E\cap\mathbf D=\overline{\mathbb Q}\Rightarrow\gamma\notin\overline{\mathbb Q}$); and rewrites the verified two-scale Laguerre–Stieltjes mixed Padé obstruction. Adds [check25.py](research/check25.py) and [check25.txt](research/check25.txt), bringing the repository to **52** reproducible replay entries.

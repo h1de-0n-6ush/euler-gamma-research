@@ -56,7 +56,7 @@ $$
 
 ## 24B 补充　归一化分支差的初值【已证障碍】
 
-令 $H=(g_1-g_{-1})/(4\pi i)$，两支回到原基点。由同一回路计算
+令 $H=(g_1-g_{-1})/(8\pi i)$（第 25 轮更正：原误作 $4\pi i$，但 $B_r^{(+)}-B_r^{(-)}=8\pi i(\ell+r)$，修正后与下文全部等式自洽），两支回到原基点。由同一回路计算
 $$
 (1-D)H=\ell+r,\quad H=-e^y\int_0^y e^{-v}(\log v+r)dv,\quad
 H(0)=e\,\mathrm{Ein}(1)-r(e-1),
@@ -81,9 +81,9 @@ L_{q,m}=e^{1/m}m^q\Gamma(q+1,1/m)
 $$
 且 $R$ 为有理初值。若 $L_{q,m}$ 无理，则实零值迫使 $A=R=0$，故全素数消失。反之若 $L_{q,m}=\lambda\in\mathbb Q$，取
 $$
-P(t)=1+m\lambda\big((t-b)-(q+1)\big).
+P(t)=1-m\lambda\big((t-b)-(q+1)\big).
 $$
-因 $S_\infty((t-b)W)=(q+1)L_{q,m}-b$，得 $S_\infty(WP)=0$ 而 $A=1$。由 $S_\infty-J=e^{-b}m^q\Gamma(q+1)$ 得 $J\ne0$，故 23B–C 排除全素数消失。固定清分母不改变零性。于是该族的反向提升与所给特殊值无理性等价。$m=1$ 时非整数 $q$ 的基核不整，参数微分编码是独立论证。
+因 $S_\infty((t-b)W)=(q+1)L_{q,m}-b=(q+1)\lambda+\frac1m$，故 $S_\infty(W((t-b)-(q+1)))=\frac1m$，取负号即得 $S_\infty(WP)=0$ 而 $A=1$（第 25 轮更正：原误作 $+m\lambda$，该处给出 $2\lambda$）。由 $S_\infty-J=e^{-b}m^q\Gamma(q+1)$ 得 $J\ne0$，故 23B–C 排除全素数消失。固定清分母不改变零性。于是该族的反向提升与所给特殊值无理性等价。$m=1$ 时非整数 $q$ 的基核不整，参数微分编码是独立论证。
 
 **文献边界。** [Rivoal 定理 1(i)、2(i) 及命题 1](https://rivoal.perso.math.cnrs.fr/articles/gammater.pdf) 取 $\alpha=q+1,z=1/m$，则 $L=z\mathcal G_\alpha(z)$。联合逼近界涉及 $\Gamma(\alpha)/z^\alpha$ 与 $\mathcal G_\alpha(z)$；超越次数至少二的结论还含 $e^z$。若 $L$ 代数，只能据此推出另两项代数独立，不能排除该前提。定理 2(ii) 在 $z=1$ 同样容许 $\gamma$ 代数而 $e,\delta$ 代数独立。
 

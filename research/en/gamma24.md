@@ -54,7 +54,7 @@ $$
 
 ## 24B supplement. A transcendental initial value (obstruction)
 
-Put $H=(g_1-g_{-1})/(4\pi i)$ after return to the base point. Direct integration gives
+Put $H=(g_1-g_{-1})/(8\pi i)$ (Round 25 erratum: originally printed $4\pi i$, whereas $B_r^{(+)}-B_r^{(-)}=8\pi i(\ell+r)$; with $8\pi i$ all downstream identities below hold consistently) after return to the base point. Direct integration gives
 $$
 (1-D)H=\ell+r,\qquad H=-e^y\int_0^y e^{-v}(\log v+r)dv,\qquad
 H(0)=e\,\mathrm{Ein}(1)-r(e-1),
@@ -79,9 +79,9 @@ L_{q,m}=e^{1/m}m^q\Gamma(q+1,1/m)
 $$
 with rational initial value $R$. If $L_{q,m}$ is irrational a real zero forces $A=R=0$, giving local vanishing. Conversely if $L_{q,m}=\lambda$ is rational, take
 $$
-P(t)=1+m\lambda((t-b)-(q+1)).
+P(t)=1-m\lambda((t-b)-(q+1)).
 $$
-Since $S_\infty((t-b)W)=(q+1)L_{q,m}-b$, this yields a real zero with $A=1$. Now $S_\infty-J=e^{-b}m^q\Gamma(q+1)$ forces $J\ne0$, excluding universal local vanishing by 23B–C. Fixed clearing preserves zeros. Thus reverse transfer throughout the family is equivalent to irrationality of this special value. When $m=1$ the nonintegral parameter does not give an integral kernel. The parameter differentiation above is independent.
+Since $S_\infty((t-b)W)=(q+1)L_{q,m}-b=(q+1)\lambda+1/m$, we have $S_\infty(W((t-b)-(q+1)))=1/m$, so the minus sign yields a real zero $S_\infty(WP)=0$ with $A=1$ (Round 25 erratum: originally printed $+m\lambda$, which yields $2\lambda$). Now $S_\infty-J=e^{-b}m^q\Gamma(q+1)$ forces $J\ne0$, excluding universal local vanishing by 23B–C. Fixed clearing preserves zeros. Thus reverse transfer throughout the family is equivalent to irrationality of this special value. When $m=1$ the nonintegral parameter does not give an integral kernel. The parameter differentiation above is independent.
 
 **Literature boundary.** In [Rivoal, Theorems 1(i), 2(i) and Proposition 1](https://rivoal.perso.math.cnrs.fr/articles/gammater.pdf) take $\alpha=q+1,z=1/m$. Then $L=z\mathcal G_\alpha(z)$. The joint approximation bound includes $\Gamma(\alpha)/z^\alpha$ and $\mathcal G_\alpha(z)$. The transcendence degree bound also includes $e^z$. Algebraicity of $L$ would force independence of the other two, without contradiction. Likewise Theorem 2(ii) at 1 permits algebraic $\gamma$ with independent $e,\delta$.
 

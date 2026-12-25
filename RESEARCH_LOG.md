@@ -225,4 +225,8 @@
 
 ## 第 24 轮　相反绕行
 
-[第 24 轮](research/gamma24.md) 用相反绕行编码欧拉常数，分类对数核的局部共同值，确定反向提升的逻辑强度。 奇部检测目标，二次差恒非零。代数参数下，归一化分支差的初值超越。
+[第 24 轮](research/gamma24.md) 用相反绕行编码欧拉常数，分类对数核的局部共同值，确定反向提升的逻辑强度。 奇部检测目标，二次差恒非零。代数参数下，归一化分支差的初值超越（第 25 轮核实并勘误了 `24B 补充` 的 $8\pi i$ 因子与 `24D` 逆向见证多项式的 $-m\lambda$ 符号，主定理均无损）。
+
+## 第 25 轮　算术连接常数、对数单值延拓与混合 $E/D$ 交点（2026 年 12 月 25 日）
+
+[第 25 轮](research/gamma25.md)（[English](research/en/gamma25.md)）严格按 37 条协作规则执行 5 组第一波会话（`25A` Kimi K3.1 Pro `high`；`25B`/`25C` DeepSeek V4.1 Flash `max`；`25D` DeepSeek V4.1 Flash `high`；`25E` Mistral 5 Flash `high` 零历史干净室）与 2 组独立跨模型对抗审查（`25R-1` Kimi K3.1 Pro `high`；`25R-2` Mistral 5 Flash `high`），全部 7/7 完成。完成第 24 轮两处勘误修复与 `24B` 分母界复核；建立 $\mathcal V=\mathbb Q[y]\log y\oplus\mathbb Q[y]$ 上广义双点对数 BVP 的二维商空间分类、全绕行延拓支指数爆发及双原点 Laguerre Padé 障碍；给出 $(F_1,F_2)$ 代数无关的纯代数自包含证明（拦截 `25C` Borel 引理奇点与对数次数漏洞）及 $(U_p(1),V_p(1))$ 定量联合 $p$-进非消失下界 $\ge1/\binom{d+2}{2}$（特别地 $S_p(B_r)\ne a$ 密度 $\ge1/3$）；经 `25R-1`/`25R-2` 原文核验撤回 25D.1 新颖性宣称，将其归类为 Fischler–Rivoal 定理 2（$\mathbf E\cap\mathbf D=\overline{\mathbb Q}\Rightarrow\gamma\notin\overline{\mathbb Q}$）在 $t=0$ 交点处的初等重证，并重写经精确核验的 Laguerre–Stieltjes 双尺度混合 Padé 障碍。新增 [check25.py](research/check25.py) 与 [check25.txt](research/check25.txt)，全仓共 **52** 项复算入口。

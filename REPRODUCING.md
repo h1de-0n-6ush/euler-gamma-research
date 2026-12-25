@@ -87,4 +87,6 @@ python replay.py
 
 第 23 轮将 [check23.py](research/check23.py) 加入 `python replay.py lifting`，逐行比对 [check23.txt](research/check23.txt)。截至该轮共 50 项。
 
-第 24 轮将 [check24.py](research/check24.py) 加入 `python replay.py lifting`，逐行比对 [check24.txt](research/check24.txt)。全仓共 51 项。
+第 24 轮将 [check24.py](research/check24.py) 加入 `python replay.py lifting`，逐行比对 [check24.txt](research/check24.txt)。截至该轮共 51 项。
+
+第 25 轮将 [check25.py](research/check25.py) 加入 `python replay.py lifting`，逐行比对 [check25.txt](research/check25.txt)（核验第 24 轮两处勘误修复、广义双点 BVP 约化与单值、`24B` 尾项估值、耦合 $(F_1,F_2)$ 系统与 BCY 多项式分母界、Shidlovskii 行列式非退化、$p\le500$ 模 $p^2$ 非消失、25E 不规则系统与规范变换、$E/D$ 混合鞍点障碍、双原点 Padé 族及 $\mathcal B(Y_1^2)$ 对数次数拦截）。全仓共 **52** 项。

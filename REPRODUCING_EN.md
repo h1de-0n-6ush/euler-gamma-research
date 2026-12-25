@@ -28,7 +28,7 @@ python replay.py
 
 ## Verification Details
 
-All 51 replay entries across Rounds 1 through 24 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
+All 52 replay entries across Rounds 1 through 25 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
 
 * **Round 12 (`signed`)**: [correct12.py](research/correct12.py) chooses integer rows before cross-checking against built-in $\gamma$; [translate12.py](research/translate12.py) checks target $1/2$; [support12.py](research/support12.py) verifies exact minimal common denominators by prime factorization; [farey12.py](research/farey12.py) and [independent12.py](research/independent12.py) generate and independently audit Farey rational bounds; [fixed12.py](research/fixed12.py) verifies two-log controls.
 * **Round 13 (`jets`)**: Five scripts compared line-by-line against saved `.txt` outputs, verifying finite-place inversion, simultaneous approximations for $\gamma$ and $1/2$, exact 2-adic optimality, and three-layer determinant arithmetic.
@@ -61,3 +61,5 @@ Round 22 adds [lift22.py](research/lift22.py) to `python replay.py lifting`, che
 Round 23 adds [check23.py](research/check23.py) to `python replay.py lifting`, compared to [check23.txt](research/check23.txt).
 
 Round 24 adds [check24.py](research/check24.py) to `python replay.py lifting`, compared with [check24.txt](research/check24.txt).
+
+Round 25 adds [check25.py](research/check25.py) to `python replay.py lifting`, compared line-by-line against [check25.txt](research/check25.txt) (verifying both repaired Round 24 errata, generalized two-point BVP reduction and monodromy, `24B` tail valuation, the coupled $(F_1,F_2)$ system and BCY multinomial denominators, Shidlovskii determinant non-degeneracy, mod-$p^2$ nonvanishing for $p\le500$, Track 25E irregular system and gauge shift, mixed $E/D$ Laguerre–Stieltjes saddle barrier, the two-origin Padé family, and the $\mathcal B(Y_1^2)$ log-degree interception), bringing the repository to **52** reproducible entries.
