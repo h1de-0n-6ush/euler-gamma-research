@@ -35,6 +35,12 @@ S_p(B)=a=S_\infty(B)\quad\text{for every prime},\qquad a\in\mathbb Z
 $$
 by local integrality. This lifts every rational relation among such kernels. For instance $h=t/\sqrt{1+4t}$, $B=h-h'$ has integral Taylor coefficients by the central binomial expansion and $h/B$ is rational. Adding any integer to both gives a nonzero common value when that integer is nonzero. The remaining case of X concerns **inconsistent rational row equations**. Even for $B=a-b/(1+t)$ with nonzero integer $b$, exclusion of a real zero for all integers $a,b$ would imply irrationality of the Euler–Gompertz constant.
 
+**Rigidity with exceptional primes (proved, consequence of 21A–B).** Under 21B's hypotheses for nonzero $B$, the row equation without prescribed initial value is solvable iff there exists $a\in\mathbb Q$ such that
+$$
+\sum_{p:S_p(B)\ne a}\frac{\log p}{p-1}<\infty.
+$$
+Necessity follows above. Conversely write $a=m/q$, $q>0$. The integral kernel $qB-m$ has exactly the indicated exceptional support. By 21A all its defects vanish. Its zero-initial primitive $g$ is a G-function, hence so is $h=(g+m)/q$. Since $h-h'=B$, right division of the minimal operator of $h$ as in 21B gives the row solution. Thus even the exceptional primes agree and $a=S_\infty(B)\in\mathbb Z$. This includes finite exceptions. No real zero alone has been shown to give the hypothesis. Density zero alone does not supply the required summability.
+
 ## 21C. Mixed encoding and one-sided obstruction
 
 Set $E(z)=\sum_{k\ge1}(-1)^{k-1}z^k/(k\,k!)$, $F=F_{1/(1+t)}$ and $\Psi_r=e^z(E(z)-r)-F(z)$. The identity $zE'=1-e^{-z}$ and the exponential bound for $\operatorname{lcm}(1,\ldots,n)$ give the E-function conditions. Integrate $\Gamma'(1)$ by parts with a lower cutoff to obtain $E(1)=\gamma+\int_1^\infty e^{-t}dt/t$. Thus $\Psi_r(1)=e(\gamma-r)$ by directional summation. This known mixed representation does not supply a single integral Taylor G-kernel.
@@ -60,3 +66,5 @@ The boundary term vanishes. The integral equals $-a\gamma$ plus a rational for r
 ## Review status
 
 Open Math OS confirmed completion of A (Kimi), D (Mistral) and E (Inkling). A's concern about the regularity step is addressed by the minimal operator argument. D's exact derivative example is consistent with X. E's Bernoulli candidate fails D-finiteness. B, B2, C, C2 and the two Kimi/DeepSeek reviews lacked confirmed final responses at this checkpoint. No endorsement is inferred. Independent coefficient checking corrected the constant shift in 21C. No priority claim or formal verification.
+
+All six sessions resumed and returned final answers, bringing the total to nine. R1 supported the row criterion and common integer corollary. R2 confirmed the shift and norm argument (take the norm in a common normal closure). B and B2 proposed local bounds on the primitive. Integrality is equivalent to all defects vanishing by 21A, so this alone cannot prove X. If the primitive itself has a regular singular annihilator at infinity, 21A already applies. C and C2 identified the boundary gap but supplied neither a direct kernel nor a counterexample. The exceptional-prime corollary was derived separately after these assignments and was not part of the original review.
