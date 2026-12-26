@@ -20,6 +20,55 @@ Pairing $a,N-a$ gives $T_N'(0)\in N\mathbb Z_p$. For positive integers $x=pk$, s
 
 **Obstruction.** Multiplication on $p\mathbb Z_p$ by $\exp_p(cz)$ for $c\in\mathbb Z_p$ preserves all ratios but shifts $\psi_p(0)$ by $c$. This tests the ratios alone, without preserving Morita interpolation. At $x=p$, the product equals $\prod_{a=1}^{p-1}(1+N/a)$, growing at infinity and tending to 1 locally. The other finite norms have product tending to zero. Dropping them loses the product formula. No common height estimate follows.
 
+## 27B–C follow-up. A denominator barrier at arbitrary depth (internal proof)
+
+**Two layers.** Write $S_N=T_N'(0)$ for fixed odd prime $p$, $N=p^h$, $h\ge1$, and $b=h+1/(p-1)$. Set
+$$
+R_{h,1}=\frac p{p-1}\big((1+b)S_N-bS_{pN}\big).
+$$
+The rational weights use no target value. In $S_N$, the $1/N$ term cancels by $H_{N-1}=\log N+\gamma-1/(2N)-1/(12N^2)+O(N^{-4})$. The constant and logarithmic terms give $(1-1/p)(\gamma+b\log p)$. Thus
+$$
+R_{h,1}-\gamma=\frac p{12N^2}(1+b(1-p^{-2}))+O_p(hN^{-4}),\qquad
+v_p(R_{h,1})\ge h+1 .
+$$
+The valuation follows by pairing. For each fixed nonzero rational $r$, eventually $v_p(R_{h,1}-r)=v_p(r)$. The local limit zero gives no increasingly accurate approximation to the same nonzero target.
+
+**Reduced denominator.** Put $M=pN$. An upper bound is a fixed multiple of $\operatorname{lcm}(1,\ldots,M)$. Fix $0<\epsilon<1$. For primes $\epsilon M<\ell<M$ put $K=\lfloor(M-1)/\ell\rfloor$, $J=\lfloor K/p\rfloor$ and $U(k)=\sum_{1\le j\le k,p\nmid j}1/j$. Eventually $\ell^2>M$, so only multiples of $\ell$ contribute to
+$$
+\ell R_{h,1}\equiv \frac p{p-1}[U(J)+b(U(J)-U(K))]\pmod\ell .
+$$
+There are finitely many possible $K$, with $U(K)>U(J)$ (use 1 for $J=0$, otherwise the interval contains consecutive integers). Clearing fixed denominators gives a nonconstant linear expression eventually nonzero of size $O_{\epsilon,p}(h)<\ell$. All these primes survive. The prime number theorem followed by $\epsilon\downarrow0$ gives $\log\operatorname{den}R_{h,1}\sim M$. Compare work on ordinary harmonic denominators by [Wu and Chen](https://www.sciencedirect.com/science/article/pii/S1631073X18300207).
+
+**Variable depth.** For any $d\ge1$, including unbounded $d=d(h)$, let $u=p^{-2}$ and define
+$$
+L(z)=\prod_{i=1}^{d-1}\frac{z-u^i}{1-u^i},\quad c=b+L'(1),\quad
+W(z)=L(z)(1+c(1-z))=\sum_{j=0}^d w_jz^j,\qquad
+R_{h,d}=\frac p{p-1}\sum_{j=0}^d w_j S_{Np^j}.
+$$
+The conditions $W(1)=1,W'(1)=-b,W(u^i)=0$ for $1\le i<d$ uniquely specify the weights. They cancel the logarithm and the first $d-1$ even error terms. Each factor of $L$ is $(p^{2i}z-1)/(p^{2i}-1)$, giving $p$-integral weights and $v_p(R_{h,d})\ge h+1$.
+
+**Exact remainder.** Apply [Binet's differentiated formula](https://dlmf.nist.gov/5.9#E15) to $H_{n-1}=\psi(n)+\gamma$ and rescale the integration variable in the $n/p$ term. Then
+$$
+R_{h,d}-\gamma=\frac{2p}{p-1}\int_0^\infty E(t^2/N^2)
+\left(\frac1{p(e^{2\pi t/p}-1)}-\frac1{e^{2\pi t}-1}\right)\frac{dt}t,
+$$
+$$
+E(a)=\sum_{j=0}^d w_j\frac{au^j}{1+au^j}
+=\frac{a^d(A+aB)}{\prod_{j=0}^d(1+au^j)},\quad
+A=u^{d(d-1)/2}(1+c(1-u^d)),\quad B=u^{d(d+1)/2}.
+$$
+The numerator vanishes through order $d-1$. Its next coefficient is $(-1)^{d-1}W(u^d)=A$, and the leading coefficient follows from $\sum w_j=1$. Strict convexity makes the bracket positive. On $[1,2]$ the denominator is at most $\exp(4/(1-u))$, hence
+$$
+R_{h,d}-\gamma\gg_p N^{-2d}u^{d(d-1)/2}>0.
+$$
+Dropping the denominator, using $c=O_p(h+d)$ and the bounded bracket at zero with exponential decay at infinity gives an upper bound $O_p((1+h+d)N^{-2d}u^{d(d-1)/2}K_p^{2d+2}(2d+1)!)$ with fixed $K_p$. Stirling gives convergence to zero as $h+d\to\infty$.
+
+**Height.** Now $M=Np^d$. Clear all weights including the outer factor by $(p-1)^2\prod_{i=1}^{d-1}(p^{2i}-1)^2$, using $L'(1)=\sum_{i=1}^{d-1}p^{2i}/(p^{2i}-1)$. The last cleared weight $a_d$ is a nonzero integer of log size $O_p(d^2+\log(h+1))$. For primes $M/p<\ell<M$ all earlier layers are integral locally, while $\ell S_M\equiv H_K$ with $1\le K\le p-1$. Unless $\ell$ divides $a_d\prod_{k=1}^{p-1}\operatorname{num}(H_k)$, the cleared sum has valuation $-1$, and the original sum has valuation at most $-1$. Thus the possible loss in summed log primes is at most the log absolute value of that nonzero integer, $o(M)$. With $q_{h,d}=\operatorname{den}R_{h,d}$ the prime number theorem and the LCM upper bound give
+$$
+(1-1/p-o(1))M\le\log q_{h,d}\le(1+o(1))M.
+$$
+Consequently $\log(q_{h,d}|R_{h,d}-\gamma|)\ge(1-1/p-o(1))M$ since $d(h+d)=o(M)$. Direct denominator clearing cannot give small integer linear forms at any depth for these weights. Other combinations of approximants remain outside this argument.
+
 ## 27C. Finite parts and erratum
 
 Write $I(f)=\lim_h N^{-1}\sum_{1\le a<N,p\nmid a}f(a)$ for Volkenborn integration over units. Use the trivial branch $\zeta_p(s)=I(\langle x\rangle^{1-s})/(s-1)$ with Teichmüller part removed. At $1-n$ for positive multiples $n$ of $p-1$, Bernoulli power sums give $-(1-p^{n-1})B_n/n$. The residue is $1-1/p$. The finite part equals
@@ -52,4 +101,4 @@ Positive moments miss an atom at zero. For $\lambda dx$ on $[0,1]$ the smallest 
 
 For Dirichlet beta use symmetry of $(4/\pi)^{(s+1)/2}\Gamma((s+1)/2)\beta(s)$, the difference of [Hurwitz zeta values](https://dlmf.nist.gov/25.11) at $1/4,3/4$ times $4^{-s}$, to obtain $\beta'(1)/\beta(1)=\gamma+\log(2\pi)-2\log(\Gamma(1/4)/\Gamma(3/4))$. An independence statement involving logarithms of CM periods is missing. A singleton supplies no counting family.
 
-All six research groups and the independent reviewer returned results. The product received a follow-up review. In the interpolation test $c=s-\gamma$ works for $s=\gamma,1/2,\sqrt2,\sqrt[3]2$ without identifying these controls with the actual finite part. No priority or formal verification claim. [Tests](../check27.py) and [output](../check27.txt) are finite only.
+All six research groups and the independent reviewer returned results. Follow-up reviews covered the product, two-layer construction and variable-depth integral. The final bound on lost primes responds to an objection and has not been independently re-reviewed. In the interpolation test $c=s-\gamma$ works for $s=\gamma,1/2,\sqrt2,\sqrt[3]2$ without identifying these controls with the actual finite part. No priority or formal verification claim. [Tests](../check27.py) and [output](../check27.txt) are finite only.

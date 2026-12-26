@@ -3,4 +3,10 @@ Track 27B Laguerre-Pade exact tail (-1)^m (m-N)!^2/(m-2N)! in (N!)^2 Z (N=1..7) 
 Track 27C zeta''(0), exact gamma_p^KL==+Gamma_p'(1) (mod 3^5,5^4,7^3), R26 p=3 erratum & A=5070 OK
 Track 27D-1 Ferguson Hankel determinant control P_n/Q_n = lam*(1 - 1/(n+2)^2) (n=0..6) OK
 Unit product, harmonic splitting and symmetric perturbation OK
+Two layers 3 6 height bits 3132
+Two layers 5 4 height bits 4499
+Two layers 7 3 height bits 3482
+Three-layer moment cancellation OK
+Exact extrapolation kernel through depth 9 OK
+Independent Binet integrals OK
 ALL ROUND 27 VERIFICATIONS PASSED

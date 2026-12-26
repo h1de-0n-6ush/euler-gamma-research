@@ -95,3 +95,5 @@ python replay.py
 第 26 轮将 [check26.py](research/check26.py) 加入 `python replay.py lifting`，逐行比对 [check26.txt](research/check26.txt)（核验 26A 秩-2 $L_{\mathrm{mix}}$ 与精确 3/2/4/5 阶算子及 4×4 行列式、证伪 `26A` 原稿 $n=4,6$ 整除步骤并验证 $G_c$ 精确 Borel 不规则 ODE、26B 任意阶 Stirling 塔 ODE/Borel 变换与 $F_3$ 的 $\operatorname{Li}_2(-s)$ 纠偏、42 位 $e\Gamma(-u,1)$ 恒等式、Kolchin–Ostrowski 下三角变换、Kummer 多项式分母界、纯单项式 Shidlovskii 行列式 $M=3\ (n\le5)$ 与 $M=4\ (n\le3)$、精确矩阵高度 $H(\operatorname{Sym}^dD_m)=d$、$p\le300$ 的 $U_p(1),V_{p,2}$ 非消失，以及 26D-1 digamma Borel/Binet 与 26D-4 Morita $\gamma_5\equiv20\pmod{25}$ 及 CRT 算例 $A=65,30095$（3 处仅为 Wilson 数据，见第 27 轮））。全仓共 **53** 项。
 
 第 27 轮新增 [check27.py](research/check27.py)，全仓共 54 项。运行 `python replay.py lifting` — [check27.txt](research/check27.txt)
+
+第 27 轮另核对三个素数上的两层分母约化、深度至 9 的有理核恒等式，并将三组 Binet 数值积分与有限有理和对照。渐近结论依赖正文证明。

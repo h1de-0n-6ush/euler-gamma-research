@@ -147,4 +147,90 @@ f=sp.sin(sp.pi*s)/(sp.pi*s*(1-s))
 assert sp.simplify(f.subs(s,1-s)-f)==0
 assert sp.limit(f,s,1)==1 and sp.limit(f,s,0)==1
 print("Unit product, harmonic splitting and symmetric perturbation OK")
+# Section 27F: exact two-layer fractions and local congruences.
+from sympy import primerange
+
+
+def unit_sum(limit, prime):
+    return sum((Q(1, j) for j in range(1, limit) if j % prime), Q(0))
+
+
+def residue(value, prime):
+    return value.numerator * pow(value.denominator, -1, prime) % prime
+
+
+for p, max_h in [(3, 6), (5, 4), (7, 3)]:
+    for h in range(1, max_h + 1):
+        N = p**h
+        M = p*N
+        b = h + Q(1, p-1)
+        r = Q(p, p-1)*((1+b)*unit_sum(N,p)-b*unit_sum(M,p))
+        assert r.numerator % (p*N) == 0 and r.denominator % p
+        assert mp.mpf(r.numerator)/r.denominator > mp.euler
+        for ell in primerange(max(p, int(M**0.5))+1, M):
+            k = (M-1)//ell
+            a = unit_sum(k//p+1,p)
+            c = unit_sum(k+1,p)
+            predicted = Q(p,p-1)*(a+b*(a-c))
+            assert residue(ell*r,ell) == residue(predicted,ell)
+            assert (r.denominator % ell == 0) == (residue(predicted,ell) != 0)
+    print("Two layers", p, max_h, "height bits", r.denominator.bit_length())
+# Three layers cancelling the first Euler-Maclaurin term.
+h, w = sp.symbols("h w")
+for p in (3,5,7):
+    b = h + sp.Rational(1,p-1)
+    u = sp.Rational(1,p**2)
+    # W(1)=1, W'(1)=-b, W(u)=0
+    W = (w-u)/(1-u)*(1-(b+1/(1-u))*(w-1))
+    assert W.subs(w,1)==1 and sp.simplify(W.diff(w).subs(w,1)+b)==0
+    assert W.subs(w,u)==0 and sp.expand(W.subs(w,u**2))!=0
+print("Three-layer moment cancellation OK")
+# Variable depth: compare the moment construction to the rational kernel
+# exactly, then independently reconstruct three finite sums by integration.
+def extrapolation_weights(p, h, d):
+    u = Q(1,p*p)
+    coeff = [Q(1)]
+    for i in range(1,d):
+        z = u**i
+        coeff = [(x-y*z)/(1-z) for x,y in zip([0]+coeff,coeff+[0])]
+    slope = sum(j*c for j,c in enumerate(coeff))
+    c = h+Q(1,p-1)+slope
+    return [(1+c)*x-c*y for x,y in zip(coeff+[0],[0]+coeff)]
+
+
+for p in (3,5,7):
+    u = Q(1,p*p)
+    for d in range(1,10):
+        h = d+1
+        wts = extrapolation_weights(p,h,d)
+        assert sum(wts)==1 and sum(j*x for j,x in enumerate(wts))==-h-Q(1,p-1)
+        assert all(x.denominator % p for x in wts)
+        def moment(k):
+            return sum(x*u**(k*j) for j,x in enumerate(wts))
+        assert all(moment(k)==0 for k in range(1,d))
+        A = (-1)**(d-1)*moment(d)
+        B = u**(d*(d+1)//2)
+        assert A>0
+        for a in (Q(1,17),Q(3,4),Q(1000)):
+            direct = sum(x*a*u**j/(1+a*u**j) for j,x in enumerate(wts))
+            assert direct == a**d*(A+a*B)/prod(1+a*u**j for j in range(d+1))
+print("Exact extrapolation kernel through depth 9 OK")
+
+
+def real(x):
+    return mp.mpf(x.numerator)/x.denominator
+
+
+for p,h,d in [(3,1,1),(3,2,3),(5,1,3)]:
+    N = p**h
+    wts = extrapolation_weights(p,h,d)
+    R = Q(p,p-1)*sum(x*unit_sum(N*p**j,p) for j,x in enumerate(wts))
+    assert R.numerator % (N*p)==0
+    def integrand(t):
+        a = (t/N)**2
+        E = sum(real(x)*a/(p**(2*j)+a) for j,x in enumerate(wts))
+        return E*(1/(p*mp.expm1(2*mp.pi*t/p))-1/mp.expm1(2*mp.pi*t))/t
+    error = 2*real(Q(p,p-1))*mp.quad(integrand,[0,1,3,10,mp.inf])
+    assert error>0 and abs(real(R)-mp.euler-error)<mp.mpf('1e-42')
+print("Independent Binet integrals OK")
 print("ALL ROUND 27 VERIFICATIONS PASSED")

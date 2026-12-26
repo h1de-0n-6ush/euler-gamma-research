@@ -160,3 +160,5 @@ The follow-up to [21B](research/en/gamma21.md) eliminates exceptional primes of 
 ## Round 27 — Global arithmetic structures
 
 [Round 27](research/en/gamma27.md) compares a common unit product at infinity and at p, tests zeta interpolation and corrects the sign convention and the prime 3 exception. The local ratio loses the absolute logarithmic derivative. No proof of irrationality.
+
+The [Round 27 follow-up](research/en/gamma27.md) cancels both logarithms in adjacent unit sums. A positive Binet integral and a lower bound on the reduced denominator rule out direct clearing even at variable extrapolation depth.

@@ -24,9 +24,58 @@ $$
 T_N(x)=\frac{\Gamma_p(N+x)}{\Gamma_p(N)\Gamma_p(x)},\qquad
 \lim_{h\to\infty}\frac{T_N(x)-1}{N}=\psi_p(x)-\psi_p(0)
 $$
-其中 $\psi_p=\Gamma_p'/\Gamma_p$，由局部解析性在 $N=0$ 展开。特别 $T_N'(0)\to0$ 于 $\mathbb Q_p$（配对 $a,N-a$ 即知属于 $N\mathbb Z_p$）。正整数 $x=pk$ 时 $T_N(x)=T_x(N)$，右侧只含固定多个因子，斜率就是 $\sum_{a<x,p\nmid a}1/a$。
+其中 $\psi_p=\Gamma_p'/\Gamma_p$，由局部解析性在 $N=0$ 展开。特别 $T_N'(0)\to0$ 于 $\mathbb Q_p$（配对 $a,N-a$ 即知属于 $N\mathbb Z_p$）。正整数 $x=pk$ 时（把有限乘积的上标范围扩至任意正的 $p$ 倍数）$T_N(x)=T_x(N)$，右侧只含固定多个因子，斜率就是 $\sum_{a<x,p\nmid a}1/a$。
 
 **失效机制。** 将 $\Gamma_p(z)$ 在 $p\mathbb Z_p$ 上乘 $\exp_p(cz)$，$c\in\mathbb Z_p$，上述全部比值不变，$\psi_p(0)$ 却移动 $c$。故仅凭这些比值不能恢复局部绝对常数。这不是对 Morita 原插值归一化的反例。另有 $T_N(p)=\prod_{a=1}^{p-1}(1+N/a)$，实端趋于无穷而 $p$ 端趋于 1，其他素数的乘积趋于零，不能丢弃。尚未找到跨地方同一归一化的高度界。
+
+## 27B–C 续研　相邻层消去与任意深度的分母障碍【项目内证明】
+
+**两层有理逼近。** 用上文 $S_N=T_N'(0)$，固定奇素数 $p$，$h\ge1,\ N=p^h$，设 $b=h+1/(p-1)$。令
+$$
+R_{h,1}=\frac p{p-1}\big((1+b)S_N-bS_{pN}\big).
+$$
+这是纯有理数，权重不使用目标值。由 $H_{N-1}=\log N+\gamma-1/(2N)-1/(12N^2)+O(N^{-4})$，$S_N$ 的 $1/N$ 项抵消，其常数和对数部分为 $(1-1/p)(\gamma+b\log p)$。因此
+$$
+R_{h,1}-\gamma=\frac p{12N^2}\big(1+b(1-p^{-2})\big)+O_p(hN^{-4}),\quad
+v_p(R_{h,1})\ge h+1 .
+$$
+赋值界由配对得到。实端收敛于 $\gamma$，有限处沿此固定 $p$ 收敛于 0。对任何固定非零有理 $r$，最终 $v_p(R_{h,1}-r)=v_p(r)$，所以第二个极限不能视为对同一个 $r$ 的高精度局部逼近。
+
+**两层最简分母。** 写 $M=pN$。分母至多为固定常数乘 $\operatorname{lcm}(1,\ldots,M)$。固定 $0<\epsilon<1$，对 $\epsilon M<\ell<M$ 的素数，令 $K=\lfloor(M-1)/\ell\rfloor,\ J=\lfloor K/p\rfloor$，$U(k)=\sum_{1\le j\le k,p\nmid j}1/j$。充分大时 $\ell^2>M$，只有 $\ell$ 的倍数对下式有贡献：
+$$
+\ell R_{h,1}\equiv\frac p{p-1}\big[U(J)+b(U(J)-U(K))\big]\pmod\ell.
+$$
+$K$ 取有限多个值且 $U(K)>U(J)$（$J=0$ 时取 1，否则区间含相邻整数）。括号为非恒定的一次式，清固定分母后最终非零且大小 $O_{\epsilon,p}(h)<\ell$。故这些素数均在最简分母中。由素数定理再令 $\epsilon\downarrow0$，得 $\log\operatorname{den}R_{h,1}\sim M$。这是对调和数分母常用大素数方法的应用，参见 [Wu–Chen 相关研究](https://www.sciencedirect.com/science/article/pii/S1631073X18300207)。
+
+**提高深度是否有用？** 对任意 $d\ge1$，甚至允许 $d=d(h)$ 无界，令 $u=p^{-2}$ 并取
+$$
+L(z)=\prod_{i=1}^{d-1}\frac{z-u^i}{1-u^i},\quad c=b+L'(1),\qquad
+W(z)=L(z)(1+c(1-z))=\sum_{j=0}^d w_jz^j,\qquad
+R_{h,d}=\frac p{p-1}\sum_{j=0}^d w_j S_{Np^j}.
+$$
+这组权重由 $W(1)=1,W'(1)=-b,W(u^i)=0$（$1\le i<d$）唯一确定，消去对数和前 $d-1$ 个偶次误差项。由 $L$ 的因子写成 $(p^{2i}z-1)/(p^{2i}-1)$，知所有 $w_j$ 都是 $p$ 整数，故 $v_p(R_{h,d})\ge h+1$。
+
+**严格余项。** 应用 [Binet 微分公式](https://dlmf.nist.gov/5.9#E15) 到 $H_{n-1}=\psi(n)+\gamma$，在 $n/p$ 项作变量代换，得
+$$
+R_{h,d}-\gamma=\frac{2p}{p-1}\int_0^\infty E(t^2/N^2)
+\left(\frac1{p(e^{2\pi t/p}-1)}-\frac1{e^{2\pi t}-1}\right)\frac{dt}t,
+$$
+$$
+E(a)=\sum_{j=0}^d w_j\frac{au^j}{1+au^j}
+=\frac{a^d(A+aB)}{\prod_{j=0}^d(1+au^j)},\quad
+A=u^{d(d-1)/2}(1+c(1-u^d)),\quad B=u^{d(d+1)/2}.
+$$
+通分后低阶消失，$d$ 次系数为 $(-1)^{d-1}W(u^d)=A$，最高次由 $\sum w_j=1$ 给出。括号由严格凸性为正。限于 $1\le t\le2$，分母至多 $\exp(4/(1-u))$，故
+$$
+R_{h,d}-\gamma\gg_p N^{-2d}u^{d(d-1)/2}>0.
+$$
+上界可舍去分母，用 $c=O_p(h+d)$ 及括号在零点有界、无穷远指数衰减，得余项至多 $O_p((1+h+d)N^{-2d}u^{d(d-1)/2}K_p^{2d+2}(2d+1)!)$，这里 $K_p$ 仅为估计常数。由 Stirling，当 $h+d\to\infty$ 时趋零。
+
+**高度下界。** 现在令 $M=Np^d$。以 $(p-1)^2\prod_{i=1}^{d-1}(p^{2i}-1)^2$ 清除含外因子的所有权重分母，由 $L'(1)=\sum_{i=1}^{d-1}p^{2i}/(p^{2i}-1)$ 可知足够。清除后末权重为非零整数，对数大小 $O_p(d^2+\log(h+1))$。对 $M/p<\ell<M$ 的素数，前面各层均无 $\ell$ 分母，末层乘 $\ell$ 后模 $\ell$ 为 $H_K$，$1\le K\le p-1$。设清分母后的末权重为 $a_d$。若 $\ell$ 不整除 $a_d\prod_{k=1}^{p-1}\operatorname{num}(H_k)$，则清分母后的和在 $\ell$ 处赋值恰为 $-1$，原和赋值只会更低。故区间中可能消失的素数的 $\log\ell$ 总和至多是该非零整数的绝对值对数，即 $O_p(d^2+\log(h+1))=o(M)$，无需逐个控制其他权重。记 $q_{h,d}=\operatorname{den}R_{h,d}$，由素数定理
+$$
+(1-1/p-o(1))M\le\log q_{h,d}\le(1+o(1))M.
+$$
+上界仍用最小公倍数。于是 $\log(q_{h,d}|R_{h,d}-\gamma|)\ge(1-1/p-o(1))M$，因为 $d(h+d)=o(M)$。**任意加深这组消项，都不能由直接清分母得到趋零的非零整数线性形式。** 此结论限于上述指定权重和直接清分母，不排除跨不同近似另作消元。
 
 ## 27C　ζ 有限部分、勘误与反例
 
@@ -38,7 +87,7 @@ $$
 $$
 C_p=-\log_p((p-1)!)/p+\sum_{j\ge1}\frac{(-1)^jB_jp^{j-1}}j\sum_{a=1}^{p-1}a^{-j}.
 $$
-von Staudt–Clausen 给 $v_p(B_j)\ge-1$，故项赋值至少 $j-2-v_p(j)$。有限幂和平均也的赋值一致不低于 $-1$（按模 $p^h$ 分块归纳，幂和被 $p^{h-1}$ 整除），足以逐项积分及在 $s=1$ 附近求导。这里固定符号约定，参见 [Morita](https://cir.nii.ac.jp/crid/1390853649532240000) 及 [Diamond](https://doi.org/10.1090/S0002-9947-1977-0498503-9)。
+von Staudt–Clausen 给 $v_p(B_j)\ge-1$，故项赋值至少 $j-2-v_p(j)$。有限幂和平均的赋值一致不低于 $-1$（按模 $p^h$ 分块归纳，幂和被 $p^{h-1}$ 整除），足以逐项积分及在 $s=1$ 附近求导。这里固定符号约定，参见 [Morita](https://cir.nii.ac.jp/crid/1390853649532240000) 及 [Diamond](https://doi.org/10.1090/S0002-9947-1977-0498503-9)。
 
 **第 26 轮更正。** 旧记号 $\gamma_p=-C_p$。$p\ge5$ 时 $j=1$ 的倒数和模 $p$ 消失，$j=2$ 用 $B_2=1/6$，其余由上界及奇 Bernoulli 数消失，故 $\gamma_p\equiv-W_p\bmod p$，$W_p=((p-1)!+1)/p$。$p=3$ 时 $j=2$ 贡献 $5/16$。按上式保留 $j\le3$（对 3、5，余项模 $p^2$ 消失），得 $\gamma_3\equiv3\bmod9,\ \gamma_5\equiv20\bmod25$。连同模 $7,11,13$ 的 $2,10,0$，CRT 最小正解是 5070。旧 65、30095 仅检验 Wilson 数据。复审否决了另一个未收敛的双重级数及其刚性上同调推论，本证明不用它。
 
@@ -72,4 +121,4 @@ $$
 
 ## 27R　复核记录
 
-六个研究组与一组异构审查均有结果。审查纠正了无条件推广及发散级数，单位乘积另作追审。取 $c=s-\gamma$，$s=\gamma,1/2,\sqrt2,\sqrt[3]2$ 均通过上述插值对照；这不把 $s$ 当成原 ζ 的有限部分。无首创声明，无 Lean 证明。[脚本](check27.py) 与[输出](check27.txt) 仅为有限验证。
+六个研究组与一组异构审查均有结果。审查纠正了无条件推广及发散级数，单位乘积、两层逼近和变深度余项均另作追审。审查提出的大素数抵消问题由末权重与固定调和数分子的乘积界处理，该补证未再送审。取 $c=s-\gamma$，$s=\gamma,1/2,\sqrt2,\sqrt[3]2$ 均通过上述插值对照；这不把 $s$ 当成原 ζ 的有限部分。无首创声明，无 Lean 证明。[脚本](check27.py) 与[输出](check27.txt) 仅为有限验证。
