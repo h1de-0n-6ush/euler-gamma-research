@@ -258,3 +258,9 @@
 ## 第 33 轮　递推混合线性形式与跨地方算术传递（2026 年 12 月 26 日）
 
 [第 33 轮](research/gamma33.md)（[English](research/en/gamma33.md)） · [复算](research/check33.py)。本轮起严格执行子代理铁律（**全程仅使用 Open Math OS 异构模型，零闭源子代理、零 Ultramath 群组**）：运行 4 组第一波会话（`33A+33D` `DeepSeek V4.1 Flash`、`33B` `Kimi K3.1 Pro`、`33C` `GLM 5.4`、`33E` `Mistral 5 Flash`，均为 `standard/high`，其中 `GLM 5.4` 在 35 分钟后触发第 17 条长循环检查点并安全停机归档）与 2 组独立对抗审查（`33R-1` `DeepSeek V4.1 Flash`、`33R-2` `Kimi K3.1 Pro`）：（1）`33A` 以双路初等证明证出全素数 Aptekarev–Euler 桥接 $q_nU_p-s_n\in(n!)^2\mathbb Z_p$ 及纯有限整数和 $s_n=\sum\binom nk^2(n+k)!T_{n-k}$，建立自包含二维正积分（补齐 $p_n/q_n\to\gamma$ 与 $s_n/q_n\to\delta$，并依 `33R-1` 补全 $q_n$ 的 $e^{-3/8}$ 精确常数）及归一化数位律 $R_{n,p}\equiv R_{n\bmod p,p}\pmod p$（$p=3$ 精确 $v_3=2v_3(n!)$，$(3,4)$ 反例）；（2）`33B` 证出消去 $e$ 恒等式与三连指标对无条件至少其一非零，以 Casorati–积分精确恒等式无条件证出全部三类相邻子式的精确渐近（$D_{n,n+1}\sim\frac{4}{\pi e^{3/4}}16^n(n!)^4$，封闭 `33B`/`33R-1` 指出的子式抵消缺口），证出实端同号无抵消（$T_1,T_2<0$）、三层高度–整除障碍账本（保证 33A+33D 除子最优 $N\approx n/2$ 处净余量 $+\frac32 n\log n+O(n)$）、`33B` 发现的 $(4,0,2)$ 剩余整除反例及一般融合门槛 $\mu>2-\alpha$；（3）`33C` 证出全阶 Stirling 塔参数镜像与生成函数精确消去族 $L_n^{(m)}$（分母整除 $L_n^{\max(m-1,0)}$，$m=0,1$ 纯整数），证明 $(m+2)$ 重 $\Delta^N$ 作用 $\mathscr A[r_0,\dots,r_{m+1}]$ 等于 $(-1)^{N(m+1)}\widetilde R_N^{(m)}(1)$（精确统一 [30E-I](research/gamma30.md) 并修正 `33R-1` 捕获的 $(-1)^{N(m+1)}$ 符号），另构 $m=1$ 纯整数 Double-$\Delta$（$(n!)^3\mathbb Z_p$）；（4）`33D` 证出 $R_n=P_n-3H_nQ_n\in\mathbb Z$、全指标对 $(n!)^2\mid g_{n,m}$、$3\mid n+1\Rightarrow 3(n!)^2\mid g$、周期 4 奇偶律 $R_n\equiv\binom{n+1}{2}\pmod 2$（一切偶 $n\ge 4$ 有 $2(n!)^2\mid g$，$n=0,2$ 为唯一偶数例外）、Smith 规范型 Casorati 整除上界与非平衡 32A 本原检验；（5）`33E` 零历史干净室完成错排–Newton 级数精确 Borel 和与三对照周期歧义反例。新增 [check33.py](research/check33.py) 与 [check33.txt](research/check33.txt)，全仓共 **60** 项复算入口。欧拉常数无理性与超越性仍未解决。
+
+## 第 34 轮　本原算术饱和与 Gamma 插值
+
+* [第 34 轮](research/gamma34.md)（[English](research/en/gamma34.md)）证明投影公因子临界上界、相邻 Euler 行公因子公式和倒 Gamma 插值本原余项的密度一指数下界。
+
+有理假设下，六整数统一提取仍留下正净高度。围道重现已知逼近，模零点计数和实端递推联合排除密度一上的本原小余项。单行增益与稀疏指标仍开放。未证明无理性。

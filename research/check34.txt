@@ -1,0 +1,2 @@
+Projected minors, consecutive Euler gcd and six-row bound OK
+Residues, recurrence, removable singularity and denominator bands OK
