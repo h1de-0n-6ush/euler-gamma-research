@@ -25,7 +25,7 @@ python replay.py
 | `python replay.py irregular` | 第十八轮 \(\operatorname{Sym}^d\) Dwork Smith 不变量、多素数纯整数反例、Stokes 恒等式与 Hermite–Padé | 2 |
 | `python replay.py connection` | 第十九轮闭式 \(p\)-曲率、全局 \(R=1/2\) 全素数非 holonomic 反例与盲测六项定量恒等式 | 3 |
 | `python replay.py bridges` | 第二十轮多类数 CM 恒等式、素数幂/非-Mahler/Gevrey-1/非整 \(q\)-Padé 与非分裂 Kummer 动机/\(C_{\mathcal P}=\log 2\) 反例 | 3 |
-| `python replay.py lifting` | 第 21 至 31 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii/Casorati 行列式、素数区间、重叠尺度、散度证书与跨地方乘积公式与关系秩 | 11 |
+| `python replay.py lifting` | 第 21 至 32 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii/Casorati 行列式、素数区间、重叠尺度、散度证书、跨地方乘积公式与关系秩、双点联合 Padé 及全素数基底数位同余 | 12 |
 
 ## 如何核对结果
 
@@ -105,3 +105,5 @@ python replay.py
 第 30 轮新增 [check30.py](research/check30.py) → [check30.txt](research/check30.txt)，归入 `lifting` 组。全仓共 **57** 项，涵盖第 29 轮三处勘误复算、本原形式 $\mathcal L$ 缩放不变性与余体积及 $T_h$ 精确三项渐近、跨底数 Binet $r=1,2$ 自素数赋值与余子式高度、Mellin–Gamma 字典/$(t-1)^m$/$L_n^2$/Van Assche–Wolfs 非单一 Mellin 反例与顶带不变量、Aptekarev 22 项符号散度证书与二重积分 $I_n$ 及无条件 $G_n^{(2)}/G_n^{(3,\mathrm{pair})}\mid D_{n+2}$ 与 `GAP L`/Hessami–Pilehrood 局部反例、任意阶 Stirling 塔定理 30E-I（正积分与 $L_N^m$ 清分母）及定理 30E-II（精确纯单项式 Casorati 行列式与 Vandermonde 整除）、固定 $r$ 符号 Lagrange/Green 恒等式、$G(p)=-1/2$ 与奇次幂渐近、以及二进 Bertrand 素数与 Delannoy–Legendre 矩求值。渐近结论依赖正文证明。
 
 第 31 轮 [check31.py](research/check31.py) → [check31.txt](research/check31.txt) (`python replay.py lifting`). 全仓 58 项，仅作有限核验。
+
+第 32 轮新增 [check32.py](research/check32.py) → [check32.txt](research/check32.txt)，归入 `lifting` 组。全仓共 **59** 项，涵盖 32A 平衡（$v\le 10$，含正积分引理 32A.2 35 位核验与 $(v!)^2$ 整除）/非平衡（$u+v=10$）/四目标对照/$r=19/12$ 变号、32B 辅助阵可达族与 Smith 饱和、32C 多点恒等式与 $p$-进不交、32D 模零点与超线性 $N=\lfloor n^{5/4}\rfloor$、32E 全部素数 $2\le p\le n\le 120$ 普适基底数位同余与充要判据（含必要性反例与等号见证），以及 32F 核检验。渐近结论依赖正文证明。

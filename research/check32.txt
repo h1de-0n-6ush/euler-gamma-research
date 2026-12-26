@@ -1,0 +1,17 @@
+32A v= 1 scale_bits=  5 log|Rinf/(v!)^2|=-0.49 log(rel)/sqrt(v)= 0.06 log(primL)=  3.5
+32A v= 2 scale_bits= 25 log|Rinf/(v!)^2|= 0.55 log(rel)/sqrt(v)=-1.70 log(primL)= 18.9
+32A v= 3 scale_bits= 53 log|Rinf/(v!)^2|= 1.76 log(rel)/sqrt(v)=-1.93 log(primL)= 42.1
+32A v= 4 scale_bits= 93 log|Rinf/(v!)^2|= 3.09 log(rel)/sqrt(v)=-2.08 log(primL)= 73.9
+32A v= 5 scale_bits=144 log|Rinf/(v!)^2|= 4.50 log(rel)/sqrt(v)=-2.19 log(primL)=113.5
+32A v= 6 scale_bits=191 log|Rinf/(v!)^2|= 5.96 log(rel)/sqrt(v)=-2.27 log(primL)=148.9
+32A v= 7 scale_bits=251 log|Rinf/(v!)^2|= 7.46 log(rel)/sqrt(v)=-2.33 log(primL)=194.9
+32A v= 8 scale_bits=349 log|Rinf/(v!)^2|= 8.99 log(rel)/sqrt(v)=-2.39 log(primL)=271.7
+32A v= 9 scale_bits=448 log|Rinf/(v!)^2|=10.55 log(rel)/sqrt(v)=-2.43 log(primL)=346.0
+32A v=10 scale_bits=545 log|Rinf/(v!)^2|=12.13 log(rel)/sqrt(v)=-2.47 log(primL)=419.8
+Track 32A balanced/unbalanced, controls, and r=19/12 sign-flip OK
+Track 32B attaining family, finite-precision bound & Smith saturation OK
+Track 32C multi-point identity & p-adic disjointness OK
+Track 32D zero counts (maxA=3, maxB=4), pointwise B_N bound & superlinear N=floor(n^1.25) OK
+Track 32E universal base-p digit law (all p>=2, n<=120), iff criterion & witnesses OK
+Track 32F clean-room kernel check OK
+ALL ROUND 32 CHECKS PASSED
