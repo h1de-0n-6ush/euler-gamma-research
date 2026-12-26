@@ -142,6 +142,9 @@ $$
 J_{r,k}=\begin{cases}\dfrac{k!-r!+e^{-1}(A_r-A_k)}{r-k},&r\ne k,\\ k!\operatorname{Ein}(1)-k!H_k+e^{-1}D_k,&r=k,\end{cases}
 \qquad A_m=m!\sum_{u=0}^m\frac1{u!}\in\mathbb Z,\quad D_k=\sum_{l=1}^k\frac{k!A_{l-1}}{l!}\in\mathbb Z.
 $$
+
+**Round 31 supplement (project initiator).** For $d\ge1$, $A_m=\sum_{j=0}^m m^{\underline j}\equiv\sum_{j<d}m^{\underline j}\pmod d$. Longer products contain a multiple of $d$ and products past $m$ vanish. The last polynomial depends modulo $d$ only on $m\bmod d$. Hence $(A_r-A_k)/(r-k)$ is integral for distinct nonnegative indices by taking $d=|r-k|$.
+
 Multiplying by $e$ gives $I_n=(e\gamma+\delta)q_n-ep_n-s_n^{\mathrm{int}}$, and every summand of $s_n^{\mathrm{int}}$ is divisible by $n!$, so $s_n^{\mathrm{int}}\in n!\mathbb Z$ for all $n\ge0$.
 3. **Unconditional closure of `[R]`**: Since $\mathcal L_n[I]=\mathcal L_n[q]=\mathcal L_n[p]=0$ ($n\ge2$), we get $\mathcal L_n[s^{\mathrm{int}}]=0$ with matching initial triple $(0,1,24)=(s_0,s_1,s_2)$, hence **$s_n=s_n^{\mathrm{int}}\in n!\mathbb Z$ and $r_n=4p_n-2q_n-s_n\in\mathbb Z$ unconditionally for all $n\ge0$**. $\square$
 

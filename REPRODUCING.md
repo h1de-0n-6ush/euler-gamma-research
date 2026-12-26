@@ -25,7 +25,7 @@ python replay.py
 | `python replay.py irregular` | 第十八轮 \(\operatorname{Sym}^d\) Dwork Smith 不变量、多素数纯整数反例、Stokes 恒等式与 Hermite–Padé | 2 |
 | `python replay.py connection` | 第十九轮闭式 \(p\)-曲率、全局 \(R=1/2\) 全素数非 holonomic 反例与盲测六项定量恒等式 | 3 |
 | `python replay.py bridges` | 第二十轮多类数 CM 恒等式、素数幂/非-Mahler/Gevrey-1/非整 \(q\)-Padé 与非分裂 Kummer 动机/\(C_{\mathcal P}=\log 2\) 反例 | 3 |
-| `python replay.py lifting` | 第 21 至 30 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii/Casorati 行列式、素数区间、重叠尺度、散度证书与跨地方乘积公式 | 10 |
+| `python replay.py lifting` | 第 21 至 31 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii/Casorati 行列式、素数区间、重叠尺度、散度证书与跨地方乘积公式与关系秩 | 11 |
 
 ## 如何核对结果
 
@@ -103,3 +103,5 @@ python replay.py
 第 29 轮新增 [check29.py](research/check29.py) → [check29.txt](research/check29.txt)，归入 lifting 组。全仓共 **56** 项，涵盖重叠尺度偶极与缩放反例、$C_3^{(3)}=163/180$ 与全维下界及双零点/双胞胎碰撞、$\Phi_r>\Phi_{r+1}$ 有限底（$3\le r\le14$）与修正三底数级联、19 素数二维 Gauss 模格与 $M-1$ 边界、$T=8/3$ 反例、3 阶算子 $\mathcal A_r$、Dirichlet 因子分解与 $e^{e^z}/\sin z$ 符号 ADE、以及 Bernstein 定号地板与 Beurling 介值对照。渐近结论依赖正文证明。
 
 第 30 轮新增 [check30.py](research/check30.py) → [check30.txt](research/check30.txt)，归入 `lifting` 组。全仓共 **57** 项，涵盖第 29 轮三处勘误复算、本原形式 $\mathcal L$ 缩放不变性与余体积及 $T_h$ 精确三项渐近、跨底数 Binet $r=1,2$ 自素数赋值与余子式高度、Mellin–Gamma 字典/$(t-1)^m$/$L_n^2$/Van Assche–Wolfs 非单一 Mellin 反例与顶带不变量、Aptekarev 22 项符号散度证书与二重积分 $I_n$ 及无条件 $G_n^{(2)}/G_n^{(3,\mathrm{pair})}\mid D_{n+2}$ 与 `GAP L`/Hessami–Pilehrood 局部反例、任意阶 Stirling 塔定理 30E-I（正积分与 $L_N^m$ 清分母）及定理 30E-II（精确纯单项式 Casorati 行列式与 Vandermonde 整除）、固定 $r$ 符号 Lagrange/Green 恒等式、$G(p)=-1/2$ 与奇次幂渐近、以及二进 Bertrand 素数与 Delannoy–Legendre 矩求值。渐近结论依赖正文证明。
+
+第 31 轮 [check31.py](research/check31.py) → [check31.txt](research/check31.txt) (`python replay.py lifting`). 全仓 58 项，仅作有限核验。

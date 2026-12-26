@@ -150,6 +150,9 @@ $$
 $$
 I_n=(e\gamma+\delta)q_n-e p_n-s_n^{\mathrm{int}},
 $$
+
+**第 31 轮补注（项目发起人提出）。** 对 $d\ge1$，$A_m=\sum_{j=0}^m m^{\underline j}\equiv\sum_{j<d}m^{\underline j}\pmod d$。长乘积含 $d$ 的倍数，超过 $m$ 的项为零。右端为整系数多项式，模 $d$ 仅依赖 $m\bmod d$。对不同非负指标取 $d=|r-k|$，即得 $(A_r-A_k)/(r-k)$ 为整数。
+
 且由对 $x$ 先分部积分再对 $y$ 展开 $(1-y)^n$（领导模型 `lead_lab10`）或上述 $J_{r,k}$ 精确和均可验证 **$s_n^{\mathrm{int}}$ 的每一项均被 $n!$ 整除**，故 $s_n^{\mathrm{int}}\in n!\mathbb Z$（$\forall n\ge0$）。
 3. **消除条件 `[R]`**：由 $\mathcal L_n[I]=\mathcal L_n[q]=\mathcal L_n[p]=0$（$n\ge2$）得 $\mathcal L_n[s^{\mathrm{int}}]=0$，核对初值 $(s_0^{\mathrm{int}},s_1^{\mathrm{int}},s_2^{\mathrm{int}})=(0,1,24)=(s_0,s_1,s_2)$，从而对一切 $n\ge0$ **无条件成立**
 $$

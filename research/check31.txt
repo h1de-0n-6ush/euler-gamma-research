@@ -1,0 +1,5 @@
+Ternary harmonic tree and mixed valuations OK
+Falling factorial, dyadic exceptional classes and mixed truncations OK
+Prime bands, modular periods and short gap counts OK
+Aptekarev prime powers OK
+Type I shifted rows, orders, divisibility and determinant OK
