@@ -43,10 +43,11 @@ X:=\min\!\left(\frac{N}{2},\ \frac{|A|\log M}{6H}N\right).
 $$
 1. 对任意素数 $\ell\in(\sqrt M,X]$，令 $m_i=\lfloor(n_i-1)/\ell\rfloor$，由 $n_i/\ell-1\le m_i<n_i/\ell$ 及 $n_i/\ell\ge2$ 得 $|H_{m_i}-(\log n_i-\log\ell+\gamma)|<2\ell/N$，进而 $|F(\ell)-A(\gamma-\log\ell)|\le 2\ell H/N<\frac13|A|\log M<|A|(\log\ell-\gamma)$，故精确有理余数 $F(\ell)=\sum_{i=1}^k a_i H_{m_i}\ne0$ 且与 $-A$ 同号。
 2. 任取固定 $\alpha\in(0,1/2)$，只要 $\alpha X>\sqrt M$，记 $J_\alpha:=\lfloor M/(\alpha X)\rfloor$，则对一切素数 $\ell\in(\alpha X,X]$ 均有 $\ell>\sqrt M$ 且 $\ell>J_\alpha$（故 $\gcd(\ell,\Lambda_{J_\alpha})=1$）。由于 $(m_1(\ell),\dots,m_k(\ell))$ 在 $(\alpha X,X]$ 上至多跳变 $kJ_\alpha$ 次，全部清分母后的非零整数 $B_r=\Lambda_{J_\alpha}F(\ell)$ 满足 $\log|B_r|\le\psi(J_\alpha)+\log H+\log(1+\log J_\alpha)$，从而该区间内不整除 $q$ 的例外素数总对数权重至多为 $(kJ_\alpha+1)(\psi(J_\alpha)+\log H+\log(1+\log J_\alpha))$。
-3. 沿任意满足 $kM^2=o(X^3)$ 且 $kM\log H=o(X^2)$ 的族（特别地，当 $k$ 固定、$H/|A|=O(\log M)$、$M=o(N^{3/2})$ 且具有显式高度控制如 $\log H=o(\sqrt N)$ 时），先固定 $\alpha$ 令 $M\to\infty$ 再令 $\alpha\to0^+$，由素数定理得
+3. 沿任意满足 $kM^2=o(X^3)$ 且 $kM\log H=o(X^2)$ 的族，先固定 $\alpha$ 令 $M\to\infty$ 再令 $\alpha\to0^+$，由素数定理得一般有效尺度下界
 $$
-\log\operatorname{den}(T)\ge (1-o(1))X=\Omega(N).
+\log\operatorname{den}(T)\ge (1-o(1))X.
 $$
+当进一步满足 $H/|A|=O(\log M)$（从而 $X\asymp N$；例如 $k$ 固定、$H/|A|=O(\log M)$、$M=o(N^{3/2})$ 且 $\log H=o(\sqrt N)$）时，方可推出 $\log\operatorname{den}(T)=\Omega(N)$（第 30 轮顺手订正表述：一般情形的直接下界是对 $X$ 而言，保留 $H/|A|=O(\log M)$ 才得 $\Omega(N)$）。
 *高度假设不可或缺（`29H-2` 整倍缩放反例）【反例或障碍】：* 仅设 $H/|A|=O(\log M)$ 与 $M=o(N^{3/2})$ 不足以推出 $\Omega(N)$。取 $T_0=6H_{r^5-1}-5H_{r^6-1}$、$d=\operatorname{den}(T_0)$ 并置 $(a_1,a_2)=(6d,-5d)$，则 $k=2,A=d,H/|A|=11,M=N^{6/5}=o(N^{3/2}),X=\Omega(N)$ 全部成立，却有 $T=dT_0\in\mathbb Z$、$\log\operatorname{den}(T)=0$！此反例（已在 [check29.py](check29.py) 验证）表明显式高度控制 $kM\log H=o(X^2)$ 不可省略。在满足高度控制的 $M\asymp N$ 重叠尺度下，分母对数与解析尺度 $N$ 仍保持线性关系，无法仅凭重排尺度令 $q|T-A\gamma|\to0$。
 
 ---
@@ -128,7 +129,7 @@ $$
 \lim_{M\to\infty}\frac{\log\operatorname{den}\bigl(aR^{(p)}_{h,1}+cR^{(q)}_{k,1}\bigr)}{M}=\frac{1}{p}\qquad(3\le p<q).
 $$
 取 $p=3,q=5$ 即达 $1/3$，大幅突破同底的 $11/12$ 与 $2/3$ 下界。
-3. **实端误差主项严格非零**：令 $A>0$（即 $a<0<c$），由 $R^{(p)}_{h,1}-\gamma\sim\frac{p^3}{12M_p^2}h$ 得 $|a|E_p/(|c|E_q)\sim(p/q)^3\frac{q/(q-1)}{p/(p-1)}<1$，故 $T-A\gamma>0$ 恒有确切非零主项 $\Theta((\log M)^2/M^2)$（对任意固定深度 $d,e$ 亦然），从而 $\log(\operatorname{den}(T)|T-A\gamma|)=\frac Mp-2\log M+O(\log\log M)\to+\infty$【反例或障碍】。
+3. **实端误差主项严格非零**：令 $A>0$（即 $a<0<c$），由第 27 轮展开 $R^{(p)}_{h,1}-\gamma\sim\frac{p^3(1-p^{-2})b_p}{12M_p^2}=\frac{p(p^2-1)b_p}{12M_p^2}$（第 30 轮补全原稿漏写的因子 $1-p^{-2}$）与顶层消元式 $|a|\frac{p}{p-1}b_p=|c|\frac{q}{q-1}b_q$ 得精确比值 $|a|E_p/(|c|E_q)\sim\frac{(p-1)^2(p+1)}{(q-1)^2(q+1)}<1$，故 $T-A\gamma\sim\frac{|a|b_p}{12M^2}\frac{p}{p-1}[(q-1)^2(q+1)-(p-1)^2(p+1)]>0$ 恒有确切非零主项 $\Theta((\log M)^2/M^2)$（对任意固定深度 $d,e$ 亦然）。仅由分母一阶渐近 $\log\operatorname{den}(T)=\frac Mp+o(M)$ 直接推出 $\log(\operatorname{den}(T)|T-A\gamma|)=\frac Mp+o(M)\to+\infty$（第 30 轮订正：更精细的 $-2\log M+O(\log\log M)$ 余项尚需分母二阶误差界）【反例或障碍】。
 
 ### 3.2 修正三底数级联与多底数树 $\inf=0$ 的算术障碍【已证定理 / 反例或障碍】
 
@@ -197,7 +198,7 @@ $$
    而仅靠 FR 猜想 2 无法直接归约（因待减系数 $F_r(1)-r$ 本身为超越数，不属于猜想 2 要求的代数系数范围）【反例或障碍】。
 
 **定理 29F.2（$E$-函数测度与 Gompertz 逼近的定量不相交）【已证定理 / 反例或障碍】**
-对 $K=\mathbb Q(r),\ d=[K:\mathbb Q]$，由 3 维闭合 $E$-系统 $(1,e^z,F_r)$（Fischler–Rivoal 2024 `arXiv:2301.01158` 定理 1）认证的逼近指数为 $3d+\varepsilon$（对照组 $1/2,\sqrt2,2^{1/3}$ 分别需超越阈值 $3+\varepsilon,6+\varepsilon,9+\varepsilon$）。而 Van Assche–Wolfs（2025，`arXiv:2404.09799v3` 定理 1.3）对 $\delta$ 的多正交多项式逼近满足 $U_n=\exp(-4n^{3/4}-\frac12n^{1/2}+\frac38n^{1/4})$、$\log Q_n\sim n\log n$，其逼近质量 $r^{(II)}(n)=\frac{4+o(1)}{n^{1/4}\log n}\to0$（Aptekarev 族为 $\frac{4+o(1)}{n^{1/2}\log n}\to0$），与固定正指数 $3d+\varepsilon$ 存在阶差 $\exp((3d+\varepsilon+o(1))n\log n)\to\infty$，无法产生矛盾。指数周期写法 $I-J=r$（$I=\operatorname{Ein}(1),J=E_1(1)$）亦仅重述同一缺口。
+对 $K=\mathbb Q(r),\ d=[K:\mathbb Q]$，由 3 维闭合 $E$-系统 $(1,e^z,F_r)$（Fischler–Rivoal 2024 `arXiv:2301.01158` 定理 1，一般数域指数为 $dN^d$，第 30 轮 `30F` 核验订正原稿误写的 $3d+\varepsilon$）认证的逼近指数为 $d\cdot 3^d+\varepsilon$（对照组 $1/2,\sqrt2,2^{1/3}$ 分别对应 $3+\varepsilon,18+\varepsilon,81+\varepsilon$；且对有理 $r$ 第 30 轮 `30F` 由 `arXiv:2312.12043` 进一步将单值指数收紧至精确 $2+\varepsilon$）。而 Van Assche–Wolfs（2025，`arXiv:2404.09799v3` 定理 1.3）对 $\delta$ 的多正交多项式逼近满足 $U_n=\exp(-4n^{3/4}-\frac12n^{1/2}+\frac38n^{1/4})$、$\log Q_n\sim n\log n$，其逼近质量 $r^{(II)}(n)=\frac{4+o(1)}{n^{1/4}\log n}\to0$（Aptekarev 族为 $\frac{4+o(1)}{n^{1/2}\log n}\to0$），与固定正指数存在阶差 $\exp((d\cdot 3^d+\varepsilon+o(1))n\log n)\to\infty$，无法产生矛盾。指数周期写法 $I-J=r$（$I=\operatorname{Ein}(1),J=E_1(1)$）亦仅重述同一缺口。
 
 ---
 
@@ -271,7 +272,7 @@ $$
 | 路线 / 判定结构 | $\gamma$ | $1/2$ | $\sqrt2$ | $2^{1/3}$ | 辨别力结论 |
 |---|---|---|---|---|---|
 | `29A–29E` 调和有理逼近族 | 构造逼近 $A\gamma$，但 $D|T-A\gamma|\to\infty$ | 分母不变，线性误差排除 $T/A=1/2$ | 分母不变，线性误差 | 分母不变，线性误差 | 不变分母；无任何族达到 $D|T-A\tau|\to0$，不推出 $\gamma\notin\mathbb Q$ |
-| `29F` 混合 $E/\text{Э}$ 交点 $F_r(1)=r+\delta$ | 极小算子 3 阶，$F_\gamma$ 非 $E$-函数 | $d=1$，需 $3+\varepsilon$；$F_{1/2}(1)\approx1.306$ | $d=2$，需 $6+\varepsilon$；$F_{\sqrt2}(1)\approx-0.265$ | $d=3$，需 $9+\varepsilon$；$F_{2^{1/3}}(1)\approx4.8\times10^{-4}$ | 算子不退化；Gompertz 质量 $\to0$，三对照均不相交 |
+| `29F` 混合 $E/\text{Э}$ 交点 $F_r(1)=r+\delta$ | 极小算子 3 阶，$F_\gamma$ 非 $E$-函数 | $d=1$，需 $3+\varepsilon$（`30F` 收紧至 $2+\varepsilon$）；$F_{1/2}(1)\approx1.306$ | $d=2$，需 $18+\varepsilon$（`30F` 订正原 $6+\varepsilon$）；$F_{\sqrt2}(1)\approx-0.265$ | $d=3$，需 $81+\varepsilon$（`30F` 订正原 $9+\varepsilon$）；$F_{2^{1/3}}(1)\approx4.8\times10^{-4}$ | 算子不退化；Gompertz 质量 $\to0$，三对照均不相交 |
 | `29G` 高极点 $q$-差分 / ADE | $\{G(p^{2j}z)\}$ 代数无关；高极点盲视 | $G_{1/2}$ 高极点与留数完全相同 | $G_{\sqrt2}$ 完全相同 | $G_{2^{1/3}}$ 完全相同 | 高极点对 $\gamma\mapsto\alpha$ 完全盲视；仅 Hankel $\mathcal A_h\to\alpha$ 敏感但受制于高度 |
 | `29I-2` Beurling 公理体系 | $\kappa(\Lambda_0)=\gamma$ | $\exists t_1:\ \kappa(\Lambda_{t_1})=1/2$ | $\exists t_3:\ \kappa(\Lambda_{t_3})=\sqrt2$ | $\exists t_2:\ \kappa(\Lambda_{t_2})=2^{1/3}$ | 纯 Euler 乘积与简单极点公理完全无法排除三对照 |
 

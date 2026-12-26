@@ -1,0 +1,10 @@
+R29_ERRATA PASS: 29C.1 exact ratios 1/6, 1/12; 29F exponents d*3^d = [3, 18, 81]
+30A PASS: scaling invariant, T_h ratio_h6=0.999966, covolumes (5,25,125; dep 25), controls ok
+30B PASS: r=1 vals=[53, 37, 29] logH/X=4.3493 (~4); r=2 vals=[110, 76, 59, 49] logH/X=10.4695 (~10)
+30C PASS: Newton/Laguerre/tail dictionary, (t-1)^m, L_n^2, Rivoal/VW n=2 mismatch, top-band invariance
+30D PASS: 22-term symbolic WZ cert=0, s_n in n!*Z & r_n in Z unconditional, G2/G3p|D_{n+2}, HP rec & gcd=(2,2,11), GAP L counterexample
+30E PASS: MZ m=0 bridge & p=7 counterexample; Thm 30E-I (m=0,1,2) & Thm 30E-II pure-monomial Casorati & Vandermonde ok
+30F PASS: Lagrange/adjoint/B1 symbolic identities, 5-target Green integrals, Borel-Laguerre a_1..a_5=[1,0,2,4,20]
+30G PASS: G(p)=-1/2 (p=2,3,5,7 exact Binet), G(3^(2m+1))/pred at m=5,6 = [1.000702, 1.000199]
+30H PASS: 30H-1 dyadic Bertrand ok; 30H-2 M0,M1,M2 exact, Lemma 5 n=1..12, decay max_ratio=0.2232
+ALL CHECK30 ASSERTIONS PASSED

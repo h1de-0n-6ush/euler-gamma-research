@@ -43,10 +43,11 @@ X:=\min\!\left(\frac{N}{2},\ \frac{|A|\log M}{6H}N\right).
 $$
 1. For every prime $\ell\in(\sqrt M,X]$, setting $m_i=\lfloor(n_i-1)/\ell\rfloor$ gives $n_i/\ell-1\le m_i<n_i/\ell$ with $n_i/\ell\ge2$, hence $|H_{m_i}-(\log n_i-\log\ell+\gamma)|<2\ell/N$ and $|F(\ell)-A(\gamma-\log\ell)|\le 2\ell H/N<\frac13|A|\log M<|A|(\log\ell-\gamma)$. Thus the exact rational residue $F(\ell)=\sum_{i=1}^k a_i H_{m_i}$ is nonzero with $\operatorname{sgn}(F(\ell))=-\operatorname{sgn}(A)$.
 2. Fix any $\alpha\in(0,1/2)$ with $\alpha X>\sqrt M$ and set $J_\alpha:=\lfloor M/(\alpha X)\rfloor$. Every prime $\ell\in(\alpha X,X]$ satisfies $\ell>\sqrt M$ and $\ell>J_\alpha$, so $\gcd(\ell,\Lambda_{J_\alpha})=1$. Since $(m_1(\ell),\dots,m_k(\ell))$ jumps at most $kJ_\alpha$ times on $(\alpha X,X]$, the cleared nonzero integers $B_r=\Lambda_{J_\alpha}F(\ell)$ satisfy $\log|B_r|\le\psi(J_\alpha)+\log H+\log(1+\log J_\alpha)$, bounding the total logarithmic weight of exceptional primes $\ell\nmid q$ on $(\alpha X,X]$ by $(kJ_\alpha+1)(\psi(J_\alpha)+\log H+\log(1+\log J_\alpha))$.
-3. Along any family with $kM^2=o(X^3)$ and $kM\log H=o(X^2)$ (in particular, fixed $k$, $H/|A|=O(\log M)$, $M=o(N^{3/2})$, and explicit height control such as $\log H=o(\sqrt N)$), taking $M\to\infty$ and then $\alpha\to0^+$ yields by the prime number theorem
+3. Along any family with $kM^2=o(X^3)$ and $kM\log H=o(X^2)$, taking $M\to\infty$ and then $\alpha\to0^+$ yields by the prime number theorem the general effective-scale bound
 $$
-\log\operatorname{den}(T)\ge (1-o(1))X=\Omega(N).
+\log\operatorname{den}(T)\ge (1-o(1))X.
 $$
+When additionally $H/|A|=O(\log M)$ so that $X\asymp N$ (e.g., fixed $k$, $H/|A|=O(\log M)$, $M=o(N^{3/2})$, and $\log H=o(\sqrt N)$), this gives $\log\operatorname{den}(T)=\Omega(N)$ (Round 30 wording clarification: the direct bound holds in terms of $X$; $\Omega(N)$ requires retaining $H/|A|=O(\log M)$).
 *Indispensability of height control (`29H-2` integer-scaling counterexample) [OBSTRUCTION]:* $H/|A|=O(\log M)$ and $M=o(N^{3/2})$ alone do NOT imply $\log q=\Omega(N)$. Setting $T_0=6H_{r^5-1}-5H_{r^6-1}$, $d=\operatorname{den}(T_0)$, and $(a_1,a_2)=(6d,-5d)$ satisfies $k=2$, $A=d$, $H/|A|=11$, $M=N^{6/5}=o(N^{3/2})$, and $X=\Omega(N)$, yet $T=dT_0\in\mathbb Z$ gives $\log\operatorname{den}(T)=0$ (verified in [check29.py](../check29.py)). Thus explicit height control $kM\log H=o(X^2)$ is sharp and necessary. Under such control in genuine overlapping regimes $M\asymp N$, $\log q$ stays linear in $N$, blocking $q|T-A\gamma|\to0$.
 
 ---
@@ -125,7 +126,7 @@ $$
 \lim_{M\to\infty}\frac{\log\operatorname{den}\bigl(aR^{(p)}_{h,1}+cR^{(q)}_{k,1}\bigr)}{M}=\frac{1}{p}\qquad(3\le p<q),
 $$
 achieving $1/3$ for $(3,5)$ and smashing Round 28's $11/12$ and $2/3$ barriers.
-3. **Non-cancelling real error**: With $A>0$, $|a|E_p/(|c|E_q)\sim(p/q)^3\frac{q/(q-1)}{p/(p-1)}<1$, so $T-A\gamma>0$ has order $\Theta((\log M)^2/M^2)$ (and analogously for any fixed depths $d,e$), giving $\log(\operatorname{den}(T)|T-A\gamma|)=\frac Mp-2\log M+O(\log\log M)\to+\infty$ [OBSTRUCTION].
+3. **Non-cancelling real error**: With $A>0$ ($a<0<c$), Round 27's expansion $R^{(p)}_{h,1}-\gamma\sim\frac{p^3(1-p^{-2})b_p}{12M_p^2}=\frac{p(p^2-1)b_p}{12M_p^2}$ (Round 30 correction restoring the omitted $1-p^{-2}$ factor) and top cancellation $|a|\frac{p}{p-1}b_p=|c|\frac{q}{q-1}b_q$ give the exact ratio $|a|E_p/(|c|E_q)\sim\frac{(p-1)^2(p+1)}{(q-1)^2(q+1)}<1$, so $T-A\gamma\sim\frac{|a|b_p}{12M^2}\frac{p}{p-1}[(q-1)^2(q+1)-(p-1)^2(p+1)]>0$ has order $\Theta((\log M)^2/M^2)$ (and analogously for any fixed depths $d,e$). From the first-order denominator asymptotic $\log\operatorname{den}(T)=\frac Mp+o(M)$ alone, one directly obtains $\log(\operatorname{den}(T)|T-A\gamma|)=\frac Mp+o(M)\to+\infty$ (Round 30 clarification: sharper $-2\log M+O(\log\log M)$ remainder claims require a second-order denominator bound) [OBSTRUCTION].
 
 ### 3.2 Corrected 3-base cascade and multi-base tree barrier [PROVED THEOREM / OBSTRUCTION]
 
@@ -183,7 +184,7 @@ Let $F_r(z)=e^z\operatorname{Ein}(z)-r(e^z-1)$, $G_r(z)=r+e^zE_1(z)$, $L=zD^2+(1
    No reduction to Conjecture 2 alone works directly because the subtracted coefficient $F_r(1)-r$ is transcendental [OBSTRUCTION].
 
 **Theorem 29F.2 (Quantitative no-go between $E$-measures and Gompertz approximants) [PROVED THEOREM / OBSTRUCTION].**
-For $K=\mathbb Q(r),\ d=[K:\mathbb Q]$, Fischler–Rivoal (`arXiv:2301.01158`, Theorem 1) applied to the closed 3-component $E$-system $(1,e^z,F_r)$ certifies exponent $3d+\varepsilon$ ($3+\varepsilon,6+\varepsilon,9+\varepsilon$ on $1/2,\sqrt2,2^{1/3}$). Van Assche–Wolfs (2025, `arXiv:2404.09799v3`, Theorem 1.3) achieve $U_n=\exp(-4n^{3/4}-\frac12n^{1/2}+\frac38n^{1/4})$ with $\log Q_n\sim n\log n$, i.e., quality $4/(n^{1/4}\log n)\to0$ (Aptekarev: $4/(n^{1/2}\log n)\to0$), failing to cross by a factor $\exp((3d+\varepsilon+o(1))n\log n)\to\infty$.
+For $K=\mathbb Q(r),\ d=[K:\mathbb Q]$, Fischler–Rivoal (`arXiv:2301.01158`, Theorem 1, whose general-field exponent is $dN^d$; corrected in Round 30 `30F` from the draft's $3d+\varepsilon$) applied to the closed 3-component $E$-system $(1,e^z,F_r)$ certifies exponent $d\cdot 3^d+\varepsilon$ ($3+\varepsilon,18+\varepsilon,81+\varepsilon$ on $1/2,\sqrt2,2^{1/3}$; for rational $r$, Round 30 `30F` sharpens the single-value exponent to exact $2+\varepsilon$ via `arXiv:2312.12043`). Van Assche–Wolfs (2025, `arXiv:2404.09799v3`, Theorem 1.3) achieve $U_n=\exp(-4n^{3/4}-\frac12n^{1/2}+\frac38n^{1/4})$ with $\log Q_n\sim n\log n$, i.e., quality $4/(n^{1/4}\log n)\to0$ (Aptekarev: $4/(n^{1/2}\log n)\to0$), failing to cross by a factor $\exp((d\cdot 3^d+\varepsilon+o(1))n\log n)\to\infty$.
 
 ---
 
@@ -240,7 +241,7 @@ For $q$-Pochhammer $F(z)$, $|\operatorname{Res}(F;q^k)|\asymp q^{-k(k-3)/2}$ dec
 | Track / Mechanism | $\gamma$ | $1/2$ | $\sqrt2$ | $2^{1/3}$ | Discrimination Verdict |
 |---|---|---|---|---|---|
 | `29A–29E` harmonic approximants | Approximates $A\gamma$, but $D|T-A\gamma|\to\infty$ | Same denominators; linear error | Same denominators; linear error | Same denominators; linear error | Denominators target-independent; no family reaches $D|T-A\tau|\to0$ |
-| `29F` $F_r(1)=r+\delta$ | Minimal order 3; $F_\gamma$ non-$E$ | $d=1$, needs $3+\varepsilon$; $F_{1/2}(1)\approx1.306$ | $d=2$, needs $6+\varepsilon$; $F_{\sqrt2}(1)\approx-0.265$ | $d=3$, needs $9+\varepsilon$; $F_{2^{1/3}}(1)\approx4.8\times10^{-4}$ | No ODE degeneration; Gompertz quality $\to0$ fails all three |
+| `29F` $F_r(1)=r+\delta$ | Minimal order 3; $F_\gamma$ non-$E$ | $d=1$, needs $3+\varepsilon$ (`30F`: $2+\varepsilon$); $F_{1/2}(1)\approx1.306$ | $d=2$, needs $18+\varepsilon$ (`30F` fix from $6+\varepsilon$); $F_{\sqrt2}(1)\approx-0.265$ | $d=3$, needs $81+\varepsilon$ (`30F` fix from $9+\varepsilon$); $F_{2^{1/3}}(1)\approx4.8\times10^{-4}$ | No ODE degeneration; Gompertz quality $\to0$ fails all three |
 | `29G` higher-pole $q$-diff / ADE | $\{G(p^{2j}z)\}$ alg. indep.; higher poles blind | Identical higher poles/residues | Identical higher poles/residues | Identical higher poles/residues | Higher poles blind to shifts; Hankel $\mathcal A_h\to\alpha$ blocked by height |
 | `29I-2` Beurling axioms | $\kappa(\Lambda_0)=\gamma$ | $\exists t_1:\ \kappa(\Lambda_{t_1})=1/2$ | $\exists t_3:\ \kappa(\Lambda_{t_3})=\sqrt2$ | $\exists t_2:\ \kappa(\Lambda_{t_2})=2^{1/3}$ | Pure Euler-product + simple-pole axioms cannot exclude any control |
 
