@@ -1,0 +1,7 @@
+2 removed K=3 1 bits 27 scaled error 0.0219753711
+3 removed K=3 1 bits 98 scaled error -1.23720317
+4 removed K=3 5 bits 313 scaled error -1.79155647
+5 removed K=3 11 bits 951 scaled error -2.08934633
+6 removed K=3 29 bits 2856 scaled error -2.2769293
+7 removed K=3 68 bits 8684 scaled error -2.40645372
+Prime bands, limiting profiles and cleared residues OK

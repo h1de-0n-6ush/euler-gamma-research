@@ -25,11 +25,11 @@ python replay.py
 | `python replay.py irregular` | Round 18 $\operatorname{Sym}^d$ Dwork Smith invariants, pure-integer multi-prime counterexamples, Stokes identity, and Hermite–Padé | 2 |
 | `python replay.py connection` | Round 19 closed-form $p$-curvature, global $R=1/2$ all-primes non-holonomic counterexamples, and six blind-experiment quantitative certificates | 3 |
 | `python replay.py bridges` | Round 20 multi-discriminant CM identities, prime-power/non-Mahler/Gevrey-1/non-integral $q$-Padé, and non-split Kummer motives / $C_{\mathcal P}=\log 2$ counterexample | 3 |
-| `python replay.py lifting` | Rounds 21–27 relation lifting, branch growth, opposite windings, two-point BVP, Stirling factorial tower, pure-monomial Shidlovskii determinants, and clean-room checks | 6 |
+| `python replay.py lifting` | Rounds 21–28 relation lifting, branch growth, opposite windings, two-point BVP, Stirling factorial tower, pure-monomial Shidlovskii determinants, and clean-room checks and prime bands | 8 |
 
 ## Verification Details
 
-All 54 replay entries across Rounds 1 through 27 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
+All 55 replay entries across Rounds 1 through 28 pass (`run_checks.py` internally runs multiple subtests). In the `jets`, `rigidity`, `grid`, `barriers`, `confluent`, `irregular`, `connection`, `lifting`, and `bridges` groups (plus five scripts in `signed`), stdout is compared line-by-line against the corresponding saved `.txt` certificate. Different library versions may affect printed ball-interval endpoints; if a formatting difference occurs, verify interval inclusion and library versions.
 
 * **Round 12 (`signed`)**: [correct12.py](research/correct12.py) chooses integer rows before cross-checking against built-in $\gamma$; [translate12.py](research/translate12.py) checks target $1/2$; [support12.py](research/support12.py) verifies exact minimal common denominators by prime factorization; [farey12.py](research/farey12.py) and [independent12.py](research/independent12.py) generate and independently audit Farey rational bounds; [fixed12.py](research/fixed12.py) verifies two-log controls.
 * **Round 13 (`jets`)**: Five scripts compared line-by-line against saved `.txt` outputs, verifying finite-place inversion, simultaneous approximations for $\gamma$ and $1/2$, exact 2-adic optimality, and three-layer determinant arithmetic.
@@ -70,3 +70,5 @@ Round 26 adds [check26.py](research/check26.py) to `python replay.py lifting`, c
 Round 27 adds [check27.py](research/check27.py) to `python replay.py lifting` — [check27.txt](research/check27.txt)
 
 Round 27 also checks exact two-layer reductions at three primes, the extrapolation kernel through depth 9, and three Binet integrals against finite rational sums. The finite checks do not establish the asymptotics.
+
+Round 28 adds [check28.py](research/check28.py) → [check28.txt](research/check28.txt) in the lifting group. The 55 entries include exact cleared residue checks and finite real diagnostics. Asymptotics require the proofs.

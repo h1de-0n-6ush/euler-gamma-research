@@ -25,7 +25,7 @@ python replay.py
 | `python replay.py irregular` | 第十八轮 \(\operatorname{Sym}^d\) Dwork Smith 不变量、多素数纯整数反例、Stokes 恒等式与 Hermite–Padé | 2 |
 | `python replay.py connection` | 第十九轮闭式 \(p\)-曲率、全局 \(R=1/2\) 全素数非 holonomic 反例与盲测六项定量恒等式 | 3 |
 | `python replay.py bridges` | 第二十轮多类数 CM 恒等式、素数幂/非-Mahler/Gevrey-1/非整 \(q\)-Padé 与非分裂 Kummer 动机/\(C_{\mathcal P}=\log 2\) 反例 | 3 |
-| `python replay.py lifting` | 第 21 至 27 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii 行列式与干净室复核 | 6 |
+| `python replay.py lifting` | 第 21 至 28 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii 行列式与干净室复核与素数区间 | 8 |
 
 ## 如何核对结果
 
@@ -97,3 +97,5 @@ python replay.py
 第 27 轮新增 [check27.py](research/check27.py)，全仓共 54 项。运行 `python replay.py lifting` — [check27.txt](research/check27.txt)
 
 第 27 轮另核对三个素数上的两层分母约化、深度至 9 的有理核恒等式，并将三组 Binet 数值积分与有限有理和对照。渐近结论依赖正文证明。
+
+第 28 轮新增 [check28.py](research/check28.py) → [check28.txt](research/check28.txt)，归入 lifting 组。全仓共 55 项，包括清分母同余的精确检查及实端有限计算。渐近结论依赖正文证明。

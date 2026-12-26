@@ -13,7 +13,7 @@ GROUPS = {
     'tables': 'global10 small10 search10 algebraic10 floors10 kummer10',
     'bounds': 'table11 check11 sweep11 farey11',
     'connection': 'connection19 global19 blind19',
-    'lifting': 'lift21 lift22 check23 check24 check25 check26 check27',
+    'lifting': 'lift21 lift22 check23 check24 check25 check26 check27 check28',
     'bridges': 'cm20 mahler20 bridge20',
     'irregular': 'tensor18 gevrey18',
     'confluent': 'confluent17 sondow17',

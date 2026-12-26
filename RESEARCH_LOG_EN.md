@@ -162,3 +162,5 @@ The follow-up to [21B](research/en/gamma21.md) eliminates exceptional primes of 
 [Round 27](research/en/gamma27.md) compares a common unit product at infinity and at p, tests zeta interpolation and corrects the sign convention and the prime 3 exception. The local ratio loses the absolute logarithmic derivative. No proof of irrationality.
 
 The [Round 27 follow-up](research/en/gamma27.md) cancels both logarithms in adjacent unit sums. A positive Binet integral and a lower bound on the reduced denominator rule out direct clearing even at variable extrapolation depth.
+
+[Round 28](research/en/gamma28.md) proves $\log q_{h,d}\sim p^{h+d}$ for fixed odd prime bases and arbitrary depth. At base 3 the optimal leading denominator ratio for two adjacent depth-one approximants with subexponential weights and nonzero top and target coefficients is $11/12$. The explicit combination removes all primes in $(M/4,M/3)$, but any fixed fractional saving in this class forces the cleared error to grow. Irrationality remains open.

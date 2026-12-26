@@ -9,6 +9,7 @@
 ## 从这里开始
 
 * [研究协作规则（37 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [第 28 轮](research/gamma28.md) 对固定奇素数底和任意变深度证明 $\log q_{h,d}\sim p^{h+d}$。底数 3 的相邻两个一阶逼近在次指数权重、最高层与目标系数均非零时，对数分母最优主项为 $11M/12$。
 * [第 27 轮](research/gamma27.md) 比较同一单位乘积的实端与有限处极限，检验 ζ 插值的约束力，订正素数 3 的例外并区分符号约定。
 * [第 26 轮](research/gamma26.md)（[English](research/en/gamma26.md)）拦截原稿逆向整除漏洞并证得对 Euler 尾项的**无条件永非混合定理**与 Fischler–Rivoal 猜想 2 $\equiv$ 缺失引理 X 精确 Borel 字典（配精确 3/2/4/5 阶算子），将 25C 深化为任意阶无符号 Stirling 阶乘塔 $(G_0,\dots,G_m)$ 的 Kolchin–Ostrowski 代数无关、自包含定量 $p$-进非消失、**零根纯单项式 Shidlovskii 行列式**及多项式级有效 BCY 常数 $n_0\le 2dM+4M^2$（同时证明 $e\Gamma(-u,1)$ 与 Morita $\Gamma_p$ 桥接障碍），完成第 20–25 轮六大支柱综合审计，并由 4 组零历史干净室证出 digamma Borel 零模盲视、抽象差分域刚性及 Morita $\gamma_5\equiv20\pmod{25}$ 的 CRT 阴影障碍。
 * [第 25 轮](research/gamma25.md)（[English](research/en/gamma25.md)）修复第 24 轮两处公式勘误并确认主定理无损，建立广义双点对数边值分类与绕行支指数爆发，给出 $(F_1,F_2)$ 代数无关的纯代数自包含证明及 $(U_p(1),V_p(1))$ 定量 $p$-进非消失下界（$S_p(B_r)\ne a$ 密度 $\ge1/3$），以 $t=0$ 交点重证 Fischler–Rivoal 定理 2（$\mathbf E\cap\mathbf D=\overline{\mathbb Q}\Rightarrow\gamma\notin\overline{\mathbb Q}$）并证出混合 Padé 双尺度鞍点分离障碍。
@@ -16,7 +17,7 @@
 * [第 23 轮](research/gamma23.md) 从 2004 年的辅助线性形式引理推出定量下界，给出反向提升的有限分支判据。
 * [第 22 轮](research/gamma22.md) 证明从有限处到实端的多项式关系提升，以及多点 Euler 阶乘级数的加权非消失。反向仍开放。
 * [第 21 轮](research/gamma21.md) 将全素数缺陷消失化为带初值的有理微分系统，证明加权留数全零的有理核满足 X。混合编码仍缺实端提升。
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 27 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 28 轮的问题、方法、反例和改换方向的依据。
 * [第二十轮总览](research/gamma20.md) 与 [二十轮研究路线淘汰会议](research/triage20.md) 证明整系数 holonomic \(G\)-函数**零–无穷二分定理**（\(C_{\mathcal P}(B)\in\{0,\infty\}\)）及非 holonomic \(C_{\mathcal P}=\log 2\) 反例，彻底查明 CM 恒等式与 \(q\)-Gamma 线性 Mahler / Baker–Richardson / 非整 \(q\)-Padé 的算术障碍，并给出全 20 轮三组路线淘汰与第 21 轮主攻引理。
 * [第十九轮总览](research/gamma19.md) 聚焦中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 的跨地方高度比较、全局正收敛半径整系数 \(G\)-函数与全素数非 holonomic 反例，以及严格零历史隔离的 10 路线盲测实验。
 * [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。
