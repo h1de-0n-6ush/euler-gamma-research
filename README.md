@@ -9,6 +9,7 @@
 ## 从这里开始
 
 * [研究协作规则（37 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [第 29 轮](research/gamma29.md)（[English](research/en/gamma29.md)）推进非几何重叠尺度、素数区间消元、多底数级联、整数格同余、特定混合交点 $F_r(1)=r+\delta$ 与非线性全局刚性：构造次线性 $\log q=o(M)$ 族并证出带高度控制的有效尺度下界 $\Omega(N)$，无条件证得 $C_3^{(3)}=163/180$ 与全维下界 $C_k^{(3)}>0.900066$（含双胞胎碰撞反例），证得双底数精准限值 $1/p$、修正三底数上界 $1/\min(q,p^2,pr)$ 及级联 $\inf\limsup=0$，给出 $E$-测度与 Van Assche–Wolfs 逼近不相交及三性质共存反例，通过 Bernoulli–Dirichlet 因子分解证得 $\{G(p^{2j}z)\}_{j\in\mathbb Z}$ 在 $\mathbb C(z)$ 上代数无关（配 $e^{e^z}/\sin z$ 双指数留数 ADE 反例），并在零历史干净室中证出 Beurling 公理盲视障碍与定号地板，同时按 `29H` 三模型对抗审查修补 [26B.1](research/gamma26.md) 估值底数笔误。
 * [第 28 轮](research/gamma28.md) 对固定奇素数底和任意变深度证明 $\log q_{h,d}\sim p^{h+d}$。底数 3 的相邻两个一阶逼近在次指数权重、最高层与目标系数均非零时，对数分母最优主项为 $11M/12$。
 * [第 27 轮](research/gamma27.md) 比较同一单位乘积的实端与有限处极限，检验 ζ 插值的约束力，订正素数 3 的例外并区分符号约定。
 * [第 26 轮](research/gamma26.md)（[English](research/en/gamma26.md)）拦截原稿逆向整除漏洞并证得对 Euler 尾项的**无条件永非混合定理**与 Fischler–Rivoal 猜想 2 $\equiv$ 缺失引理 X 精确 Borel 字典（配精确 3/2/4/5 阶算子），将 25C 深化为任意阶无符号 Stirling 阶乘塔 $(G_0,\dots,G_m)$ 的 Kolchin–Ostrowski 代数无关、自包含定量 $p$-进非消失、**零根纯单项式 Shidlovskii 行列式**及多项式级有效 BCY 常数 $n_0\le 2dM+4M^2$（同时证明 $e\Gamma(-u,1)$ 与 Morita $\Gamma_p$ 桥接障碍），完成第 20–25 轮六大支柱综合审计，并由 4 组零历史干净室证出 digamma Borel 零模盲视、抽象差分域刚性及 Morita $\gamma_5\equiv20\pmod{25}$ 的 CRT 阴影障碍。
@@ -17,7 +18,7 @@
 * [第 23 轮](research/gamma23.md) 从 2004 年的辅助线性形式引理推出定量下界，给出反向提升的有限分支判据。
 * [第 22 轮](research/gamma22.md) 证明从有限处到实端的多项式关系提升，以及多点 Euler 阶乘级数的加权非消失。反向仍开放。
 * [第 21 轮](research/gamma21.md) 将全素数缺陷消失化为带初值的有理微分系统，证明加权留数全零的有理核满足 X。混合编码仍缺实端提升。
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 28 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 29 轮的问题、方法、反例和改换方向的依据。
 * [第二十轮总览](research/gamma20.md) 与 [二十轮研究路线淘汰会议](research/triage20.md) 证明整系数 holonomic \(G\)-函数**零–无穷二分定理**（\(C_{\mathcal P}(B)\in\{0,\infty\}\)）及非 holonomic \(C_{\mathcal P}=\log 2\) 反例，彻底查明 CM 恒等式与 \(q\)-Gamma 线性 Mahler / Baker–Richardson / 非整 \(q\)-Padé 的算术障碍，并给出全 20 轮三组路线淘汰与第 21 轮主攻引理。
 * [第十九轮总览](research/gamma19.md) 聚焦中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 的跨地方高度比较、全局正收敛半径整系数 \(G\)-函数与全素数非 holonomic 反例，以及严格零历史隔离的 10 路线盲测实验。
 * [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。

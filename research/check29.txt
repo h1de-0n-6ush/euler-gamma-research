@@ -1,0 +1,9 @@
+29A OK: smooth_ratio=0.2688 pell_ratio=0.01272 T_sq & scaling counterexample exact
+29B OK: C3=163/180 certified, all_k_lb=0.900066571, twins(26/27,80/81,161/162) exact
+29C OK: aligned multi-base, Phi_r>Phi_{r+1} base, and corrected 3-base (3,7,5)/(3,11,5) exact
+29D OK: SNF/CRT worked cases, M-1 boundary & 19-prime 2D Gauss lattice (0/19 survivors)
+29E OK: T=8/3, 3T=8 integral, K(u)>0, mu_1=0, D(T-Ax)=8-27x exact
+29F OK: order-3 A_r=(h_r D-r)L exact & F_r(1)-(r+delta)=e(gamma-r) to 45 digits
+29G OK: Dirichlet factorization, ADE for exp(exp(z))/sin(z), Hankel A_h exact
+29I-2 OK: Bernstein P5 (>79/140), floor L10*err>1/2, Beurling IVT controls exact
+ALL ROUND 29 FINITE CHECKS PASSED
