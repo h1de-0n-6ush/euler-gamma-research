@@ -39,8 +39,10 @@ High-capability closed-source models in principle serve as research leaders resp
 
 The leader model need not execute every derivation itself; its primary value lies in mathematical judgment and orchestration.
 
-**Article 6. Executor-Model System**
-Prefer cost-effective models such as DeepSeek for large-scale research execution, including:
+**Article 6. Executor-Model System & Exclusive Open Math OS Subagent Rule (No Closed-Source Subagents)**
+**Closed-source models are strictly prohibited as subagents; all subagent execution must use Open Math OS exclusively.** Outside the single top-level leader session, all parallel exploration, large-scale derivations, computational experiments, counterexample construction, literature analysis, verification, and independent adversarial audits **must be executed exclusively on the Open Math OS platform**. Never invoke any closed-source model (e.g., GPT/Codex, Claude, Gemini) as a subagent, delegated child, or reviewer; if Open Math OS hits a VM or concurrency limit, resolve it on Open Math OS or report the block to the user rather than falling back to closed-source subagents.
+
+Within Open Math OS, prefer cost-effective models such as DeepSeek for large-scale research execution, including:
 * Theoretical derivations;
 * Parallel exploration;
 * Computational experiments;
@@ -49,7 +51,7 @@ Prefer cost-effective models such as DeepSeek for large-scale research execution
 * Programmatic verification;
 * Extensions of established theories.
 
-Other models participate flexibly according to actual capability, task characteristics, cost, and track record.
+Other Open Math OS models participate flexibly according to actual capability, task characteristics, cost, and track record.
 
 **Article 7. Role of Open Math OS**
 Open Math OS is a comprehensive mathematical research platform—not merely a review tool. Its responsibilities include, without limitation:
