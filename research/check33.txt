@@ -1,0 +1,10 @@
+Track 33A bridge, finite sum (A), digit law (B) & (3,4) counterexample OK
+Track 33D (n!)^2 | g_{n,m}, R_n === C(n+1,2) mod 2 & exact p=2,3,p|(n+1) laws OK
+33B n= 4 N= 2: log|E_n|= -4.32, log|Z_hyp/g|=15.14, log_div= 0.69, NET=+14.45
+33B n= 8 N= 4: log|E_n|= -9.87, log|Z_hyp/g|=41.30, log_div= 4.97, NET=+36.33
+33B n=12 N= 6: log|E_n|=-13.41, log|Z_hyp/g|=74.74, log_div=10.86, NET=+63.88
+Track 33B elimination, determinant nonvanishing, ledger & 4-target controls OK
+Track 33C m=0..4 all-order GF mirror, Double-Delta & Triple-Delta == 30E-I(m=1) OK
+Track 33D Smith invariant check (n<=10) & unbalanced 32A (u+v=12) prim_L > 1e20 OK
+Track 33E derangement-Newton, Borel sum (=gamma) & 3-control divergence OK
+ALL ROUND 33 CHECKS PASSED
