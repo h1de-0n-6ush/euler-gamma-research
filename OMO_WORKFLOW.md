@@ -32,3 +32,12 @@ python scripts/omo_round.py auto 36 --rounds 2 --workers 3 --timeout 14400
 - 同轮任务单冻结。每轨写前检查点防止在断网、崩溃后重复派发。UNKNOWN_SEND、UNCONFIRMED、AMBIGUOUS、MISSING 需要核对平台记录，原命令重启只会重新查找，不会自动重发。仅确认失败后用新轮标签续研。错误事件、空答复、INTERRUPTED 均不算成功。自动模式在未决、远端失败或检查失败时暂停。
 - 审查只先读 state/board.md 和 results/round_N_summary.md。每轨列出状态、校验、短摘录或错误、本机最终答复路径。未下载推理过程。摘录优先使用结论、条件、缺口行，旧答复回退为首尾片段。只对关键争议局部取证。审定后由主控更新黑板。
 - results/ 和后续任务单默认被 Git 忽略。请勿强制提交。离线测试运行 python scripts/test_omo_round.py。
+
+## 自动回收 VM 槽位
+
+首次运行前执行 `python -m pip install --user websocket-client==1.9.2`。运行时接口随 Open Math OS 客户端版本变化。连接失败时保留结果，并在摘要的 VM 行显示错误类别。凭据和平台标识仅在内存中使用。
+
+- start、run 和 auto 在单轨正式结束、正文和校验状态落盘后处理该轨。启动续跑和本轮结束时补查。attach 任务保持只读。仅在同名会话唯一、模型匹配、两次队列读取均为空、实时历史尾部仍为同一序号的 turn_complete 时调用 sessions.stop。它保留聊天记录。请勿在托管会话中追加新消息，平台的检查和停止是分开的操作。
+- released 和 inactive 表示确认已释放。pending 表示已请求停止，仍需复核。held 表示条件不满足。retry 和 offline 表示连接或运行时问题。回收结果独立写入 results/round_N/轨道名.slot。未完成、中断、失败、正文缺失的任务不自动停止。验算 FAIL 仍保留供审查。
+- 旧版本监听进程在运行时，可以从系统终端运行 `python scripts/omo_round.py handover 36`。它等旧进程释放锁，接管已派发任务并回收，不重发。仅补查已完成轨道使用 `python scripts/omo_round.py cleanup 36`。两者均核对任务单指纹。
+- 收到 HTTP 429 时暂停新提交。START_BLOCKED 和 DEFERRED 分别表示发起请求受阻和未提交。已入队的消息不能重新提交。SUBMITTED 仅代表请求已接受。

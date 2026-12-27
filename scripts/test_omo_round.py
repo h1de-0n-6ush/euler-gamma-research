@@ -49,6 +49,75 @@ class Protocol(unittest.TestCase):
         self.assertLess(len(summary),800)
         self.assertIn("DONE",summary)
 
+    def test_capacity_gate(self):
+        from urllib.error import HTTPError
+        from io import BytesIO
+        def full(op, **kw):
+            if op=="chat_say":
+                self.calls.append(op)
+                raise HTTPError("",429,"",{},BytesIO(b"32 explorations run in this VM private"))
+            return self.api(op, **kw)
+        self.plan["jobs"].append(dict(self.plan["jobs"][0],track="B"))
+        self.assertFalse(r.run_round(35,self.plan,3,2,lambda:full))
+        summary=r.read(self.root/"results/round_35_summary.md")
+        self.assertIn("capacity exhausted",summary)
+        self.assertIn("DEFERRED",summary)
+        self.assertNotIn("private",summary)
+        self.assertEqual(self.calls.count("chat_say"),1)
+        self.events=[dict(seq=1,kind="message_sent_now")]
+        self.assertFalse(r.run_round(35,self.plan,3,2,lambda:full))
+        self.assertEqual(self.calls.count("chat_say"),2)
+        self.assertEqual(self.calls.count("chat_create"),2)
+        self.assertNotIn("ACTIVE",r.read(self.root/"results/round_35_summary.md"))
+
+    def test_release_guards(self):
+        from omo_slots import release
+        for mode, expected in [("idle","released"),("queued","held-queue"),
+                               ("changed","held-history"),("inactive","inactive"),
+                               ("raced","held-queue"),("delay","pending"),
+                               ("wrong-model","error")]:
+            with self.subTest(mode=mode):
+                calls=[]
+                def rpc(op, **kw):
+                    calls.append(op)
+                    if op=="sessions.list":
+                        live=mode!="inactive" and ("sessions.stop" not in calls or mode=="delay")
+                        return dict(sessions=[dict(project="p",name="s",live=live,
+                                          model="other" if mode=="wrong-model" else "m")])
+                    if op=="conversation.queue":
+                        queued=mode=="queued" or (mode=="raced" and calls.count(op)==2)
+                        return dict(messages=[{}] if queued else [])
+                    if op=="conversation.history":
+                        return dict(has_more=False,records=[dict(seq=7,
+                            kind="user" if mode=="changed" else "turn_complete")])
+                    self.assertEqual(op,"sessions.stop")
+                if expected=="error":
+                    with self.assertRaises(ValueError):
+                        release(rpc,"p","s",7,"m")
+                else:
+                    self.assertEqual(release(rpc,"p","s",7,"m"),expected)
+                self.assertEqual(calls.count("sessions.stop"),int(mode in ("idle","delay")))
+
+    def test_archive_before_release(self):
+        from unittest.mock import Mock
+        api=Mock()
+        folder=self.root/"results/round_35"
+        rows={"Round 35A":{"fixture"}}
+        def sweep():
+            r.sweep(35,self.plan["jobs"],folder,api,rows)
+        state=dict(state="DONE",seq=6,attempted=True)
+        r.write(folder/"A.json",json.dumps(state))
+        sweep()
+        api.release.assert_not_called()
+        r.write(folder/"A.md","answer")
+        api.release.side_effect=[ConnectionError("private"),"released"]
+        sweep()
+        self.assertEqual(r.read(folder/"A.slot"),"retry-ConnectionError")
+        sweep()
+        sweep()
+        self.assertEqual(api.release.call_count,2)
+        self.assertEqual(json.loads(r.read(folder/"A.json")),state)
+
     def test_empty_completion(self):
         self.assertEqual(r.status([dict(kind="turn_complete")])[0],"FAILED")
         self.assertEqual(r.status([dict(kind="error",text="deadline"),dict(kind="turn_complete")])[0],"FAILED")
