@@ -1,0 +1,6 @@
+Aptekarev wedge, local states and content OK
+Euler content, primitive transfer and gap divisibility OK
+Periodic Euler values and varying lattice rows OK
+Analytic interpolation values, modified kernel and mixed divisor OK
+All sampled nonconsecutive wedge triples and Euler isolation OK
+Primitive cross multipliers OK

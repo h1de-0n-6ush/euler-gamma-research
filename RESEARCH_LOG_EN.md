@@ -186,3 +186,9 @@ The [Round 27 follow-up](research/en/gamma27.md) cancels both logarithms in adja
 * [Round 34](research/en/gamma34.md) ([中文](research/gamma34.md)) bounds projected gcd growth, computes the adjacent Euler gcd and proves exponential growth from below of the primitive reciprocal Gamma remainder on a density-one set.
 
 Uniform extraction across six integers leaves positive net height under the rationality hypothesis. The contour reproduces a known approximation. The modular zero count and real recurrence exclude success on a density-one set even after primitive reduction. Single-row gains and sparse indices remain open. No irrationality proof.
+
+## Round 35 · Asymmetric cancellation and critical saturation
+
+* [Round 35](research/en/gamma35.md) ([中文](research/gamma35.md)) proves effective mean bounds for Euler and Aptekarev content, prime-power spacing for asymmetric choices, a modified interpolation estimate and isolation of a possible Euler index.
+
+The common exponent is two on a density-one set. Extra factorial-scale content would need sparse concentration or primes outside the sublinear range. The modified reciprocal Gamma projection requires a transition near N of order n^(4/3) outside its real exceptional set. At most one Euler index per fixed projection escapes the spacing bound. No irrationality proof.

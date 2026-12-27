@@ -25,7 +25,7 @@ python replay.py
 | `python replay.py irregular` | 第十八轮 \(\operatorname{Sym}^d\) Dwork Smith 不变量、多素数纯整数反例、Stokes 恒等式与 Hermite–Padé | 2 |
 | `python replay.py connection` | 第十九轮闭式 \(p\)-曲率、全局 \(R=1/2\) 全素数非 holonomic 反例与盲测六项定量恒等式 | 3 |
 | `python replay.py bridges` | 第二十轮多类数 CM 恒等式、素数幂/非-Mahler/Gevrey-1/非整 \(q\)-Padé 与非分裂 Kummer 动机/\(C_{\mathcal P}=\log 2\) 反例 | 3 |
-| `python replay.py lifting` | 第 21 至 34 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii/Casorati 行列式、素数区间、重叠尺度、散度证书、跨地方乘积公式与关系秩、双点联合 Padé、全素数基底数位同余及递推混合跨地方传递 | 14 |
+| `python replay.py lifting` | 第 21 至 35 轮关系提升、分支增长、相反绕行、双点 BVP、Stirling 阶乘塔、纯单项式 Shidlovskii/Casorati 行列式、素数区间、重叠尺度、散度证书、跨地方乘积公式与关系秩、双点联合 Padé、全素数基底数位同余及递推混合跨地方传递 | 15 |
 
 ## 如何核对结果
 
@@ -111,3 +111,5 @@ python replay.py
 第 33 轮新增 [check33.py](research/check33.py) → [check33.txt](research/check33.txt)，归入 `lifting` 组。全仓共 **60** 项，涵盖 33A 有限整数和/全素数 $(n!)^2\mathbb Z_p$ 桥接/归一化数位律与 $(3,4)$ 反例、33D 全指标对 $(n!)^2\mid g_{n,m}$/周期 4 奇偶律 $R_n\equiv\binom{n+1}{2}\pmod 2$/精确素数律/Smith 不变量与非平衡 32A 本原检验、33B 消去恒等式/$3\times 3$ 行列式三连非零/Casorati–积分精确恒等式/二维正积分/账本与 $(4,0,2)$ 剩余整除反例及四目标对照、33C 全阶 $m=0..4$ 生成函数镜像/Double-$\Delta$/Triple-$\Delta=(-1)^{N(m+1)}$30E-I 核验，以及 33E 错排–Newton 与 55 位 Borel 求和。渐近结论依赖正文证明。
 
 第 34 轮新增 [check34.py](research/check34.py) → [check34.txt](research/check34.txt)，归入 lifting 组。全仓 61 项通过。有限复算覆盖投影子式、相邻公因子、六数整除、留数、递推、可去极点与素数区间。
+
+第 35 轮新增 [check35.py](research/check35.py) → [check35.txt](research/check35.txt)，归入 lifting 组。全仓 62 项，新增有限检查覆盖外积递推、局部内容、间距、非对称转移、新核和联合除子。

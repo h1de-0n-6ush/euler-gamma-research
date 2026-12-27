@@ -8,7 +8,8 @@
 
 ## 从这里开始
 
-* [研究协作规则（37 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工（**禁止使用闭源模型作为子代理，只能使用 Open Math OS**）、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [研究协作规则（38 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工（**禁止使用闭源模型作为子代理，只能使用 Open Math OS**）、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [第 35 轮](research/gamma35.md)（[English](research/en/gamma35.md)）证明 Euler 内容与 Aptekarev 公共因子的有效均值界、非对称素数幂间距、改核插值例外集界及 Euler 指标隔离定理。
 * [第 34 轮](research/gamma34.md)（[English](research/en/gamma34.md)）证明投影公因子临界上界、相邻 Euler 行公因子公式和倒 Gamma 插值本原余项的密度一指数下界。
 * [第 33 轮](research/gamma33.md)（[English](research/en/gamma33.md)）转向递推混合线性形式与跨地方算术传递（全程严格仅用 Open Math OS 异构模型，无闭源子代理）：以双路初等证明证出全素数 Aptekarev–Euler 阶乘平方桥接 $q_nU_p-s_n\in(n!)^2\mathbb Z_p$ 及纯有限整数式 $s_n=\sum\binom nk^2(n+k)!T_{n-k}$，建立自包含二维正积分与归一化 $p$-进数位律（$p=3$ 精确 $v_3=2v_3(n!)$，配 $(3,4)$ 反例，`33A`）；证出消去 $e$ 恒等式、全局整数 $Z_{ij,N}$ 三连非零定理、由 Casorati–积分恒等式推出的三类相邻子式无条件精确渐近（$D_{n,n+1}\sim\frac{4}{\pi e^{3/4}}16^n(n!)^4$）、同号无抵消、三层高度–整除障碍账本（保证 33A+33D 除子最优 $N\approx n/2$ 处净余量 $+\frac32 n\log n+O(n)$）、$(4,0,2)$ 剩余整除反例与一般融合门槛 $\mu>2-\alpha$（`33B`）；证出全阶 Stirling 塔参数镜像与生成函数精确消去族 $L_n^{(m)}$（分母整除 $L_n^{\max(m-1,0)}$，$m=0,1$ 纯整数），并证明 $(m+2)$ 重 $\Delta^N$ 作用 $\mathscr A[r_0,\dots,r_{m+1}]$ 与 [30E-I](research/gamma30.md) 精确统一（含 $(-1)^{N(m+1)}$ 符号与纯整数 Double-$\Delta$，`33C`）；证出全指标对 $(n!)^2\mid g_{n,m}$、$3\mid n+1\Rightarrow 3(n!)^2\mid g$、周期 4 奇偶律 $R_n\equiv\binom{n+1}{2}\pmod 2$（一切偶 $n\ge 4$ 有 $2(n!)^2\mid g$，$n=0,2$ 为唯一偶数例外）及 Smith 规范型 Casorati 界与非平衡 32A 诊断（`33D`）；零历史干净室完成错排–Newton 级数精确 Borel 和与周期歧义反例（`33E`），并经 Open Math OS 多模型独立对抗审查闭环（`33R`）。
 * [第 32 轮](research/gamma32.md)（[English](research/en/gamma32.md)）完成平衡双点联合 Hermite–Padé 构造的显式反对称 Lagrange 归约、上升阶乘正积分全阶定号引理（对全部 $v\ge 1$ 有 $(-1)^v R_{\infty,n}(1)>0$）、$(v!)^2$ 局部 $p$-进整除与实端发散障碍（`32A`，含 $r=19/12$ 变号反例修正）；建立 Stirling 塔任意秩 $c$ 整矩阵的无损有限精度秩不等式、Smith 规范型饱和精化与由 31D 辅助阵任意 $c$ 行构成的可达族（`32B`）；证出 $2e^2(F_r(2)-G_r(2))-(F_r(4)-G_r(4))=e^4(\gamma-r)$ 的逐点 $p$-进收敛域不交性（`32C`）；将 31V 本原分母障碍推广至超线性阶 $1\le\beta<4/3$ 及**无原像重数限制**的 $N(n)=o(n/\log n)$（`32D`）；并对 Aptekarev 序列证出**全素数 $p\ge 2$、全指标 $n\ge p$** 普适基底数位同余律 $p^a P_n\equiv 3H_k Q_{d_0}\pmod p$ 与精确充要判据 $v_p(g_n)=v_p(n!)-a\iff 3H_k Q_{d_0}\not\equiv 0\pmod p$（含全部 $n\ge 2$ 无例外二进精确公式，`32E`），经多模型跨平台独立对抗审查闭环（`32R`）。
@@ -23,7 +24,7 @@
 * [第 23 轮](research/gamma23.md) 从 2004 年的辅助线性形式引理推出定量下界，给出反向提升的有限分支判据。
 * [第 22 轮](research/gamma22.md) 证明从有限处到实端的多项式关系提升，以及多点 Euler 阶乘级数的加权非消失。反向仍开放。
 * [第 21 轮](research/gamma21.md) 将全素数缺陷消失化为带初值的有理微分系统，证明加权留数全零的有理核满足 X。混合编码仍缺实端提升。
-* [研究过程](RESEARCH_LOG.md) 记录第 1 至 34 轮的问题、方法、反例和改换方向的依据。
+* [研究过程](RESEARCH_LOG.md) 记录第 1 至 35 轮的问题、方法、反例和改换方向的依据。
 * [第二十轮总览](research/gamma20.md) 与 [二十轮研究路线淘汰会议](research/triage20.md) 证明整系数 holonomic \(G\)-函数**零–无穷二分定理**（\(C_{\mathcal P}(B)\in\{0,\infty\}\)）及非 holonomic \(C_{\mathcal P}=\log 2\) 反例，彻底查明 CM 恒等式与 \(q\)-Gamma 线性 Mahler / Baker–Richardson / 非整 \(q\)-Padé 的算术障碍，并给出全 20 轮三组路线淘汰与第 21 轮主攻引理。
 * [第十九轮总览](research/gamma19.md) 聚焦中心连接矩阵 \(C_{0\to\infty}(\gamma)\) 的跨地方高度比较、全局正收敛半径整系数 \(G\)-函数与全素数非 holonomic 反例，以及严格零历史隔离的 10 路线盲测实验。
 * [第十八轮总览](research/gamma18.md) 给出高次对称幂 Dwork Frobenius 轨道与精确 Smith 公式、纯整数多素数 Gevrey-1 反例、Stokes 中心化子盲视性与 $(\gamma,\delta)$ 无条件联立逼近测度。
