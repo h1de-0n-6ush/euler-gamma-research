@@ -2,6 +2,8 @@
 
 # Reproducing Guide
 
+[Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Run `python research/check38.py` (Python 3.11+, standard library). 288 mixed and 432 single-column tests, 15 content checks. Finite evidence only.
+
 Archived checks were verified on Windows with CPython 3.14.4, SymPy 1.14.0, mpmath 1.3.0, and python-flint 0.9.0. Create a fresh virtual environment on a Python version with prebuilt `python-flint` wheels. Once dependencies are installed, verification requires **no network access, platform account, or API key**.
 
 ```sh

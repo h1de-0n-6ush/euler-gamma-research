@@ -31,7 +31,7 @@ def deliver(number, event, thread):
     if number==38:
         message=(f"[OMO local callback 38 {event}] Run python scripts/omo_wake.py ack 38 {event} in euler-gamma-research. "
                  "Read board and summaries first. explore means first wave ended, continue M1-M6 and arrange targeted heterogeneous Open Math OS review. "
-                 "Review means 38R only, 38U is already queued, never duplicate. For blocked or audit_hold diagnose once, no uncertain resends. After final38 read 38R and 38U summaries, verify and publish bilingual Round 38. Reply in Chinese.")
+                 "Review means 38R only, 38U is already queued, never duplicate. For blocked or audit_hold diagnose once, no uncertain resends. finalZ means read 38Z summary and finalize bilingual reports and push. After final38 read 38R and 38U summaries, verify and publish bilingual Round 38. Reply in Chinese.")
     if number==37:
         message = (f"[OMO local callback 37 {event}] Run python scripts/omo_wake.py ack 37 {event} in euler-gamma-research. "
                    "Read state/board.md and short summaries only first. Follow rule 38. "
@@ -99,7 +99,7 @@ if __name__=="__main__":
     p.add_argument("value")
     a=p.parse_args()
     if a.mode=="ack":
-        if a.value not in ("review","test","blocked","supplement","core","explore","fusion_hold","audit_hold","stage_error","final37","final38"):
+        if a.value not in ("review","test","blocked","supplement","core","explore","fusion_hold","audit_hold","finalZ","stage_error","final37","final38"):
             p.error("Unknown event")
         path=OUT/f"wake_{a.number}_{a.value}"
         (path/"ack").touch()

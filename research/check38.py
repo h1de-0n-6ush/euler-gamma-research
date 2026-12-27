@@ -195,7 +195,40 @@ def integer_boundary(m):
     return j,N
 
 
+def audit_z():
+    from math import isqrt
+    from decimal import Decimal as Dec, localcontext
+    with localcontext() as ctx:
+        ctx.prec=45
+        a=(Dec(32)/27).ln()
+        b=Dec(4).ln()-1
+        c=Dec("1.5").ln()
+        f=Dec(12).ln()
+        k=Dec("1.5")*b-a
+        v=a*f-a*b-c*(k+a)
+        w=-a*f*f-a*a/3
+        omega=w+a*f*b-c*(v-a*f)-(k*k-a*a)/3
+        assert abs(v+a*c-Dec("0.1904970104"))<Dec("1e-10")
+        print("kappa, nu, omega",k,v,omega)
+    for m in (8,16,32):
+        V=[primitive(v)[0] for v in shifted_rows(m)]
+        (a,b,c),(x,y,z),_=V
+        delta,R,Z=a*z-x*c,b*x-y*a,b*z-y*c
+        for N in (int(1.5*m+m/log(m)),2*m,3*m,isqrt(m**3),m*m):
+            D,U=euler(N)
+            d,u=D//gcd(D,U),U//gcd(D,U)
+            h=gcd(d,R)
+            w0=gcd(d*c+u*a,d*z+u*x)
+            G=gcd(d*delta,d*Z+u*R)
+            assert G==h*gcd(delta,(d*Z+u*R)//h)
+            assert G%lcm(w0,h)==0 and h*w0*det3(*V)%G==0
+            q=d*delta//G
+            assert q==eliminate(V[0],V[1],N)[0]
+            print("m N log(d) log(G) log(q)",m,N,*[round(log(i),3) for i in (d,G,q)])
+
+
 if __name__=="__main__":
+    audit_z()
     for m in (100,1000,10000):
         print("m, j, Nstar",m,*integer_boundary(m))
     check_mixed_bound()

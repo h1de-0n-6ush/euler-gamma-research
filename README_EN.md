@@ -2,11 +2,13 @@
 
 # euler-gamma-research
 
+[Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Shifted moments improve primitive three-constant forms. A mixed determinant excludes synchronized Euler elimination. Irrationality remains open.
+
 Research notes, verification scripts, and finite computational certificates toward the irrationality and transcendence of the Euler–Mascheroni constant $\gamma$.
 
 **This project has NOT proved that $\gamma$ is irrational or transcendental.** The central focus is identifying which arithmetic compatibility and geometric comparison conditions genuinely constrain the archimedean constant and which still admit rational or algebraic controls (such as $1/2$, $\sqrt2$, or $2^{1/3}$). All notes are research drafts and have not undergone peer review or complete formal verification.
 
-> **Bilingual note:** The top-level repository documentation ([README_EN.md](README_EN.md), [COLLABORATION_RULES_EN.md](COLLABORATION_RULES_EN.md), [RESEARCH_LOG_EN.md](RESEARCH_LOG_EN.md), [REPRODUCING_EN.md](REPRODUCING_EN.md)) and all Round 16–37 research papers ([research/en/gamma37.md](research/en/gamma37.md) through [research/en/gamma16.md](research/en/gamma16.md), including 16A–20T) are provided in both English and Chinese. Historical working notes from Rounds 01–15 remain in Chinese (with English Open Math OS audit notes where applicable).
+> **Bilingual note:** The top-level repository documentation ([README_EN.md](README_EN.md), [COLLABORATION_RULES_EN.md](COLLABORATION_RULES_EN.md), [RESEARCH_LOG_EN.md](RESEARCH_LOG_EN.md), [REPRODUCING_EN.md](REPRODUCING_EN.md)) and all Round 16–38 research papers ([research/en/gamma37.md](research/en/gamma37.md) through [research/en/gamma16.md](research/en/gamma16.md), including 16A–20T) are provided in both English and Chinese. Historical working notes from Rounds 01–15 remain in Chinese (with English Open Math OS audit notes where applicable).
 
 ## Start Here
 

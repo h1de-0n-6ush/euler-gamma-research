@@ -2,6 +2,8 @@
 
 # Research Log & Pivots
 
+[Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Shifted moments improve primitive three-constant forms. A mixed determinant excludes synchronized Euler elimination. Irrationality remains open.
+
 This log records the mathematical trajectory of Rounds 1 through 33 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
 
 | Round | Core Problems & Results | Reason for Pivot |
