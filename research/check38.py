@@ -121,7 +121,34 @@ def check_fixed_euler():
               round(log(width.numerator)-log(width.denominator),3))
 
 
+def det3(x,y,z):
+    a,b,c=x
+    d,f,h=y
+    u,v,w=z
+    return a*(f*w-v*h)-b*(d*w-u*h)+c*(d*v-u*f)
+
+
+def check_mixed_bound():
+    from itertools import combinations
+    count=0
+    for j in range(1,25):
+        V=[kernel(i,0,0)[0] for i in range(j,j+3)]
+        assert abs(det3(*V))==(factorial(j)*factorial(j+1))**2*(16*j+17)
+        for N in (1, j, 2*j, (2*j+2)//3):
+            D,U=euler(N)
+            tail=sum((-1)**a*factorial(a) for a in range(2*N))
+            assert (D*tail-U)%factorial(N)**2==0
+            for q,p in ((1,0),(2,1),(7,4)):
+                Z=[det3((q*D,-p*D,-q*U),x,y) for x,y in combinations(V,2)]
+                assert any(Z)
+                factor=factorial(j)**2*gcd(factorial(j),factorial(N)**2)
+                assert all(z*lcm(*range(1,j+3))**2%factor==0 for z in Z)
+                count+=1
+    print("38X determinant checks",count)
+
+
 if __name__=="__main__":
+    check_mixed_bound()
     check_fixed_euler()
     for s in range(2,31):
         l=lcm(*range(1,s+1))
