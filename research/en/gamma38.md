@@ -1,6 +1,6 @@
 # Round 38 — Shifted moments, primitive height and the elimination window
 
-> 38Z is a lead research draft pending independent review. The first 21 deliveries cover the work through 38Y.
+> All three 38Z reviews have returned, bringing the total to 24 Open Math OS deliveries. This is an internally reviewed research note, without external peer review.
 
 [中文](../gamma38.md) · [Detailed derivations in Chinese](../lead38.md) · [Exact checks](../check38.py)
 
@@ -34,7 +34,13 @@ Indeed $d/h_0$ is coprime to the second entry divided by $h_0$. With $w_0=\gcd(W
 Set $r_m=-(dZ+uR)/(d\Delta)$. Exactly
 $$q(\gamma-r_m)=dR(\theta_m-E)/G,\qquad
 \theta_m=(I_1J_0-I_0J_1)/R>0.$$
-Using the unscaled rows, positivity above and $J_0$ between $\mathrm{Beta}(2m+1,m+1)^2$ and e times that quantity give $\log\theta_m=-\log(3m)!+2m\log(4/27)+O(\sqrt m)$. The form is nonzero and tends to zero precisely if eventually $E\ne\theta_m$ and $G/(dR|\theta_m-E|)\to\infty$. For $\log d/S\to\lambda>0$ finite, $\log G/S\to g_0$ and $\mu=-\log|E|/\log d$ convergent, the net log divided by S tends to $\lambda+2-g_0-\min(\lambda\lim\mu,3)$ unless $|E-\theta_m|/\max(|E|,\theta_m)$ loses exponential order in S. Equality needs finer estimates. For limiting precision 0, 1 or 2 one needs respectively $g_0\ge\lambda+2,\max(2,\lambda-1),\max(2-\lambda,\lambda-1)$. For precision above two the same formula saturates at $\mu\lambda=3$. If $0<\lambda<1$ and $\liminf\mu>1+2/\lambda$, even the trivial divisor suffices. No such sequence has been constructed.
+Using the unscaled rows, positivity above and $J_0$ between $\mathrm{Beta}(2m+1,m+1)^2$ and e times that quantity give $\log\theta_m=-\log(3m)!+2m\log(4/27)+O(\sqrt m)$. The form is nonzero and tends to zero precisely if eventually $E\ne\theta_m$ and $G/(dR|\theta_m-E|)\to\infty$. Along a specified subsequence put $D_0=\log d$, $T=-\log\theta_m$. For $d>1$, $E\ne0,\theta_m$, set $\mu_m=-\log|E|/D_0$ and $\rho_m=\log(|E-\theta_m|/\max(|E|,\theta_m))$. Exactly
+$$\log|q(\gamma-r_m)|=D_0+\log R-\log G-\min(\mu_m D_0,T)+\rho_m.$$
+For $E=0$ use T and zero correction. Exact equality $E=\theta_m$ gives a zero form. Assume eventual nonvanishing, $\rho_m=o(S)$, $D_0/S\to\lambda\in(0,\infty)$, $\log G/S\to g_0$ and $\mu_m\to\mu\in[0,\infty]$. Then the net log divided by S tends to $\lambda+2-g_0-\min(\lambda\mu,3)$. A negative limit suffices, a positive limit excludes small forms. At zero the exact expression must tend to negative infinity, a fixed negative upper bound does not suffice. Use the exact expression or subsequences if limits fail. For precision 0, 1 or 2 one needs respectively $g_0\ge\lambda+2,\max(2,\lambda-1),\max(2-\lambda,\lambda-1)$. Saturation occurs at $\mu\lambda=3$. For precision 2 the minimum necessary gain is $1/2$ at $\lambda=3/2$, precisely where cancellation needs checking.
+
+**Conditional implication and Z3 correction.** If $0<\lambda<1$ and $\liminf\mu_m>1+2/\lambda$, then $dR(\theta_m+|E|)\to0$ since both decay exponents exceed $\lambda+2$. This upper bound works even with $G=1$. It does not imply $E=o(\theta_m)$, for which $\liminf\mu_m>3/\lambda$ would suffice. Instead $\log q\ge(1-\lambda+o(1))S$ excludes infinitely many equalities $r_m=\gamma$: any such equality would make the target rational and every equality would have the same reduced denominator. No nonresonance assumption is needed here.
+
+No such auxiliary subsequence is known. The superquadratic hypothesis cannot hold for all consecutive m with this growth: neighboring log denominators have ratio tending to one, so the sum of errors is $o(1/(d_md_{m+1}))$, incompatible with distinct reduced fractions. Eventual equality contradicts denominator growth.
 
 ## Mixed determinant and integer threshold (38X, 38Y, 38Z-1)
 
@@ -47,7 +53,7 @@ This strengthens the three-consecutive-row version 38X. The separate T pair give
 
 Choose successively the largest integers j and $N_*$ satisfying
 $$16^j(2j)!4^{2m}\le(3m)!27^{2m},\qquad N_*!L_{j+1}\le j!4^j.$$
-For $N\ge j,\ N=O(m)$ the gcd is $j!$ and $\log(q|r_m-\gamma|)\ge\log(N_*!/N!)-O(\sqrt m)$. For $N<j\le2N$ the loss from $j!$ divides $\binom j{j-N}$, subexponential for $N/j\to1$. For fixed ratios below one, the loss is at most $4^N$ and the factorial gap dominates. For $j>2N$ the gcd is $(N!)^2$ and the adjugate bound covers small N. Thus a gap $N_*-N$ growing faster than $\sqrt m/\log m$ excludes small forms. This is a sufficient exclusion, not a feasibility threshold.
+Both $r_m=r_{m,N}$ and $q=q_{m,N}$ depend on N. Uniformly for $j\le N\le Cm$ with fixed $C>3/2$ the gcd is $j!$ and $\log(q|r_m-\gamma|)\ge\log(N_*!/N!)-O(\sqrt m)$. For $N<j\le2N$ the loss from $j!$ divides $\binom j{j-N}$, subexponential for $N/j\to1$. For fixed ratios below one, the loss is at most $4^N$ and the factorial gap dominates. For $j>2N$ the gcd is $(N!)^2$ and the adjugate bound covers small N. Thus a gap $N_*-N$ growing faster than $\sqrt m/\log m$ excludes small forms. This is a sufficient exclusion, not a feasibility threshold.
 
 Put $t=\log m,h=3/2,a=\log(32/27),b=\log4-1,c=\log h,f=\log12$. With $x=j/m-h,y=N_*/m-h$, rounding costs $O(t)$ in each logarithm. Stirling and the [prime number theorem with remainder](https://people.math.harvard.edu/~elkies/M229.18/pnt.pdf) first give $x,y=O(1/t)$ and then
 $$a+(t+f)x+x^2/3=O(t^{-3}),\qquad(t+c)(y-x)+(y^2-x^2)/3=b(h+x)+O(t^{-3}).$$
@@ -58,7 +64,7 @@ where $\kappa=hb-a=0.4095425049\ldots$, $\nu=af-ab-c(\kappa+a)=0.1216088791\ldot
 
 ## Beyond the window (38Z-2)
 
-For every requested scale, $d=D/c_N$ with $c_N=\gcd(D,U)$, and the exact net log is $\log d+\log\Delta-\log G-4\sqrt N+O(1)$. On a natural-density-one set of m, [35AB](gamma35.md) gives $\log d/S\to1.5,2,3$ for $N=\lfloor1.5m+c' m/t\rfloor$ with fixed $c'>\kappa$, $2m,3m$ respectively. The maps eventually have bounded multiplicity. The respective intervals for the net log and log primitive height divided by S up to $o(1)$ are $[0,3.5],[0,4],[1,5]$. Only the third implies divergence. In the first two, small forms require $\log q-4\sqrt N\to-\infty$.
+For fixed $C>0$ and $1\le N\le Cm^2$, $E>0$ and $\log(\theta_m/E)\le-3m\log m+O_C(m)$, giving a strictly negative form eventually since $dR/G>0$. For every requested scale, $d=D/c_N$ with $c_N=\gcd(D,U)$, and the exact net log is $\log d+\log\Delta-\log G-4\sqrt N+O(1)$. On a natural-density-one set of m, [35AB](gamma35.md) gives $\log d/S\to1.5,2,3$ for $N=\lfloor1.5m+c' m/t\rfloor$ with fixed $c'>\kappa$, $2m,3m$ respectively. The maps eventually have bounded multiplicity. The respective intervals for the net log and log primitive height divided by S up to $o(1)$ are $[0,3.5],[0,4],[1,5]$. Only the third implies divergence. In the first two, small forms require $\log q-4\sqrt N\to-\infty$.
 
 For $M\le m<2M$, $N=\lfloor m^\alpha\rfloor\asymp X=M^\alpha$, each prime contributes $O(X\log^2 X)$ in aggregate by 35A and $c_N\mid(N!)^2$. For $\alpha=3/2$ sum to $Y=M^{1-\epsilon}$ at cost $o(MX\log X)$. The rest costs at most $2N(\log N-\log Y+O(1))$ per row by Mertens. For squares take $Y=M^{3/2-\epsilon}$. By [31V](gamma31.md), the residue zeros of D modulo odd p number $O(p^{2/3})$ and each has at most two square roots. Hence primes up to Y contribute at most
 $$O\left(X\sum_{p\le Y}p^{-1/3}\log p+MX\sum_{p\le Y}p^{-4/3}\log p\right)=o(MX\log X)$$
@@ -66,7 +72,7 @@ with 2 handled separately. Apply the same tail bound, Markov's inequality and a 
 
 ## Audit and scope
 
-The lead derived the shifted family, determinant bounds and window. Open Math OS delivered 10 explorations, 6 reviews and 5 supplemental reviews before 38Z. A corrected A1's reversed optimization. T1, T2 and L led to explicit positivity and noncancellation checks. BASE clarified root counting, W checked content and U examined uniqueness. X1/X2 and Y1/Y2 prompted explicit small-index estimates, column clearing, separate row choices and the reverse triangle bound. D did not settle the reduced denominator, E supplied no target-specific lifting and F did not exclude shifted controls. General elimination identities alone do not distinguish $1/2,\sqrt2,\sqrt[3]2$. Finite checks in check38.py are evidence only. No Lean certification, priority claim or irrationality proof is made. Related work includes [simultaneous Padé approximation](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.914/).
+The lead derived the shifted family, determinant bounds and window. Open Math OS delivered 10 explorations, 6 reviews and 5 supplemental reviews before 38Z. Three additional reviews covered the expansion (Z1), sparse estimates and eventual sign (Z2), and the content and precision criterion (Z3). The lead repaired the nonvanishing argument and added the restriction on consecutive indices. A corrected A1's reversed optimization. T1, T2 and L led to explicit positivity and noncancellation checks. BASE clarified root counting, W checked content and U examined uniqueness. X1/X2 and Y1/Y2 prompted explicit small-index estimates, column clearing, separate row choices and the reverse triangle bound. D did not settle the reduced denominator, E supplied no target-specific lifting and F did not exclude shifted controls. General elimination identities alone do not distinguish $1/2,\sqrt2,\sqrt[3]2$. Finite checks in check38.py are evidence only. No Lean certification, priority claim or irrationality proof is made. Related work includes [simultaneous Padé approximation](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.914/).
 
 The Euler-independent divisor $g_b=\gcd(\Delta,R,Z)$ divides both eliminated coefficients and $\det V$. Its log is $O(m)$. The table uses $m=32$, with natural logs rounded for display. The 15 exact content checks give no asymptotic upper bound on G.
 

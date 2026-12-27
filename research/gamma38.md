@@ -1,6 +1,6 @@
 # 第38轮　移位积分核、本原高度与消元边界
 
-> 38Z 为主控追加研究稿，独立审查进行中。前 21 份交付覆盖至 38Y。
+> 38Z 三项补审已交付。全轮 Open Math OS 共 24 份交付。以下为项目内部数学审查后的研究稿，未经同行评审。
 
 [English](en/gamma38.md) · [完整证明附录](lead38.md) · [精确核验](check38.py)
 
@@ -35,9 +35,9 @@ $$\kappa=hb-a=0.4095425049\ldots,\quad
 $$\omega=w+afb-c(\nu-af)-(\kappa^2-a^2)/3=-0.8200348849\ldots.$$
 候选 $0.1904970104\ldots$ 等于 $\nu+ac$，遗漏 $c(y-x)$ 中来自 j 的项就会得到这个值。
 
-**边界含义。** $N\ge j$ 时公因子恰为 $j!$。$N<j\le2N$ 时损失因子整除 $\binom j{j-N}$，$N/j\to1$ 时仅损失 $e^{o(m)}$。$j>2N$ 时公因子为 $(N!)^2$，小 N 改用附录的伴随矩阵界。故 $N\ge j,\ N=O(m)$ 时
+**边界含义。** 分数 $r_m=r_{m,N}$ 和既约分母 $q=q_{m,N}$ 均依赖两个指标。固定 $C>3/2$，以下只在 $1\le N\le Cm$ 讨论窗口，隐常数可依赖 C。 $N\ge j$ 时公因子恰为 $j!$。$N<j\le2N$ 时损失因子整除 $\binom j{j-N}$，$N/j\to1$ 时仅损失 $e^{o(m)}$。$j>2N$ 时公因子为 $(N!)^2$，小 N 改用附录的伴随矩阵界。故 $N\ge j,\ N=O(m)$ 时
 $$\log(q|r_m-\gamma|)\ge\log(N_*!/N!)-O(\sqrt m).$$
-在 $N_*-N\gg\sqrt m/\log m$ 且比值趋于无穷时排除小形式。较小指标由附录覆盖。整数边界不等于实际可行边界，有限指标不能忽略隐常数。若 $N=hm+c' m/t+O(1)$ 且 $c'>\kappa$，右端主项为 $(\kappa-c')m$，不再充分。
+若 $(N_*-N)\log m/\sqrt m\to+\infty$，则 $q|r_m-\gamma|\to+\infty$，排除有界余项。较小指标由附录覆盖。整数边界不等于实际可行边界，有限指标不能忽略隐常数。若 $N=hm+c' m/t+O(1)$ 且 $c'>\kappa$，右端主项为 $(\kappa-c')m$，不再充分。
 
 ## 38Z-3　一般辅助分数的精确判据
 
@@ -56,9 +56,13 @@ $$\theta_m>0,\quad \log\theta_m=-\log(3m)!+2m\log(4/27)+O(\sqrt m).$$
 $$q(\gamma-r_m)=dR(\theta_m-E)/G.$$
 故非零趋零当且仅当最终 $E\ne\theta_m$ 且 $G/(dR|\theta_m-E|)\to\infty$。这给出无需知道 $\gamma$ 小数的算术部分与独立的分析条件。
 
-令 $D_0=\log d$，$\mu=-\log|E|/D_0$（$d>1,E\ne0$），$T=-\log\theta_m$。除非 $E>0$ 且 $E/\theta_m$ 接近 1，净对数为
-$$D_0+2S-\log G-\min(\mu D_0,T)+O(m).$$
-精确计算时将 $2S+O(m)$ 换为 $\log R$，另加 $\log(|E-\theta_m|/\max(|E|,\theta_m))$。若 $D_0/S\to\lambda>0$ 有限，$\log G/S\to g_0$，无指数级共振，则主阶为 $\lambda+2-g_0-\min(\mu\lambda,3)$（取 $\mu$ 的极限）。严格负即充分，严格正排除，等号必须研究次阶。由伴随矩阵及 $h_0$ 界得统一下界 $\max(0,S-D_0,D_0-2S)-O(m)$。
+沿预先指定的指标序列（允许子列）令 $D_0=\log d$，$T=-\log\theta_m$。若 $d>1,\ E\ne0,\ E\ne\theta_m$，定义
+$$\mu_m=-\log|E|/D_0,\qquad \rho_m=\log\frac{|E-\theta_m|}{\max(|E|,\theta_m)}.$$
+于这些指标有精确等式
+$$\log|q(\gamma-r_m)|=D_0+\log R-\log G-\min(\mu_m D_0,T)+\rho_m.$$
+若 $E=0$，以 T 替代最小值并取 $\rho_m=0$。若 $E=\theta_m$，形式为零，该指标不可用。称无指数级共振须明确假定最终非零且 $\rho_m=o(S)$。在此条件、$D_0/S\to\lambda\in(0,\infty)$、$\log G/S\to g_0$、$\mu_m\to\mu\in[0,\infty]$ 下，净对数除以 S 的极限为
+$$\lambda+2-g_0-\min(\mu\lambda,3).$$
+严格负则趋零，严格正则发散。等号时须检验精确右端是否趋于 $-\infty$，仅有负的常数上界不足。极限不存在时按子列或直接使用精确式。由伴随矩阵及 $h_0$ 界得 $\log q\ge\max(0,S-D_0,D_0-2S)-O(m)$。
 
 | 辅助精度 | 趋零必要的主阶条件（非共振） |
 |---|---|
@@ -67,14 +71,19 @@ $$D_0+2S-\log G-\min(\mu D_0,T)+O(m).$$
 | $\mu\to2$ | $g_0\ge\max(2-\lambda,\lambda-1)$ |
 | $\mu>2+\epsilon$ | 用实际 $\mu$ 须 $g_0\ge\lambda+2-\min(\mu\lambda,3)$。更高精度在 $\mu\lambda>3$ 时饱和 |
 
-例如 $\mu\to2,\lambda=1$ 仍需至少一阶阶乘约分。若 $0<\lambda<1$ 且 $\liminf\mu>1+2/\lambda$，则连 $G=1$ 的上界也足够，且 $E=o(\theta_m)$ 保证非零。这是条件性结论，没有构造该辅助序列。$E=0$ 或有界分母直接用精确式。
+例如 $\mu\to2,\lambda=1$ 仍需至少一阶阶乘约分。
+**条件性推论及 Z3 更正。** 若 $0<\lambda<1$ 且 $\liminf\mu_m>1+2/\lambda$，沿该子列有
+$$|q(\gamma-r_m)|\le dR(\theta_m+|E|)\to0,$$
+因为 $dR=\exp((\lambda+2+o(1))S)$，两项的衰减指数均严格超过 $\lambda+2$。此前声称 $E=o(\theta_m)$ 过强，保证该比较可用 $\liminf\mu_m>3/\lambda$。实际非零性由 $\log q\ge(1-\lambda+o(1))S$ 得到。若无限次 $r_m=\gamma$，则 $\gamma$ 为有理数，这些既约分母均等于同一固定值，矛盾。此修复不要求无共振。
+
+这只是充分条件，未构造辅助子列。尤其不能要求上述超二次精度在全部连续 m 上成立：若 $D_0/S\to\lambda>0$，相邻对数分母比趋于 1，两个不同既约分数的间距至少 $1/(d_md_{m+1})$，与两误差之和为 $o(1/(d_md_{m+1}))$ 矛盾。最终恒定又违反分母增长。若 $\mu=2$，最低必要增益 $\max(2-\lambda,\lambda-1)$ 在 $\lambda=3/2$ 为 $1/2$。该平衡点恰有 $\mu\lambda=3$，需要核查非零性及次阶，不能把门槛当作存在定理。
 
 ## 38Z-2　Euler 剩余区域
 
-取 $d=D/c_N,\ u=U/c_N,\ c_N=\gcd(D,U)$。所有指定尺度 $N=O(m^2)$ 均有 $E=\exp(-4\sqrt N+O(1))\gg\theta_m$ 且比值趋于无穷，所以形式严格负。原 Euler 行还预先除去 $c_N$。各尺度的权重、保证因子、本原高度和净对数统一为上一节的精确式，特别是
+取 $d=D/c_N,\ u=U/c_N,\ c_N=\gcd(D,U)$。固定任意 $C>0$，在 $1\le N\le Cm^2$ 中 $E>0$ 且 $\log(\theta_m/E)\le-3m\log m+O_C(m)$，故由 $dR/G>0$ 知形式最终一致严格负。原 Euler 行还预先除去 $c_N$。各尺度的权重、保证因子、本原高度和净对数统一为上一节的精确式，特别是
 $$\log q=D_0+\log\Delta-\log G,\quad
 \log|q(\gamma-r_m)|=\log q-4\sqrt N+O(1).$$
-下表给自然密度一（对 m）的主阶，区间为上下界，未把未知 G 设为 1。前三行用 [35AB](gamma35.md)，固定 c 的取整映射最终严格递增。
+下表给自然密度一（对 m）的估计，前三行区间仅为上下界，未把未知 G 设为 1。前三行用 [35AB](gamma35.md)，固定 $c>\kappa$、$t=\log m$ 的取整映射最终严格递增。
 
 | N | $-\log E$（差 $O(1)$） | $D_0/S$ | $\log q/S$ 及净对数除以 S（差 $o(1)$） |
 |---|---|---|---|
@@ -96,7 +105,7 @@ $$O\left(X\sum_{p\le Y}p^{-1/3}\log p+MX\sum_{p>P_0}p^{-4/3}\log p\right)=o(MX\l
 
 ## 审查、分级与复现
 
-第一阶段 10 份、复审 6 份、补审 5 份均正式交付，平台自动验算均 SKIP。A1 的多项式衰减极值方向错误，A 复审修正。T1/T2 的正性、L 的 C 抵消、BASE 的有限域根数、W 的约分条件、X1/X2 的小指标范围、Y1/Y2 的选行与误差转移均在正文或附录补明。U 确认的唯一性弱于同步排除。38D 没有得到全序列精确分母；E 的普遍同余不区分有理参数；F 的插值自由度不提供目标专属关系。$1/2,\sqrt2,\sqrt[3]2$ 替代对照不被一般代数消元排除。所有非逼近结论只限制指定构造。数值证据见 python research/check38.py。未作 Lean 认证。国际优先权未确认，相关背景见 [Fischler–Rivoal](https://arxiv.org/abs/2301.01158) 与 [同时 Padé 逼近](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.914/)。下一候选问题是 $N=2m$ 时 $\gcd(d,R)$ 与 $\gcd(\Delta,(dZ+uR)/h_0)$ 的联合上界。
+第一阶段 10 份、复审 6 份、补审 5 份和 Z 组 3 份均正式交付，平台自动验算均 SKIP。A1 的多项式衰减极值方向错误，A 复审修正。T1/T2 的正性、L 的 C 抵消、BASE 的有限域根数、W 的约分条件、X1/X2 的小指标范围、Y1/Y2 的选行与误差转移均在正文或附录补明。Z1 核查第三项与取整，Z2 复核稀疏估计并要求区分界与等价式，Z3 指出精度条件未保证相对误差趋势。主控据此补入既约分母非零论证及连续指标限制。U 确认的唯一性弱于同步排除。38D 没有得到全序列精确分母；E 的普遍同余不区分有理参数；F 的插值自由度不提供目标专属关系。$1/2,\sqrt2,\sqrt[3]2$ 替代对照不被一般代数消元排除。所有非逼近结论只限制指定构造。数值证据见 python research/check38.py。未作 Lean 认证。国际优先权未确认，相关背景见 [Fischler–Rivoal](https://arxiv.org/abs/2301.01158) 与 [同时 Padé 逼近](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.914/)。下一候选问题是 $N=2m$ 时 $\gcd(d,R)$ 与 $\gcd(\Delta,(dZ+uR)/h_0)$ 的联合上界。
 
 与 Euler 指标无关的 $g_b=\gcd(\Delta,R,Z)$ 同时整除消元两项和 $\det V$，故其对数为 $O(m)$。下表为 $m=32$ 的实际整数计算，对数仅作显示。共检验 15 个内容实例，不能据样本推断 G 的渐近上界。
 

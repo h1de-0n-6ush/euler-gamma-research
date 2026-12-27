@@ -4,6 +4,8 @@
 
 [Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Shifted moments improve primitive three-constant forms. A mixed determinant excludes synchronized Euler elimination. Irrationality remains open.
 
+38Z — All three supplemental reviews returned. Corrected nonvanishing using reduced denominator growth. Superquadratic approximations require sparse indices under the stated growth law. Joint cancellation at N = 2m remains open.
+
 This log records the mathematical trajectory of Rounds 1 through 33 so every pivot, counterexample, and failed route remains traceable. Git commit dates reflect archiving times rather than initial discovery dates.
 
 | Round | Core Problems & Results | Reason for Pivot |
