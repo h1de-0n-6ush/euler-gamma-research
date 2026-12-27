@@ -192,3 +192,9 @@ Uniform extraction across six integers leaves positive net height under the rati
 * [Round 35](research/en/gamma35.md) ([中文](research/gamma35.md)) proves effective mean bounds for Euler and Aptekarev content, prime-power spacing for asymmetric choices, a modified interpolation estimate and isolation of a possible Euler index.
 
 The common exponent is two on a density-one set. Extra factorial-scale content would need sparse concentration or primes outside the sublinear range. The modified reciprocal Gamma projection requires a transition near N of order n^(4/3) outside its real exceptional set. At most one Euler index per fixed projection escapes the spacing bound. No irrationality proof.
+
+## Round 36 · Synchronized approximation, exceptional indices and arithmetic rigidity
+
+* [Round 36](research/en/gamma36.md) ([中文](research/gamma36.md)) proves an exact positive integral, identifies the unique ordinary index and excludes the prescribed factorial window.
+
+The two errors cancel to all saddle orders. After guaranteed division, the remaining log magnitude is n log n + n log 16 + o(n). Full primitive reduction remains open.

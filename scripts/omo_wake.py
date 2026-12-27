@@ -88,7 +88,7 @@ if __name__=="__main__":
     p.add_argument("value")
     a=p.parse_args()
     if a.mode=="ack":
-        if a.value not in ("review","test","blocked"):
+        if a.value not in ("review","test","blocked","supplement"):
             p.error("Unknown event")
         path=OUT/f"wake_{a.number}_{a.value}"
         (path/"ack").touch()
