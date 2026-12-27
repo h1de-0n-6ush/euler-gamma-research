@@ -278,6 +278,15 @@ Routes proved to face fundamental obstructions must stop consuming resources und
 - Checkpoints diagnose connectivity, progress, anomalies and interim findings. Never stop automatically for elapsed time, slow responses or missing final answers. Restore monitoring on uncertainty. Preserve useful results on confirmed failure before deciding on restart.
 - Consider stopping only for confirmed failure, irrecoverable malfunction, a verified unproductive loop or complete rigorous coverage of the objective. Document the reason. Never count unfinished work as delivered.
 **5. No online waiting or spinning. Separate compute tiers, schedule externally and read summaries first.**
-- Codex decomposes problems, specifies protocols, designs counterexample ideas, reviews screened arguments and gaps, merges lemmas and maintains the board. External scripts or Open Math OS handle broad exploration, long derivations, exact computation, enumeration, literature and Lean/Python/SymPy checks. Only open models on Open Math OS may serve as subagents.
-- Dispatch returns only jobs/round_N.json. At most one short bounded cleanup is allowed before immediately ending the turn. No online waiting, sleep, repeated terminal checks, Codex watcher agents or open-ended work. Only OS processes handle events, low-frequency polling, retries, checkpoints and notifications. No Codex calls during waiting.
+- The lead conducts research under rules 39–41. Only open models on Open Math OS may serve as subagents.
+- External processes run jobs/round_N.json and handle events, retries and notifications. No Codex waiting, sleep, polling or watcher agents.
 - Read state/board.md, results/round_N_summary.md and check status first. Inspect limited excerpts only for promising or disputed arguments. Never read entire raw logs. Passing checks does not prove a theorem.
+
+## 39. Substantive research by the lead
+The lead develops constructions, proves core claims, designs counterexamples, writes reproducible checks and synthesizes theories. Distinguish user proposals, independent lead contributions, Open Math OS results, joint proofs and review corrections. Session counts do not measure mathematical results.
+
+## 40. Asynchronous research
+After dispatch the lead continues valuable independent mathematics. When no meaningful work remains, end the turn and rely on external events. Never spin, poll repeatedly or stop a healthy session because of elapsed time.
+
+## 41. Net results
+Report analytic error, full primitive height, guaranteed divisibility, nonvanishing and elimination of constants separately. Identify where rationality is used. Analytic gains alone do not establish progress toward an irrationality proof.
