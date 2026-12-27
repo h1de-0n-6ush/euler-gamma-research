@@ -28,6 +28,13 @@ def deliver(number, event, thread):
                "If review is active, do not poll or dispatch again. "
                "If finished, complete the requested research audit, bilingual reports, verification and GitHub publication. "
                "If blocked, diagnose without resending uncertain tasks. Reply in Chinese.")
+    if number==37:
+        message = (f"[OMO local callback 37 {event}] Run python scripts/omo_wake.py ack 37 {event} in euler-gamma-research. "
+                   "Read state/board.md and short summaries only first. Follow rule 38. "
+                   "core means review promising A/C now, other tracks keep running. "
+                   "explore means phase one ended. Check failures and start targeted fusion then heterogeneous review via Open Math OS only. "
+                   "Never resend uncertain jobs or duplicate a stage. For blocked diagnose once. "
+                   "final37 means read 37, 37S and 37R summaries then audit and publish bilingual Round 37, verification and GitHub. For hold or stage_error diagnose without resending. Reply in Chinese.")
     try:
         result = subprocess.run([cli,"thread","send",str(uuid.UUID(thread)),"-"],
             input=message.encode(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=45)
@@ -88,7 +95,7 @@ if __name__=="__main__":
     p.add_argument("value")
     a=p.parse_args()
     if a.mode=="ack":
-        if a.value not in ("review","test","blocked","supplement"):
+        if a.value not in ("review","test","blocked","supplement","core","explore","fusion_hold","audit_hold","stage_error","final37"):
             p.error("Unknown event")
         path=OUT/f"wake_{a.number}_{a.value}"
         (path/"ack").touch()

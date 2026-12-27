@@ -118,6 +118,14 @@ class Protocol(unittest.TestCase):
         self.assertEqual(api.release.call_count,2)
         self.assertEqual(json.loads(r.read(folder/"A.json")),state)
 
+    def test_no_alert_during_concurrent_send(self):
+        from wave37 import confirmed_hold
+        for note in ("create pending", "delivery pending"):
+            self.assertFalse(confirmed_hold(dict(state="UNKNOWN_SEND", note=note)))
+        self.assertTrue(confirmed_hold(dict(state="UNKNOWN_SEND", note="TimeoutError")))
+        self.assertTrue(confirmed_hold(dict(state="START_BLOCKED")))
+        self.assertFalse(confirmed_hold(dict(state="SUBMITTED")))
+
     def test_empty_completion(self):
         self.assertEqual(r.status([dict(kind="turn_complete")])[0],"FAILED")
         self.assertEqual(r.status([dict(kind="error",text="deadline"),dict(kind="turn_complete")])[0],"FAILED")

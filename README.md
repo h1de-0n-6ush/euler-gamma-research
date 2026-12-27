@@ -9,6 +9,7 @@
 ## 从这里开始
 
 * [研究协作规则（38 条正式版）](COLLABORATION_RULES.md)（[English](COLLABORATION_RULES_EN.md)）明确长期目标、领导/执行模型分工（**禁止使用闭源模型作为子代理，只能使用 Open Math OS**）、动态推理强度、异步流转、五类成果分级与对照组验证规范。
+* [第 37 轮](research/gamma37.md)（[English](research/en/gamma37.md)）证明消强迫组合最终为正，给出既约分母双边界、共同矩格和精确二进赋值律。
 * [第 36 轮](research/gamma36.md)（[English](research/en/gamma36.md)）给出同步余项正积分，锁定唯一普通指标并排除预定阶乘窗口。
 * [第 35 轮](research/gamma35.md)（[English](research/en/gamma35.md)）证明 Euler 内容与 Aptekarev 公共因子的有效均值界、非对称素数幂间距、改核插值例外集界及 Euler 指标隔离定理。
 * [第 34 轮](research/gamma34.md)（[English](research/en/gamma34.md)）证明投影公因子临界上界、相邻 Euler 行公因子公式和倒 Gamma 插值本原余项的密度一指数下界。

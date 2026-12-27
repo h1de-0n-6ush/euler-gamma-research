@@ -198,3 +198,9 @@ The common exponent is two on a density-one set. Extra factorial-scale content w
 * [Round 36](research/en/gamma36.md) ([中文](research/gamma36.md)) proves an exact positive integral, identifies the unique ordinary index and excludes the prescribed factorial window.
 
 The two errors cancel to all saddle orders. After guaranteed division, the remaining log magnitude is n log n + n log 16 + o(n). Full primitive reduction remains open.
+
+## Round 37 · Common moments, factorial descent and fixed parameters
+
+* [Round 37](research/en/gamma37.md) ([中文](research/gamma37.md)) proves eventual positivity after forcing elimination, bounds the reduced denominator and gives the exact 2-adic law.
+
+Growing weights improve the integral against the unreduced equal-degree benchmark. Independent review and comparison of both primitive forms remain open. No proof of irrationality.
