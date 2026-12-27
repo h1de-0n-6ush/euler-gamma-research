@@ -136,3 +136,30 @@ w\le d\,m!\exp(O(m)),\qquad
 $$\log\gcd(d,R)\ge\log m!-O(m),\qquad
 \log w\ge2\log m!-O(m).$$
 这是由 $G\gg d\Delta E$、$E=\exp(-O(\sqrt m))$、w 上界和 $t\le d\exp(O(m))$ 分别推出。两个 W 的共同整除与 d 对 R 的整除需要同时接近各自允许的阶乘上界。只获得其中一条不足以证明目标。
+
+## M6 新补证，固定 Euler 指标时的唯一性（主控，待审）
+
+固定常数 $C>0$。对充分大 N，在
+$$\sqrt N\le m\le2N$$
+内，至多一个整数 m 使 T 与 xT 消元后的本原一次形式绝对值不超过 C。这个结论也适用于保留任意有限个同步偏移的联合搜索。它不排除每个 N 都取唯一的 m=N。
+
+**证明。** 回到未约分的 T、xT 两行，记 $E=\delta-u/d$，
+$$X_m=\frac{(W_1/d)J_0-(W_0/d)J_1}{\Delta},\qquad
+r_m=-\frac{dZ+uR}{d\Delta}=\gamma+\frac{E-X_m}{e}.$$
+以下比较在同一个 N 下进行。由二项式平方和
+$$A_0\le(3m)!\sum_{j=0}^m\frac{(m/2)^j}{(j!)^2}
+\le(3m)!\exp(\sqrt{2m}),$$
+因为倒序 j 项的阶乘比至多 $(2m)^{-j}$。角积分 Cauchy–Schwarz 给
+$|A_1|\le\sqrt{A_0 A_2}\le\sqrt{3m+1} A_0$。在 M3 实积分中限制 $3m<t<3m+1$ 和 $1/2<v<1/2+1/(\log m)^2$，则 $x,y=(1+o(1))\sqrt{3m}$，且
+$$I_0\ge(3m)!\exp(-(2/\sqrt3+o(1))\sqrt m).$$
+这里 $T_m=t^{3m}[(1-1/x)(1-1/y)]^m$，区间宽度与 Stirling 因子只产生对数损失，$t<1$ 的贡献有界。因此 $EA_0=o(I_0)$ 一致成立，因为 $2\sqrt2>\sqrt2+2/\sqrt3$ 且 $E=\exp(-4\sqrt N+O(1))$。
+
+令 $r=J_1/J_0\to2/3$，由 $x\ge1$ 在 $t>1$ 成立得 $I_1\ge I_0-O(1)$。于是
+$$X_m=\frac{J_0[e(I_1-rI_0)+E(rA_0-A_1)]}
+{e(A_0I_1-A_1 I_0)+A_0J_1-A_1J_0},\qquad
+\frac{J_0}{\sqrt m A_0}\ll X_m\ll\frac{J_0}{A_0}.$$
+下界用 $I_1-rI_0\gg I_1$ 及分母 $\ll\sqrt m A_0 I_1$，上界用分母 $\ge e A_0 I_1$。将 $A_0(m)$ 的第 i 项和 $A_0(m+1)$ 的第 $i+1$ 项逐项比较，得 $A_0(m+1)\ge(2m)^3 A_0(m)$。又 $J_0$ 随 m 递减，故 $X_{m+1}/X_m\ll m^{-5/2}$，严格下降。
+
+在整个窗口 $X_m\ll1/(3m)!=o(\exp(-8\sqrt N))$，由 Stirling 公式可知。若 $r_m$ 既约分母为 q 且 $q|\gamma-r_m|\le C$，则 $q\ll_C\exp(4\sqrt N)$。两个这样的不同有理数间距至少 $\gg_C\exp(-8\sqrt N)$，与严格单调及上述窗口总宽度矛盾。证毕。
+
+**可检验后果。** 固定 N 时只需计算有理数 $r_{\lceil\sqrt N\rceil}$ 与 $r_{2N}$，利用连分数寻找闭区间内最小分母有理数，再用有理数二分匹配 m（仅在已证渐近范围）。不需要用 $\gamma$ 的小数。即使最小分母很小，也仍需检查是否为某一行实际产生的值。

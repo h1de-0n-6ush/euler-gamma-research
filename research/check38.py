@@ -107,7 +107,22 @@ def shifted_rows(m):
     assert d<0 and u0>=(2*m+1)*a and a*h-d*c>0 and b*d-f*a>0
     return rows
 
+def check_fixed_euler():
+    # Compare rational slopes exactly. No gamma or delta digits.
+    for N in (9,16,25):
+        slopes=[]
+        for m in range(int(N**0.5),2*N+1):
+            p,q,_=shifted_rows(m)
+            a,b=eliminate(p,q,N)
+            slopes.append(-F(b,a))
+        assert all(x<y for x,y in zip(slopes,slopes[1:]))
+        width=slopes[-1]-slopes[0]
+        print("N, rows, log width",N,len(slopes),
+              round(log(width.numerator)-log(width.denominator),3))
+
+
 if __name__=="__main__":
+    check_fixed_euler()
     for s in range(2,31):
         l=lcm(*range(1,s+1))
         assert gcd(*(int(moment(s,s+d)[1]*l/factorial(s)) for d in range(1,s+1)),l)==1

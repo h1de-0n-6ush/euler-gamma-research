@@ -9,4 +9,4 @@
 - 第36轮见 research/gamma36.md。同步正积分已证，普通指标最终仅 N=n，预定窗口为空。复审 E 超时，补审完成。下查四行消强迫后的实际公分母与非零性。
 - 第37轮 22 份交付已审，见 research/gamma37.md。消强迫后最终为正，分母主阶系数在 1 与 8 之间。37P 增长权重待独立核实及双边本原比较，固定参数提升未解决。
 
-- 第38轮主控待审稿 research/lead38.md，核验 research/check38.py。T_m 移位核的三行证书与 35B+ 密度比较是重点。第一波 jobs/round_38.json，回调后先读 results/round_38_summary.md。jobs/round_38R.json 已拟六项审查，尚未派发，勿重复。同步消元的本原第一系数仍开放。
+- 第38轮主控待审稿 research/lead38.md，核验 research/check38.py。T_m 移位核的三行证书与 35B+ 密度比较是重点。第一波 10/10 DONE，验算 SKIP，A1 极值方向颠倒。jobs/round_38R.json 六项已启动，勿重复。回调后读两阶段摘要。lead38.md 末尾固定 N 唯一性为派审后新补证，须单独审查。同步消元的本原第一系数仍开放。
