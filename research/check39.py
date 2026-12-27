@@ -78,6 +78,28 @@ def dyadic(x):
     return x.numerator.bit_length()-x.denominator.bit_length()
 
 
+def cross(x,y):
+    return tuple(x[i]*y[j]-x[j]*y[i] for i,j in ((1,2),(2,0),(0,1)))
+
+
+def check_jet(rows):
+    A,B,C=zip(*rows)
+    D=det3(*rows)
+    F,G,H=cross(A,C),cross(B,A),cross(B,C)
+    prod=[F[i]*G[i] for i in range(3)]+[
+        F[i]*G[j]+F[j]*G[i] for i,j in ((1,2),(2,0),(0,1))]
+    assert gcd(*prod)==gcd(*F)*gcd(*G)
+    assert D*gcd(*A)%gcd(*prod)==0
+    assert D*gcd(F[2],G[2])%gcd(prod[2],prod[3],prod[4])==0
+    for a,b in ((1,2),(0,1),(-3,5),(4,7)):
+        P=[-a*x-b*y for x,y in zip(F,H)]
+        Q=[b*z for z in G]
+        assert all(abs(x)==abs(b*D*(a*y+b*z))
+                   for x,y,z in zip(cross(P,Q),A,B))
+        for i in range(3):
+            assert b*D**2%gcd(P[i],P[i-1],Q[i],Q[i-1])==0
+
+
 def check_local(D,R,Z):
     s=gcd(D,R,Z)
     t=abs(D*R)//s
@@ -104,6 +126,7 @@ def main():
         D,R,Z=a*z-x*c,b*x-y*a,b*z-y*c
         assert D>R>0 and det3(*rows)
         check_local(D,R,Z)
+        check_jet(rows)
         K=isqrt(factorial(m))
         l,h=R*lo,R*hi
         assert cf(l,K)==cf(h,K)
