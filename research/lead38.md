@@ -199,3 +199,60 @@ $$q|r_m-\gamma|\ge\exp((3m/2-N)\log m-O(m)).$$
 这在 $3m/4\le N\le(3/2-\epsilon)m$ 一致发散。结合前述伴随矩阵论证，排除 $1\le N\le(3/2-\epsilon)m$，包括所有固定同步偏移。甚至 38X 自身取 $j=\min(2N,\lfloor3m/2\rfloor)$ 就能覆盖增长的较小 N（当 $2j\le(3-\epsilon)m$ 时 $(2j)!\exp(O(m))/(3m)!$ 有界）。对 $N/m\to3/2$ 主阶消失，不能推断此处存在有效构造。
 
 **范围。** 任何有界有理数列只要以 $\exp(O(m))/(3m)!$ 精度逼近同一 $\xi_N$，都受此约束。这是混合值的有限精度分母下界，不是对 $\gamma$ 单独的无理性度量。原先同步双公因子问题无需分别解出就能排除小形式。
+
+## 38Y 主控续研，保留指数常数后越过临界斜率（待审）
+
+**审查补充。** T1 收到的摘录没有 M3。这里同时补强其所需正性。对
+$P=(xy)^r[(1-x)(1-y)]^n$，$r=n$ 或 $2n$，置 $d=r+n$，乘子为 $1,x,xy$，三行按 0、1、2 编号。令 $b_i=J_i/J_0\in(0,1)$（$i=1,2$）。对 $I=-B-\gamma A$ 的 M3 积分，在 $t<1$ 时 $P$ 及乘子 $1,x-b_1,xy-b_2$ 的绝对值均不超过 1，且 $\int_0^1|\log t|\,dt=1$。在 $t>1$ 时三种乘积均非负。限制到 $d<t<d+1$、$|v-1/2|\le 1/\log d$，两个变量在 $e^{-2}\sqrt d$ 与 $e^2\sqrt d$ 之间，三种乘子最终均至少 1。故
+$$\min(I_0,I_1-b_1I_0,I_2-b_2I_0)\ge d!\exp(-O(\sqrt d)),$$
+因为 $P=t^d[(1-1/x)(1-1/y)]^n$，两端点因子合计损失至多 $\exp(O(\sqrt d))$，用 Stirling 公式再减 1 即可。这独立保证两族三行的非零性，包括 $I_0>0$。
+
+同一三行的 $|A|,|B|,|C|$ 均至多 $d!\exp(O(\sqrt d))$。事实上 $A_0=\sum_{l=0}^n\binom nl^2(d-l)!\le d!\sum_{l\ge0}n^l/(l!)^2\le d!e^{2\sqrt n}$，$A_2\le(d+1)A_0$，$|A_1|\le\sqrt{A_0A_2}$。在 $t>1$ 上 $P\le t^d$，乘子至多 t，所以 $|I_i|\le 1+(d+2)!$。由 $C_i=J_i+e I_i-\delta A_i$ 完成。对 T 与 xT，$\Delta\ge e A_0 I_1\ge((3m)!)^2\exp(-O(\sqrt m))$。因 $\max x^2(1-x)=4/27$，有
+$$|\xi_N-r_m|\le (4/27)^{2m}\exp(O(\sqrt m))/(3m)!$$
+一致于 $N\ge1$，仅用 $U/D$ 有界。
+
+**38X 加强。** 为独立于三连递推，改取 $Q_j,xQ_j,xyQ_j$。三行独立由上段正性和 M5–M6 的 A 列符号证明。与 L 构成非零行列式 Z 的两行，第一列均被 $j!$ 整除。只乘**第二列**以 $L_{j+1}$ 即使两行第二项也被 $j!$ 整除。对角 $i!H_i$ 中分母大于 j 的项可从 $i!/j!$ 中消去，非对角指标差至多 $j+1$。C 是整数，第三列全素数双差分不变。这里 Z 可为有理数，例如 $xQ_1$ 的 B 为 $1/2$。先乘第二列，再在各有限地方变换第三列。所得非零整数是 $L_{j+1}Z$，满足
+$$(j!)^2\gcd(j!,(N!)^2)\mid L_{j+1}Z.$$
+实端两辅助余项均至多 $e16^{-j}$。合并两端及 $\binom{2j}j\le4^j$，
+$$qD\left(1+16^j(2j)!\,|\xi_N-p/q|\right)
+\ge\gcd(j!,(N!)^2)\frac{4^j}{L_{j+1}}\exp(-O_K(\sqrt j)).\tag{38Y}$$
+这里 $p/q$ 为任意有界有理数，估计对 N 一致。该式不假设 $\gamma$ 有理。
+
+**参数优化。** 令
+$$a=\tfrac34\log16-\log(27/4)=\log(32/27),\qquad
+j=\left\lfloor\tfrac32m-a\,m/\log m\right\rfloor.$$
+因为 $\log((2j)!/(3m)!)=-2am+o(m)$，
+$16^j(2j)!|\xi_N-r_m|\le\exp(o(m))$。对 $N\asymp m$ 有
+$$\log\gcd(j!,(N!)^2)=\min(j,2N)\log m+O(m)$$
+（当 $j\le2N$ 用中心二项式，当 $j>2N$ 则直接整除）。在 $N=(3/2+o(1))m$ 还可精确到 $o(m)$ 损失：若 $N\ge j$ 则公因子就是 $j!$；若 $N<j$，置 $h=j-N=o(m)$，因 $h!\mid N!$，$j!/\gcd(j!,(N!)^2)$ 整除 $\binom jh$，其对数为 $o(m)$。
+
+取 $N=\tfrac32m+\beta m/\log m+o(m/\log m)$，由素数定理 $\log L_{j+1}=j+o(j)$、$\log D\le\log N!+2\sqrt N$，
+$$
+\log q\ge(\kappa-\beta)m+o(m),\qquad
+\kappa=\tfrac32(\log4-1)-a=\log(27/4)-\tfrac32=0.4095425\ldots.
+$$
+此处 q 为 $r_m$ 的既约分母。由于 $|\xi_N-\gamma|=\exp(-4\sqrt N+O(1))$，同一下界也适用于 $\log(q|r_m-\gamma|)$。尤其在 $N=\lfloor3m/2\rfloor$ 仍指数发散。对所有 $N\le\lfloor3m/2+(\kappa-\epsilon)m/\log m\rfloor$，固定 $\epsilon>0$，结论一致为发散。证明时 $N\ge j$ 用 $j!$ 和窗口上端对 $D$ 的界，$N<j$ 且 $N/j\to1$ 用二项式损失 $o(m)$ 和 $N!\le j!$，其余子列由 38X 或伴随矩阵界处理。$\kappa$ 是本估计可达的常数，未证明为实际最佳边界。
+
+**BASE 量词。** 35B+ 第二步的非零性指观测多项式在 $\mathbb F_\ell[S]$ 非零，不保证每个 S 的值非零。逐个固定 $0<h<k\le H<\ell$，可行起点为该非零多项式的根，在一个长度 $\ell$ 的块中至多 $O(k)$ 个，故合计 $\sum_{k\le H}\sum_{h<k}O(k)=O(H^3)$，仍需另计长间隔和被删的点。这是 BASE 所指出的计数环节。A 组复审支持 M1 比例，第一阶段 $n=h=0$ 的多项式级余项没有最小化积分。
+
+## L 审查的适用范围与补证
+
+M3 单独断言 C 高度的条件是原双方向核且 $H/s$ 固定为正。不能只由全向量上界推断 C。具体地，令 $I=-B-\gamma A$。M3 的区域下界和角平均上界给
+$$\frac{|\delta A|+J}{eI}\ll \exp(O(s))\frac{(2s-H)!}{(2s)!}\le \exp(O(s))s^{-H}=o(1).$$
+这里 $H\le s/2$，$0<J\le e$。所以 $C=eI(1+o(1))$，不可能同阶相消。对 $H=o(s)$ 不据此推出该结论。M3 的本原积分估计用 M1 的统一半圆盘下界及 $J\le e$ 得 $\log J=O(s)$。对 T 核则只用最大高度与三行行列式，完全不要求 C 有相同的单坐标下界。
+
+## 38Y 的整数边界与第二项（主控补推，未单独外审）
+
+令 $j_m$ 为满足
+$$16^j(2j)!\,4^{2m}\le(3m)!\,27^{2m}$$
+的最大非负整数，令 $N_*(m)$ 为满足
+$$N!\,L_{j_m+1}\le j_m!4^{j_m}$$
+的最大非负整数（充分大 m）。两者均可用整数比较计算。38Y 给出，在 $N\ge j_m,\ N=O(m)$ 内，
+$$\log(q|r_m-\gamma|)\ge\log(N_*!/N!)-O(\sqrt m).$$
+因为 $j_m\sim3m/2$，括号 $1+16^{j_m}(2j_m)!|\xi_N-r_m|$ 至多 $\exp(O(\sqrt m))$，且 $j_m!\mid N!$。因此当 $(N_*-N)\log m/\sqrt m\to+\infty$ 时一致排除小形式。此计算界不含隐含常数的数值，不能据此直接判决单个有限指标。它不是实际成功与失败的分界。
+
+写 $t=\log m$，$a,\kappa$ 同上。由最大性，两不等式取对数后误差都是 $O(\log m)$。用 Stirling 公式在 $3m$ 附近展开第一式，再在 $3m/2$ 附近展开第二式，结合 $\log L_{j+1}=j+o(j/\log j)$（[经典带余项素数定理](https://people.math.harvard.edu/~elkies/M229.18/pnt.pdf)），有
+$$j_m=\tfrac32m-a m/t+a\log(12)m/t^2+o(m/t^2),$$
+$$N_*=\tfrac32m+\kappa m/t+\nu m/t^2+o(m/t^2),$$
+$$\nu=a\log12-(a+\kappa)\log(3/2)-a(\log4-1)=0.1216088791\ldots.$$
+具体地，首式中令 $u=j_m-3m/2$，得到 $2am+2u(t+\log12)=O(m/t^2+\log m)$；次式为 $(N_*-j_m)(t+\log(3/2))=j_m(\log4-1)+o(m/t)$。两处偏移为 $O(m/t)$ 由阶乘单调性及相邻对数增量 $\asymp t$ 即得。因此即使取 $N=\lfloor3m/2+\kappa m/t\rfloor$，也有 $\log(q|r_m-\gamma|)\ge(\nu+o(1))m/t$。这是 38Y 成立时的推论。

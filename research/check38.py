@@ -147,8 +147,59 @@ def check_mixed_bound():
     print("38X determinant checks",count)
 
 
+def check_single_column():
+    from itertools import combinations
+    count=0
+    for j in range(1,26):
+        V=[]
+        L=lcm(*range(1,j+2))
+        f=factorial(j)
+        for x,y in ((0,0),(1,0),(1,1)):
+            row=[0]*3
+            for i in range(j+1):
+                for k in range(j+1):
+                    c=(-1)**(i+k)*comb(j,i)*comb(j,k)
+                    for l,z in enumerate(moment(j+i+x,j+k+y)):
+                        row[l]+=c*z
+            A,B,C=row
+            assert A.denominator==C.denominator==(L*B).denominator==1
+            assert A%f==L*B%f==0
+            V.append((A,B,C))
+        assert det3(*V)
+        for N in sorted({1,(j+1)//2,j-1,j,j+1,2*j}):
+            D,U=euler(N)
+            factor=f*f*gcd(f,factorial(N)**2)
+            for q,p in ((1,0),(2,1),(7,4)):
+                Z=[det3((q*D,-p*D,-q*U),x,y) for x,y in combinations(V,2)]
+                assert any(Z) and all(z*L%factor==0 for z in Z)
+                count+=1
+    print("38Y single-column checks",count)
+
+
+def integer_boundary(m):
+    target=factorial(3*m)*27**(2*m)
+    j=0
+    left=4**(2*m)
+    while left*16*(2*j+1)*(2*j+2)<=target:
+        left*=16*(2*j+1)*(2*j+2)
+        j+=1
+    L=lcm(*range(1,j+2))
+    target2=factorial(j)*4**j
+    N=0
+    left=L
+    while left*(N+1)<=target2:
+        N+=1
+        left*=N
+    assert 16**j*factorial(2*j)*4**(2*m)<=target<16**(j+1)*factorial(2*j+2)*4**(2*m)
+    assert factorial(N)*L<=target2<factorial(N+1)*L
+    return j,N
+
+
 if __name__=="__main__":
+    for m in (100,1000,10000):
+        print("m, j, Nstar",m,*integer_boundary(m))
     check_mixed_bound()
+    check_single_column()
     check_fixed_euler()
     for s in range(2,31):
         l=lcm(*range(1,s+1))
