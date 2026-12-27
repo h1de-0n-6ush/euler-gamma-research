@@ -110,17 +110,8 @@ flowchart LR
     B -->|Invalid| E["Stop or Archive"]
 ```
 
-**Article 15. Active Work While Waiting**
-While Open Math OS sessions are running, the leader model should actively pursue independent tasks:
-* Auditing previously returned findings;
-* Reviewing relevant literature;
-* Sharpening mathematical statements;
-* Carrying out independent derivations;
-* Designing follow-up experiments;
-* Cataloguing known obstructions;
-* Preparing verification scripts.
-
-Passive waiting must not be the default mode of operation.
+**Article 15. External scheduling**
+Apply Article 38(5). All monitoring runs outside Codex.
 
 **Article 16. Dynamic Task Management**
 Branch tasks may be added, merged, redirected, or terminated before a round ends. Upon discovering a key lemma, resources may be reallocated immediately without being bound by the initial plan.
@@ -279,3 +270,14 @@ Routes proved to face fundamental obstructions must stop consuming resources und
 > * **Never sacrifice rigor to save resources, and never sacrifice efficiency merely to burn compute.**
 > * **Better one genuine key lemma advancing the ultimate goal than a pile of pretty results disconnected from it.**
 > * **The final arbiter of research is rigorous mathematical proof—never any AI model.**
+
+## Rule 38. Monitoring and recovering long research tasks from Round 35
+
+- Use only Open Math OS for subagents. The lead adjudicates results. Allocate resources by mathematical value and allow multi-hour runs.
+- Link each unique task label to its objective, model and reasoning configuration. Keep platform identifiers private. External processes should prefer event subscriptions, otherwise poll infrequently for output, tools, errors and formal completion.
+- Checkpoints diagnose connectivity, progress, anomalies and interim findings. Never stop automatically for elapsed time, slow responses or missing final answers. Restore monitoring on uncertainty. Preserve useful results on confirmed failure before deciding on restart.
+- Consider stopping only for confirmed failure, irrecoverable malfunction, a verified unproductive loop or complete rigorous coverage of the objective. Document the reason. Never count unfinished work as delivered.
+**5. No online waiting or spinning. Separate compute tiers, schedule externally and read summaries first.**
+- Codex decomposes problems, specifies protocols, designs counterexample ideas, reviews screened arguments and gaps, merges lemmas and maintains the board. External scripts or Open Math OS handle broad exploration, long derivations, exact computation, enumeration, literature and Lean/Python/SymPy checks. Only open models on Open Math OS may serve as subagents.
+- Dispatch returns only jobs/round_N.json. At most one short bounded cleanup is allowed before immediately ending the turn. No online waiting, sleep, repeated terminal checks, Codex watcher agents or open-ended work. Only OS processes handle events, low-frequency polling, retries, checkpoints and notifications. No Codex calls during waiting.
+- Read state/board.md, results/round_N_summary.md and check status first. Inspect limited excerpts only for promising or disputed arguments. Never read entire raw logs. Passing checks does not prove a theorem.

@@ -1,0 +1,112 @@
+{
+  "attach": true,
+  "jobs": [
+    {
+      "track": "A",
+      "model": "kimi",
+      "task": "单行专属因子",
+      "effort": "high",
+      "check": "check35"
+    },
+    {
+      "track": "B",
+      "model": "kimi",
+      "task": "投影预算",
+      "effort": "high",
+      "check": "check35"
+    },
+    {
+      "track": "C",
+      "model": "glm",
+      "task": "非对称格",
+      "effort": "high"
+    },
+    {
+      "track": "D",
+      "model": "kimi",
+      "task": "新插值",
+      "effort": "high",
+      "check": "check35"
+    },
+    {
+      "track": "E",
+      "model": "mistral",
+      "task": "联合消元",
+      "effort": "high",
+      "check": "check35"
+    },
+    {
+      "track": "F",
+      "model": "mistral",
+      "task": "隔离探索",
+      "effort": "high"
+    },
+    {
+      "track": "R1",
+      "model": "mistral",
+      "task": "外积观测",
+      "effort": "high"
+    },
+    {
+      "track": "R2",
+      "model": "kimi",
+      "task": "局部状态",
+      "effort": "high"
+    },
+    {
+      "track": "R3",
+      "model": "kimi",
+      "task": "间距",
+      "effort": "high"
+    },
+    {
+      "track": "R4",
+      "model": "mistral",
+      "task": "局部插值",
+      "effort": "high"
+    },
+    {
+      "track": "R5",
+      "model": "kimi",
+      "task": "核递推",
+      "effort": "high"
+    },
+    {
+      "track": "R6",
+      "model": "mistral",
+      "task": "变行转移",
+      "effort": "high"
+    },
+    {
+      "track": "R7",
+      "model": "kimi",
+      "task": "解析插值",
+      "effort": "high"
+    },
+    {
+      "track": "R8",
+      "model": "mistral",
+      "task": "过渡尺度",
+      "effort": "high"
+    },
+    {
+      "track": "R9",
+      "model": "mistral",
+      "task": "唯一例外",
+      "effort": "high"
+    },
+    {
+      "track": "R10",
+      "model": "kimi",
+      "task": "三点赋值",
+      "effort": "high",
+      "check": "check35"
+    },
+    {
+      "track": "R11",
+      "model": "mistral",
+      "task": "有效均值",
+      "effort": "high"
+    }
+  ]
+}

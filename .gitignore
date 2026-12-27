@@ -4,3 +4,7 @@ __pycache__/
 .deps*/
 *.log
 .env
+
+/results/
+/jobs/round_*.json
+!/jobs/round_35.json
