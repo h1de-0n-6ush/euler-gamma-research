@@ -19,3 +19,4 @@
 - 第40轮第一阶段16组已提交，外部 wave40 监听。主控待审 research/{transfer,minimal,window,projection,lattice}40.md 与 check40.py，符号验算通过。命题 I 初判三阶不可分离，跨指标短窗零输出，半阶上界对所有固定有理数成立。异常本身未排除。explore 回调先读 results/round_40_summary.md，再按实际缺口安排40S融合4–6组、40R审查5–7组，均max，GLM仅简单题，勿重复。最终双语归档并作40轮战略审计。
 - 第40轮探索已结束，15 DONE，GLM D1 provider deadline 未计入，不重发。40S 六组已派，无 GLM，core 后读 results/round_40S_summary.md。主控新增 research/pair40.md 无窗口界及双方向等价、三对帽子量多项式上限与共振群。后两项写在融合派发后，务必纳入40R，核查正性、W 次数、取整与误差量词。
 - 40S 已读 ST/SC/SB/SD/SE 摘要。修正 minimal40.md 次数表 T 首项 10，check40.py 已断言。新增主控 research/rate40.md，单 L + 二次矩阵与六个可变分母清除，K=m^4、误差 m^(-1/6) 充要命题。40R 务必独立审查 rate40 和 pair40；SE 没有看到完整转移证明，须提供 Farey 和解基细节。
+- 40S 6/6 交付。40R 已提交 7 组，无 GLM；review 回调后核对摘要并修订。40Q 分行改基 d=4,a=1/4 和原版 a=1/6 均通过28行区间验算。战略审计初稿 research/audit40.md 和 en/audit40.md。发布前补中英 gamma40、文献核对、依赖、日志及远端确认。

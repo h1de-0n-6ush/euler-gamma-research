@@ -83,7 +83,14 @@ from check39 import delta_interval, bracket
 from fractions import Fraction as Rat
 lo,hi=delta_interval()
 prev=None
-hits=0
+hits=newhits=0
+P40=eye(3)
+P40[0,2]=1
+U1=U40*P40.inv()
+V1=V40*P40.inv()
+assert U1[0,2]==U1[1,0]==U1[1,2]==U1[2,0]==0
+assert all(cancel(t/(m+1)).is_polynomial(m) for t in U1[:,1])
+assert all(Poly(x,m,domain=ZZ).degree()<=2 for x in list(U1)+list(V1))
 for n in range(3,31):
     L=lc(*range(1,2*n+1))
     v=Matrix(shifted_rows(n))
@@ -92,19 +99,23 @@ for n in range(3,31):
     if prev is not None:
         assert L//old<=2*(2*n-1)
         assert U40.subs(m,n-1)*M==(L//old)*V40.subs(m,n-1)*prev
+        assert U1.subs(m,n-1)*P40*M==(L//old)*V1.subs(m,n-1)*P40*prev
     old,prev=L,M
-    ok=False
-    for i,sign in [(2,-1),(1,1),(0,-1)]:
-        r=sign*int(M[i,2])
-        if not r:
-            ok=True
-            continue
-        x,y=sorted((r*lo,r*hi))
-        left,right=bracket(x,n**4)
-        assert (left,right)==bracket(y,n**4)
-        u,k=right.numerator,right.denominator
-        assert 0<u-k*y<=u-k*x
-        assert ((u-k*x)**6*n<=1)==((u-k*y)**6*n<=1)
-        if (u-k*x)**6*n<=1:ok=True
-    hits+=ok
-print('m=3..30, certified one-sided hits at K=m^4:',hits)
+    def hit(matrix,power):
+        ok=False
+        for i,sign in [(2,-1),(1,1),(0,-1)]:
+            r=sign*int(matrix[i,2])
+            if not r:
+                ok=True
+                continue
+            x,y=sorted((r*lo,r*hi))
+            left,right=bracket(x,n**4)
+            assert (left,right)==bracket(y,n**4)
+            u,k=right.numerator,right.denominator
+            assert 0<u-k*y<=u-k*x
+            assert ((u-k*x)**power*n<=1)==((u-k*y)**power*n<=1)
+            if (u-k*x)**power*n<=1:ok=True
+        return ok
+    hits+=hit(M,6)
+    newhits+=hit(P40*M,4)
+print('m=3..30, certified hits at K=m^4, original and changed basis:',hits,newhits)
