@@ -17,3 +17,4 @@
 - 第39轮 22/22 正式交付。research/gamma39.md、research/en/gamma39.md、research/check39.py。已证单侧失败判据、多行方向成本、稳定二阶界及窗口双指标限制。开放问题为固定分母同侧异常、单点相容与 N=2m 例外。未证明 γ 无理。
 
 - 第40轮 28/29 交付，审查 7/7，GLM 一项供应商超时，不重发。research/gamma40.md、research/audit40.md、research/check40.py。最小三阶递推不能分离；固定参数半阶上界无条件。开放问题为 40Q 单侧无穷次命中与左邻转移缺陷。未证明 γ 无理。
+- 第41轮完成。Open Math OS 18/19，S2 超时后主控补证，审查 5/5。见 research/gamma41.md 和 research/en/gamma41.md。research/check41.py 已复算。稀疏判据、保余项对照、任意长零段与零维例外集。换基分类待独审。30 个 p≥5 跳点剥离后均非零，仅有限证据。开放问题为无穷多个素数跳点的模 p 非共线性。未证明 γ 无理。

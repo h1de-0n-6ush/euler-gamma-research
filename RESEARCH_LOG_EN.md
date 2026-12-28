@@ -2,6 +2,8 @@
 
 # Research Log & Pivots
 
+[Round 41](research/en/gamma41.md) — Signed carries, sparse sampling and controls preserving the remainder. Infinite nonvanishing remains open.
+
 ## [Round 40](research/en/gamma40.md) · [Strategic audit](research/en/audit40.md)
 
 The minimal order-three recurrence cannot separate the remainder. The half-factorial bound holds for every fixed rational parameter. Infinitely many one-sided hits in 40Q remain unproved.

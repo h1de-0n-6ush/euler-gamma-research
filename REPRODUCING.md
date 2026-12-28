@@ -2,6 +2,8 @@
 
 # 复算指南
 
+[第41轮](research/gamma41.md) — 运行 `python research/check41.py`，使用 SymPy 并启用断言。对照[完整输出](research/check41.txt)。
+
 [第38轮](research/gamma38.md) · [English](research/en/gamma38.md) — 执行 `python research/check38.py`（Python 3.11+ 标准库）。288 组混合行列式、432 组单列整除及 15 个内容实例，均为有限证据。
 
 归档时测试环境为 Windows、CPython 3.14.4、SymPy 1.14.0、mpmath 1.3.0 和 python-flint 0.9.0。建议新建虚拟环境，使用有对应 python-flint 安装包的 Python 版本。安装依赖后，验证不需要网络、平台账号或 API 密钥。
