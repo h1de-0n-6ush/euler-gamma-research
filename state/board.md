@@ -14,4 +14,4 @@
 
 - 第38轮已完成 24/24 份交付。见 research/gamma38.md、research/lead38.md、research/check38.py。38Z 修订非零性与连续指标限制。开放问题为 N=2m 的联合约分与稀疏辅助分数的构造。未证明无理性。
 
-- 第39轮 12+4+5 份已交付，RK 已从原会话恢复。research/gamma39.md 与 research/en/gamma39.md 已写。新增窗口及方向上界补审 39X/XE 已派发，勿重复。supplement 回调后读 results/round_39X_summary.md，核对意见，更新两文交付统计、黑板并推送 main。research/check39.py 已通过 m=3 至 30。未排除固定分母同侧异常。
+- 第39轮 22/22 正式交付。research/gamma39.md、research/en/gamma39.md、research/check39.py。已证单侧失败判据、多行方向成本、稳定二阶界及窗口双指标限制。开放问题为固定分母同侧异常、单点相容与 N=2m 例外。未证明 γ 无理。
