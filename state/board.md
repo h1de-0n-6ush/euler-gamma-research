@@ -14,5 +14,4 @@
 
 - 第38轮已完成 24/24 份交付。见 research/gamma38.md、research/lead38.md、research/check38.py。38Z 修订非零性与连续指标限制。开放问题为 N=2m 的联合约分与稀疏辅助分数的构造。未证明无理性。
 
-- 第39轮探索中。主控初稿 research/m1_39.md 至 m4_39.md，验证 research/check39.py。单侧失败判据、三行消元与全模数检测待审。尚未排除固定分母异常。摘要 results/round_39_summary.md。
-- 39 第一阶段12份正式交付，附验 SKIP。39S 已启动，core 回调后先读 results/round_39S_summary.md，按实际成果派39R异构审查，勿重复派单。重点审 research/jet39.md 二阶界、M1、M2、M3/M4。check39.py 已扩充。
+- 第39轮 12+4+5 份已交付，RK 已从原会话恢复。research/gamma39.md 与 research/en/gamma39.md 已写。新增窗口及方向上界补审 39X/XE 已派发，勿重复。supplement 回调后读 results/round_39X_summary.md，核对意见，更新两文交付统计、黑板并推送 main。research/check39.py 已通过 m=3 至 30。未排除固定分母同侧异常。

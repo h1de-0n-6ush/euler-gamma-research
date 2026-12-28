@@ -2,6 +2,8 @@
 
 # euler-gamma-research
 
+[Round 39](research/en/gamma39.md) · [中文](research/gamma39.md) — Farey alternative, cost per primitive direction, second-order compatibility and Euler window. Irrationality remains open.
+
 [Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Shifted moments improve primitive three-constant forms. A mixed determinant excludes synchronized Euler elimination. Irrationality remains open.
 
 Research notes, verification scripts, and finite computational certificates toward the irrationality and transcendence of the Euler–Mascheroni constant $\gamma$.

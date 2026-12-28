@@ -2,6 +2,8 @@
 
 # 研究过程与取舍
 
+[第39轮](research/gamma39.md) · [English](research/en/gamma39.md) — 单侧异常判据、本原方向成本、二阶相容性与 Euler 窗口。未证明无理性。
+
 [第38轮](research/gamma38.md) · [English](research/en/gamma38.md) — 移位矩核改善三常数本原形式，混合行列式排除同步 Euler 消元，尚未证明无理性。
 
 38Z 三项补审已交付。以既约分母增长修正非零性论证。在所设分母增长律下，超二次精度只能考虑稀疏指标。N = 2m 的联合约分仍开放。

@@ -2,6 +2,8 @@
 
 # Research Log & Pivots
 
+[Round 39](research/en/gamma39.md) · [中文](research/gamma39.md) — Farey alternative, cost per primitive direction, second-order compatibility and Euler window. Irrationality remains open.
+
 [Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Shifted moments improve primitive three-constant forms. A mixed determinant excludes synchronized Euler elimination. Irrationality remains open.
 
 38Z — All three supplemental reviews returned. Corrected nonvanishing using reduced denominator growth. Superquadratic approximations require sparse indices under the stated growth law. Joint cancellation at N = 2m remains open.

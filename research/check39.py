@@ -1,7 +1,7 @@
 """Certified rational intervals, no gamma digits. Python 3.11+."""
 from fractions import Fraction as F
-from math import factorial, gcd, isqrt
-from check38 import shifted_rows, primitive, det3
+from math import comb, lcm, factorial, gcd, isqrt
+from check38 import euler, moment, shifted_rows, primitive, det3
 
 
 def delta_interval(T=511):
@@ -96,8 +96,35 @@ def check_jet(rows):
         Q=[b*z for z in G]
         assert all(abs(x)==abs(b*D*(a*y+b*z))
                    for x,y,z in zip(cross(P,Q),A,B))
+        h=gcd(a*A[0]+b*B[0],a*A[1]+b*B[1])
+        k=gcd(P[2],Q[2])
+        assert k%h==0 and b*D%(k//h)==0
         for i in range(3):
             assert b*D**2%gcd(P[i],P[i-1],Q[i],Q[i-1])==0
+
+
+def check_multi(m, rows):
+    row=[0]*3
+    for i in range(m+1):
+        for j in range(m+1):
+            w=(-1)**(i+j)*comb(m,i)*comb(m,j)
+            for r,z in enumerate(moment(2*m+2+i,2*m+j)):
+                row[r]+=w*z
+    assert all(t.denominator==1 for t in row)
+    assert gcd(*map(int,row))*lcm(*range(1,2*m+1))%factorial(m)**2==0
+    V=rows+[primitive(tuple(map(int,row)))[0]]
+    A,B,C=zip(*V)
+    for a,b in ((1,0),(0,1),(2,-3)):
+        W={}
+        for j,k,l in ((0,1,2),(1,2,3)):
+            for x,y,z in ((j,k,l),(k,l,j),(l,j,k)):
+                W[x,y]=W.get((x,y),0)+(j+1)*(b*A[z]-a*B[z])
+        def form(X,Y):
+            return sum(w*(X[i]*Y[j]-X[j]*Y[i]) for (i,j),w in W.items())
+        u,v=form(A,C),form(B,C)
+        assert form(A,B)==0 and u*b==v*a
+        for i in range(4):
+            assert A[i]*v-B[i]*u==sum(w*det3(V[i],V[j],V[k]) for (j,k),w in W.items())
 
 
 def check_local(D,R,Z):
@@ -115,6 +142,22 @@ def check_local(D,R,Z):
             assert len(ker)*gcd(g,D)==lifts*g
 
 
+def check_window(m,D,R,Z):
+    data=[]
+    for j in range(3*m//2+1,2*m+1):
+        B,U=euler(j)
+        c=gcd(B,U)
+        assert c==gcd(B,factorial(j)**2)
+        d,u=B//c,U//c
+        q=F(d*Z+u*R,d*D).denominator
+        assert R*q%d==0
+        for i,X,Y,r,w in data:
+            T,z=divmod(X*U-Y*B,factorial(i)**2)
+            assert z==0 and 0<T<=(5*m)**(j-i-1)
+            assert T%gcd(r,d)==0 and q*w*R*T>=r*d
+        data.append((j,B,U,d,q))
+
+
 def main():
     lo,hi=delta_interval()
     assert 0<hi-lo<F(1,2**509)
@@ -127,6 +170,8 @@ def main():
         assert D>R>0 and det3(*rows)
         check_local(D,R,Z)
         check_jet(rows)
+        check_multi(m,rows)
+        check_window(m,D,R,Z)
         K=isqrt(factorial(m))
         l,h=R*lo,R*hi
         assert cf(l,K)==cf(h,K)
