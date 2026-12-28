@@ -28,6 +28,8 @@ def deliver(number, event, thread):
                "If review is active, do not poll or dispatch again. "
                "If finished, complete the requested research audit, bilingual reports, verification and GitHub publication. "
                "If blocked, diagnose without resending uncertain tasks. Reply in Chinese.")
+    if number==40:
+        message=(f"[OMO local callback 40 {event}] Run python scripts/omo_wake.py ack 40 {event} in euler-gamma-research. Read board and summaries first. Explore means phase one ended, core means fusion ended, review means audit ended. Continue Round 40 via Open Math OS only, max effort, GLM simple tasks only. No uncertain resends. After review verify and publish bilingual report and strategic audit. Reply in Chinese.")
     if number==39:
         message=(f"[OMO local callback 39 {event}] Run python scripts/omo_wake.py ack 39 {event} in euler-gamma-research. "
                  "Read board and summaries first. Explore: organize targeted fusion then heterogeneous review via Open Math OS only, max effort, GLM simple tasks only. "
