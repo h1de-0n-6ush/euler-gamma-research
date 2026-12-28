@@ -66,9 +66,11 @@ for P,pairs in [(rec(T,0),[(0,Rational(16,729),-1),(3,27,None)]),
   return sum(P[j].subs(m,n)*prod(ratio.subs(m,n+i) for i in range(j))*poly.subs(m,n+j) for j in range(4))
  if pairs[0][0]==0:
   assert test(2,Rational(16,729)*(m+1)/(m+2),Integer(1))!=0
+  print("obstruction",test(2,Rational(16,729)*(m+1)/(m+2),Integer(1)))
  else:
   ratio=729*(m+Rational(1,2))**4/((m+1)*(m+2))
   assert Matrix([[test(n,ratio,x) for x in [Integer(1),m]] for n in [2,3]]).det()!=0
+  print("obstruction",Matrix([[test(n,ratio,x) for x in [Integer(1),m]] for n in [2,3]]).det())
 print("symbolic checks passed")
 
 

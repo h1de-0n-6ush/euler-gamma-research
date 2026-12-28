@@ -2,6 +2,10 @@
 
 # euler-gamma-research
 
+## [Round 40](research/en/gamma40.md) · [Strategic audit](research/en/audit40.md)
+
+The minimal order-three recurrence cannot separate the remainder. The half-factorial bound holds for every fixed rational parameter. Infinitely many one-sided hits in 40Q remain unproved.
+
 [Round 39](research/en/gamma39.md) · [中文](research/gamma39.md) — Farey alternative, cost per primitive direction, second-order compatibility and Euler window. Irrationality remains open.
 
 [Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Shifted moments improve primitive three-constant forms. A mixed determinant excludes synchronized Euler elimination. Irrationality remains open.

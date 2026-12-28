@@ -2,6 +2,10 @@
 
 # 研究过程与取舍
 
+## [第40轮](research/gamma40.md) · [前四十轮战略审计](research/audit40.md)
+
+最小三阶递推不能分离余项。半阶阶乘上界对每个固定有理参数均成立。40Q 的单侧逼近尚未证明无穷多次命中。
+
 [第39轮](research/gamma39.md) · [English](research/en/gamma39.md) — 单侧异常判据、本原方向成本、二阶相容性与 Euler 窗口。未证明无理性。
 
 [第38轮](research/gamma38.md) · [English](research/en/gamma38.md) — 移位矩核改善三常数本原形式，混合行列式排除同步 Euler 消元，尚未证明无理性。
