@@ -282,6 +282,8 @@ Routes proved to face fundamental obstructions must stop consuming resources und
 - External processes run jobs/round_N.json and handle events, retries and notifications. No Codex waiting, sleep, polling or watcher agents.
 - Read state/board.md, results/round_N_summary.md and check status first. Inspect limited excerpts only for promising or disputed arguments. Never read entire raw logs. Passing checks does not prove a theorem.
 
+**GLM workload.** Assign Zhipu GLM only short, optional checks with one explicit deliverable, such as checking a sign, a boundary case or a single identity. Keep long derivations, open exploration, critical proofs and final review off GLM. No stage may depend on its response.
+
 ## 39. Substantive research by the lead
 The lead develops constructions, proves core claims, designs counterexamples, writes reproducible checks and synthesizes theories. Distinguish user proposals, independent lead contributions, Open Math OS results, joint proofs and review corrections. Session counts do not measure mathematical results.
 
