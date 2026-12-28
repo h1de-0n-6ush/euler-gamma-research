@@ -17,3 +17,4 @@
 - 第39轮 22/22 正式交付。research/gamma39.md、research/en/gamma39.md、research/check39.py。已证单侧失败判据、多行方向成本、稳定二阶界及窗口双指标限制。开放问题为固定分母同侧异常、单点相容与 N=2m 例外。未证明 γ 无理。
 
 - 第40轮第一阶段16组已提交，外部 wave40 监听。主控待审 research/{transfer,minimal,window,projection,lattice}40.md 与 check40.py，符号验算通过。命题 I 初判三阶不可分离，跨指标短窗零输出，半阶上界对所有固定有理数成立。异常本身未排除。explore 回调先读 results/round_40_summary.md，再按实际缺口安排40S融合4–6组、40R审查5–7组，均max，GLM仅简单题，勿重复。最终双语归档并作40轮战略审计。
+- 第40轮探索已结束，15 DONE，GLM D1 provider deadline 未计入，不重发。40S 六组已派，无 GLM，core 后读 results/round_40S_summary.md。主控新增 research/pair40.md 无窗口界及双方向等价、三对帽子量多项式上限与共振群。后两项写在融合派发后，务必纳入40R，核查正性、W 次数、取整与误差量词。

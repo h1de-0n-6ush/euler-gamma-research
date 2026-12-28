@@ -24,6 +24,7 @@ T=T[:,::-1]
 assert factor(T.det())==4*(m+1)**5*(2*m+1)**2/(m+2)
 W=(T.cofactor_matrix()/(m+1)**4).applyfunc(cancel)
 assert all(cancel(v).is_polynomial(m) for v in list(T*(m+2)/(m+1))+list(W*(m+1)*(m+2)))
+assert all(Poly(cancel(v*(m+1)*(m+2)),m,domain=ZZ).degree()<=4 for v in W)
 print("transfer",T)
 from check38 import shifted_rows
 for n in range(2,9):
