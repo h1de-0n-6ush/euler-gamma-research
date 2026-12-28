@@ -54,6 +54,7 @@ def edges(P,d):
  return factor(f),factor(h)
 for P,pairs in [(rec(T,0),[(0,Rational(16,729),-1),(3,27,None)]),
                 (rec(W,2),[(2,729,0),(-1,Rational(16,27),None)])]:
+ assert [degree(x,m) for x in P]==([10,10,7,4] if pairs[0][0]==0 else [8,9,10,8])
  for d,z,alpha in pairs:
   f,h=edges(P,d)
   y=factor(h.subs(c,z))
@@ -69,3 +70,41 @@ for P,pairs in [(rec(T,0),[(0,Rational(16,729),-1),(3,27,None)]),
   ratio=729*(m+Rational(1,2))**4/((m+1)*(m+2))
   assert Matrix([[test(n,ratio,x) for x in [Integer(1),m]] for n in [2,3]]).det()!=0
 print("symbolic checks passed")
+
+
+# Reduced transition and single-lcm integral minors.
+U40=Matrix([[m+2,-9*m*(m+1),m+2],[0,m+1,0],
+            [0,3*(m+1)*(m+2),(m+1)*(m+2)]])
+V40=(U40*W).applyfunc(cancel)
+assert factor(U40.det()-(m+1)**2*(m+2)**2)==0
+assert all(Poly(x,m,domain=ZZ).degree()<=2 for x in list(U40)+list(V40))
+from math import factorial as fac, lcm as lc
+from check39 import delta_interval, bracket
+from fractions import Fraction as Rat
+lo,hi=delta_interval()
+prev=None
+hits=0
+for n in range(3,31):
+    L=lc(*range(1,2*n+1))
+    v=Matrix(shifted_rows(n))
+    M=v.cofactor_matrix()*L/fac(n)**4
+    assert all(c.is_Integer for c in M)
+    if prev is not None:
+        assert L//old<=2*(2*n-1)
+        assert U40.subs(m,n-1)*M==(L//old)*V40.subs(m,n-1)*prev
+    old,prev=L,M
+    ok=False
+    for i,sign in [(2,-1),(1,1),(0,-1)]:
+        r=sign*int(M[i,2])
+        if not r:
+            ok=True
+            continue
+        x,y=sorted((r*lo,r*hi))
+        left,right=bracket(x,n**4)
+        assert (left,right)==bracket(y,n**4)
+        u,k=right.numerator,right.denominator
+        assert 0<u-k*y<=u-k*x
+        assert ((u-k*x)**6*n<=1)==((u-k*y)**6*n<=1)
+        if (u-k*x)**6*n<=1:ok=True
+    hits+=ok
+print('m=3..30, certified one-sided hits at K=m^4:',hits)
