@@ -18,3 +18,4 @@
 
 - 第40轮 28/29 交付，审查 7/7，GLM 一项供应商超时，不重发。research/gamma40.md、research/audit40.md、research/check40.py。最小三阶递推不能分离；固定参数半阶上界无条件。开放问题为 40Q 单侧无穷次命中与左邻转移缺陷。未证明 γ 无理。
 - 第41轮完成。Open Math OS 18/19，S2 超时后主控补证，审查 5/5。见 research/gamma41.md 和 research/en/gamma41.md。research/check41.py 已复算。稀疏判据、保余项对照、任意长零段与零维例外集。换基分类待独审。30 个 p≥5 跳点剥离后均非零，仅有限证据。开放问题为无穷多个素数跳点的模 p 非共线性。未证明 γ 无理。
+- 第42轮完成。Open Math OS 主探 10/10、G1 1/1、融合 4/4、审查 5/5。见 research/gamma42.md、research/en/gamma42.md、research/check42.py 和 research/check42.txt。41S2 维数分类通过。素数层倍增等价，阶梯和局部 Euler 剩余已证，两个指定模的单芽禁行有范围限制。R5 纠正负轴标签。无上界联合估计与固定素数整列推论未独审。单尺度非共线、真实 δ 的无穷进位及一般 Euler 约分仍开放。未证明 γ 无理。

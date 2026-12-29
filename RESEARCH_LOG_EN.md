@@ -2,6 +2,8 @@
 
 # Research Log & Pivots
 
+[Round 42](research/en/gamma42.md) — Prime-layer carries, exact local valuations and an individual-germ obstruction for two modules. Irrationality remains open.
+
 [Round 41](research/en/gamma41.md) — Signed carries, sparse sampling and controls preserving the remainder. Infinite nonvanishing remains open.
 
 ## [Round 40](research/en/gamma40.md) · [Strategic audit](research/en/audit40.md)

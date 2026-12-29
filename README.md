@@ -2,6 +2,8 @@
 
 # euler-gamma-research
 
+[第42轮](research/gamma42.md) — 素数层倍增判据、精确局部阶梯及两个指定模的单芽分母障碍。γ 无理性仍未解决。
+
 [第41轮](research/gamma41.md) — 单侧进位、稀疏采样与保余项对照。尚未证明单层叉积无穷多次非零。
 
 ## [第40轮](research/gamma40.md) · [前四十轮战略审计](research/audit40.md)

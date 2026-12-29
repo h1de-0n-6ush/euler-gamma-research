@@ -2,6 +2,8 @@
 
 # 复算指南
 
+[第42轮](research/gamma42.md) — 运行 `python research/check42.py`，使用 SymPy 并启用断言。对照[验算快照](research/check42.txt)。
+
 [第41轮](research/gamma41.md) — 运行 `python research/check41.py`，使用 SymPy 并启用断言。对照[完整输出](research/check41.txt)。
 
 [第38轮](research/gamma38.md) · [English](research/en/gamma38.md) — 执行 `python research/check38.py`（Python 3.11+ 标准库）。288 组混合行列式、432 组单列整除及 15 个内容实例，均为有限证据。

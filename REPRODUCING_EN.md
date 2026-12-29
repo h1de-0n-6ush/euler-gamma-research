@@ -2,6 +2,8 @@
 
 # Reproducing Guide
 
+[Round 42](research/en/gamma42.md) — Run `python research/check42.py` with SymPy and assertions enabled. Compare the [snapshot](research/check42.txt).
+
 [Round 41](research/en/gamma41.md) — Run `python research/check41.py` with SymPy and assertions enabled. Compare with [output](research/check41.txt).
 
 [Round 38](research/en/gamma38.md) · [中文](research/gamma38.md) — Run `python research/check38.py` (Python 3.11+, standard library). 288 mixed and 432 single-column tests, 15 content checks. Finite evidence only.
